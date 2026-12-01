@@ -7,7 +7,7 @@ import { BASE, LANGS, pre } from './i18n-static.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, 'assets/units.js'), 'utf8'), ctx);
-const rel = ['', ...ctx.window.USC_UNITS.map(u => 'units/' + u.slug + '.html')]; // privacy под noindex, в sitemap не кладём; из данных, не из листинга папки
+const rel = ['', ...ctx.window.USC_UNITS.map(u => 'units/' + u.slug)]; // адреса без .html, как отдаёт домен; privacy под noindex, в sitemap не кладём; из данных, не из листинга папки
 const today = new Date().toISOString().slice(0, 10);
 const entry = (r, lang) => `  <url>
     <loc>${BASE}${pre(lang)}${r}</loc>
@@ -37,10 +37,10 @@ Three residential complexes on Jalan Pantai Nyanyi, Beraban, Tabanan, Bali, next
 ${LANGS.filter((l) => l !== 'en').map((l) => `- [Home, ${l}](${BASE}${pre(l)})`).join('\n')}
 
 ## Formats
-${units.map((x) => `- [${x.t}](${BASE}units/${x.u.slug}.html): ${x.d}`).join('\n')}
+${units.map((x) => `- [${x.t}](${BASE}units/${x.u.slug}): ${x.d}`).join('\n')}
 
 ## Other
-- [Privacy policy](${BASE}privacy.html)
+- [Privacy policy](${BASE}privacy)
 - [Sitemap](${BASE}sitemap.xml)
 `;
 fs.writeFileSync(path.join(root, 'llms.txt'), llms);

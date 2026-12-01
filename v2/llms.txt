@@ -16,17 +16,17 @@ Three residential complexes on Jalan Pantai Nyanyi, Beraban, Tabanan, Bali, next
 - [Home, nl](https://unitspace.city/nl/)
 
 ## Formats
-- [Studio 54.2 m², U1 Space Village](https://unitspace.city/units/u1-studio.html): Studio 54.2 m² in U1 Space Village (next to Nuanu), completed 2024, occupied. From $95,000. Direct from the developer, UNIT.SPACE.
-- [2+1 bedrooms 89 m², U1 Space Village](https://unitspace.city/units/u1-2bd.html): 2+1 bedrooms 89 m² in U1 Space Village (next to Nuanu), completed 2024, occupied. From $170,000. Direct from the developer, UNIT.SPACE.
-- [Studio 39 m², U2 Nuanu Village](https://unitspace.city/units/u2-studio.html): Studio 39 m² in U2 Nuanu Village (next to Nuanu), completed 2026, occupied. From $95,000. Direct from the developer, UNIT.SPACE.
-- [1BD 56.5–62 m², U2 Nuanu Village](https://unitspace.city/units/u2-1bd.html): 1BD 56.5–62 m² in U2 Nuanu Village (next to Nuanu), completed 2026, occupied. From $114,000. Direct from the developer, UNIT.SPACE.
-- [2BD 89–110 m², U2 Nuanu Village](https://unitspace.city/units/u2-2bd.html): 2BD 89–110 m² in U2 Nuanu Village (next to Nuanu), completed 2026, occupied. From $170,000. Direct from the developer, UNIT.SPACE.
-- [3BD Villa + Pool 185.8 m², U2 Nuanu Village](https://unitspace.city/units/u2-villa.html): 3BD Villa + Pool 185.8 m² in U2 Nuanu Village (next to Nuanu), completed 2026, occupied. From $290,000. Direct from the developer, UNIT.SPACE.
-- [1BD 60 m², U3 Nyanyi Village](https://unitspace.city/units/u3-1bd.html): 1BD 60 m² in U3 Nyanyi Village (Nyanyi village, closer to the ocean), under construction, handover winter 2026. From $132,000. Direct from the developer, UNIT.SPACE.
-- [1+1 with pool 100 m², U3 Nyanyi Village](https://unitspace.city/units/u3-1bd-pool.html): 1+1 with pool 100 m² in U3 Nyanyi Village (Nyanyi village, closer to the ocean), under construction, handover winter 2026. From $114,000. Direct from the developer, UNIT.SPACE.
-- [2+1 with pool 109 m², U3 Nyanyi Village](https://unitspace.city/units/u3-2bd-pool.html): 2+1 with pool 109 m² in U3 Nyanyi Village (Nyanyi village, closer to the ocean), under construction, handover winter 2026. From $170,000. Direct from the developer, UNIT.SPACE.
-- [3+1 villa with pool 200 m², U3 Nyanyi Village](https://unitspace.city/units/u3-villa.html): 3+1 villa with pool 200 m² in U3 Nyanyi Village (Nyanyi village, closer to the ocean), under construction, handover winter 2026. From $290,000. Direct from the developer, UNIT.SPACE.
+- [Studio 54.2 m², U1 Space Village](https://unitspace.city/units/u1-studio): Studio 54.2 m² in U1 Space Village (next to Nuanu), completed 2024, occupied. From $95,000. Direct from the developer, UNIT.SPACE.
+- [2+1 bedrooms 89 m², U1 Space Village](https://unitspace.city/units/u1-2bd): 2+1 bedrooms 89 m² in U1 Space Village (next to Nuanu), completed 2024, occupied. From $170,000. Direct from the developer, UNIT.SPACE.
+- [Studio 39 m², U2 Nuanu Village](https://unitspace.city/units/u2-studio): Studio 39 m² in U2 Nuanu Village (next to Nuanu), completed 2026, occupied. From $95,000. Direct from the developer, UNIT.SPACE.
+- [1BD 56.5–62 m², U2 Nuanu Village](https://unitspace.city/units/u2-1bd): 1BD 56.5–62 m² in U2 Nuanu Village (next to Nuanu), completed 2026, occupied. From $114,000. Direct from the developer, UNIT.SPACE.
+- [2BD 89–110 m², U2 Nuanu Village](https://unitspace.city/units/u2-2bd): 2BD 89–110 m² in U2 Nuanu Village (next to Nuanu), completed 2026, occupied. From $170,000. Direct from the developer, UNIT.SPACE.
+- [3BD Villa + Pool 185.8 m², U2 Nuanu Village](https://unitspace.city/units/u2-villa): 3BD Villa + Pool 185.8 m² in U2 Nuanu Village (next to Nuanu), completed 2026, occupied. From $290,000. Direct from the developer, UNIT.SPACE.
+- [1BD 60 m², U3 Nyanyi Village](https://unitspace.city/units/u3-1bd): 1BD 60 m² in U3 Nyanyi Village (Nyanyi village, closer to the ocean), under construction, handover winter 2026. From $132,000. Direct from the developer, UNIT.SPACE.
+- [1+1 with pool 100 m², U3 Nyanyi Village](https://unitspace.city/units/u3-1bd-pool): 1+1 with pool 100 m² in U3 Nyanyi Village (Nyanyi village, closer to the ocean), under construction, handover winter 2026. From $114,000. Direct from the developer, UNIT.SPACE.
+- [2+1 with pool 109 m², U3 Nyanyi Village](https://unitspace.city/units/u3-2bd-pool): 2+1 with pool 109 m² in U3 Nyanyi Village (Nyanyi village, closer to the ocean), under construction, handover winter 2026. From $170,000. Direct from the developer, UNIT.SPACE.
+- [3+1 villa with pool 200 m², U3 Nyanyi Village](https://unitspace.city/units/u3-villa): 3+1 villa with pool 200 m² in U3 Nyanyi Village (Nyanyi village, closer to the ocean), under construction, handover winter 2026. From $290,000. Direct from the developer, UNIT.SPACE.
 
 ## Other
-- [Privacy policy](https://unitspace.city/privacy.html)
+- [Privacy policy](https://unitspace.city/privacy)
 - [Sitemap](https://unitspace.city/sitemap.xml)

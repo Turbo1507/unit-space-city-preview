@@ -57,5 +57,5 @@ for (const lang of LANGS) {
 // /en/* → редиректы на корень (старые ссылки, индекс)
 fs.mkdirSync(path.join(root, 'en', 'units'), { recursive: true });
 fs.writeFileSync(path.join(root, 'en', 'index.html'), redirectStub(BASE));
-fs.writeFileSync(path.join(root, 'en', 'privacy.html'), redirectStub(BASE + 'privacy.html'));
+fs.writeFileSync(path.join(root, 'en', 'privacy.html'), redirectStub(BASE + 'privacy'));
 console.log('ok en/ redirect stubs');

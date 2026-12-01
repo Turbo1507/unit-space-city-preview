@@ -46,7 +46,7 @@ for (const lang of LANGS) {
       .replaceAll('{{THUMBS}}', thumbs).replaceAll('{{PHOTOS}}', u.photos.join(',')).replaceAll('{{PB}}', photoBase).replaceAll('{{P0}}', u.photos[0]).replaceAll('{{N}}', String(u.photos.length)).replaceAll('{{ALT}}', esc(cx.code + ': ' + u.name[lang]))
       .replaceAll('{{RENDER_NOTE}}', u.render ? `<p class="t-small dim" style="margin-top:var(--s2)" data-i18n="unit.render_note">${dict['unit.render_note']}</p>` : '')
       .replaceAll('{{PLAN}}', '<div class="ph ph--plan" aria-hidden="true"></div>')
-      .replaceAll('{{URL}}', `${BASE}${pre(lang)}units/${u.slug}.html`)
+      .replaceAll('{{URL}}', `${BASE}${pre(lang)}units/${u.slug}`)
       .replaceAll('{{OGIMG}}', `${BASE}photos/${u.photos[0]}.jpg`)
       .replaceAll('{{OGLOCALE}}', OG[lang])
       .replaceAll('{{PRICENUM}}', String(minUsd(u)))
@@ -61,7 +61,7 @@ for (const lang of LANGS) {
       html = html.replace('data-assets="../photos/"', 'data-assets="../../photos/"');
       html = html.replaceAll('href="../assets/', 'href="../../assets/').replaceAll('src="../assets/', 'src="../../assets/');
     }
-    if (lang === 'en') fs.writeFileSync(path.join(root, 'en', 'units', `${u.slug}.html`), redirectStub(`${BASE}units/${u.slug}.html`));
+    if (lang === 'en') fs.writeFileSync(path.join(root, 'en', 'units', `${u.slug}.html`), redirectStub(`${BASE}units/${u.slug}`));
     html = html.replaceAll('href="privacy.html"', 'href="../privacy.html"'); // ссылки из словаря — на уровень выше
     html = html.replace('<html lang="ru"', `<html lang="${lang}"`);
     html = langSel(addLangScript(html, lang, deep ? '../../' : '../'), lang);

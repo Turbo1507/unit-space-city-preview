@@ -26,9 +26,12 @@ export const ALL_LANGS = ['en', 'ru', 'id', 'fr', 'es', 'uk', 'it', 'tr', 'nl'];
 export const LANGS = ALL_LANGS.filter((l) => l === 'en' || l === 'ru' || fs.existsSync(new URL('./l10n/' + l + '.json', import.meta.url)));
 export const OG = { en: 'en_US', ru: 'ru_RU', id: 'id_ID', fr: 'fr_FR', es: 'es_ES', uk: 'uk_UA', it: 'it_IT', tr: 'tr_TR', nl: 'nl_NL' };
 export const pre = (l) => (l === 'en' ? '' : l + '/');
+// публичный адрес без .html: домен отдаёт /units/x и переводит /units/x.html на него 301 (Pages тоже открывает /units/x)
+export const clean = (rel) => rel.replace(/\.html$/, '');
 export function langHead(lang, rel) {
+  rel = clean(rel);
   const url = (l) => BASE + pre(l) + rel, self = pre(lang) + rel;
-  const go = `<script>/* saved language choice (usc_lang cookie); without a choice the opened URL stays as is, bots are left alone */(function(){try{if(/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent)||/[?&]lang=/.test(location.search))return;var m=/(?:^|; )usc_lang=(${LANGS.join('|')})(?:;|$)/.exec(document.cookie);if(!m||m[1]==='${lang}')return;var s='${self}',p=location.pathname${rel === '' ? ".replace(/index\\.html$/,'')" : ''};if(p.slice(p.length-s.length)!==s)return;var t=p.slice(0,p.length-s.length)+(m[1]==='en'?'':m[1]+'/')+'${rel}';if(t!==p)location.replace(t+location.search+location.hash)}catch(e){}})()</script>`;
+  const go = `<script>/* saved language choice (usc_lang cookie); without a choice the opened URL stays as is, bots are left alone */(function(){try{if(/bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent)||/[?&]lang=/.test(location.search))return;var m=/(?:^|; )usc_lang=(${LANGS.join('|')})(?:;|$)/.exec(document.cookie);if(!m||m[1]==='${lang}')return;var s='${self}',p=location.pathname.replace(/\\.html$/,'')${rel === '' ? ".replace(/index$/,'')" : ''};if(p.slice(p.length-s.length)!==s)return;var t=p.slice(0,p.length-s.length)+(m[1]==='en'?'':m[1]+'/')+'${rel}';if(t!==p)location.replace(t+location.search+location.hash)}catch(e){}})()</script>`;
   return [go, `<link rel="canonical" href="${url(lang)}">`, ...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${url(l)}">`), `<link rel="alternate" hreflang="x-default" href="${url('en')}">`].join('\n');
 }
 // title и description на любом языке английские: так их видят поиск и превью ссылок в мессенджерах

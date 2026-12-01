@@ -49,7 +49,8 @@ addEventListener('resize', function () { if (finePtr || innerWidth !== lastW) se
     var l = document.querySelector('link[rel="alternate"][hreflang="' + lang + '"]'); if (!l) return null;
     var me = document.querySelector('link[rel="canonical"]'), href = l.getAttribute('href');
     if (!me) return href;
-    var tail = /(?:(?:ru|id|fr|es|uk|it|tr|nl)\/)?(?:units\/[^/]*\.html|privacy\.html|index\.html)?$/;
+    /* домен отдаёт адреса без .html (/units/x, /index), Pages и локальная копия с .html: хвост снимается в обоих видах */
+    var tail = /(?:(?:ru|id|fr|es|uk|it|tr|nl)\/)?(?:units\/[^/]+?|privacy|index)?(?:\.html)?$/;
     var base = me.getAttribute('href').replace(tail, '');
     if (href.indexOf(base) !== 0) return href;
     return location.pathname.replace(tail, '') + href.slice(base.length);
@@ -257,7 +258,7 @@ addEventListener('resize', function () { if (finePtr || innerWidth !== lastW) se
     var row = function (k, v) { return '<div><span>' + (d[k] || '') + '</span><b>' + (d[v] || '') + '</b></div>'; };
     var rows = row('fmt.f_rooms', 'fmt.' + u.fmt + '_r') + row('fmt.f_where', 'fmt.' + u.fmt + '_w') +
       (u.fmt === 'villa' ? row('fmt.f_out', 'fmt.villa_o') : row('fmt.f_fit', 'fmt.f_full')) + row('fmt.f_yield', 'fmt.f_uk');
-    var href = hrefBase + u.slug + '.html';
+    var href = hrefBase + u.slug;
     return '<div class="card fmt-card">' +
       '<a class="fmt-card__media" href="' + href + '" tabindex="-1" aria-hidden="true"><picture><source srcset="' + ASSETS + ph + '.webp" type="image/webp">' +
       '<img src="' + ASSETS + ph + '.jpg" alt="' + CX[u.q].code + ': ' + u.name[lang] + '" width="720" height="450" loading="lazy"></picture>' +
@@ -1395,7 +1396,7 @@ addEventListener('resize', function () { if (finePtr || innerWidth !== lastW) se
     var pool = function (s) { return /-pool$/.test(s); };
     document.querySelectorAll('.fmt-card, .plb').forEach(function (c) {
       c.querySelectorAll('.js-av').forEach(function (e) { e.remove(); });
-      var a = c.querySelector('a.fmt-card__media'), m = a && (a.getAttribute('href') || '').match(/([\w-]+)\.html/);
+      var a = c.querySelector('a.fmt-card__media'), m = a && (a.getAttribute('href') || '').match(/([\w-]+)(?:\.html)?$/);
       var u = m && units.filter(function (x) { return x.slug === m[1]; })[0]; if (!u) return;
       var ls = lots.filter(function (l) { return l.fmt === u.fmt && pool(l.slug) === pool(u.slug); }); if (!ls.length) return;
       var n = window.__uscVillas(ls.length, lang), fl = window.__uscFloors(ls);
