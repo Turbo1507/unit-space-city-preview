@@ -1,0 +1,69 @@
+/* Раздел гидов: список и статья. Токены, кегли и отступы из site.css, новых ступеней нет */
+.guide{padding-bottom:var(--sy)}
+
+.crumbs{margin-bottom:var(--s3)}
+.crumbs ol{display:flex;flex-wrap:wrap;gap:4px var(--s1);font-size:var(--fs-cap);line-height:var(--lh-cap);letter-spacing:var(--ls-cap)}
+.crumbs li{display:flex;gap:var(--s1);min-width:0;opacity:var(--dim)}
+.crumbs li + li::before{content:"/";opacity:.6}
+.crumbs a{position:relative}
+.crumbs a::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:44px;transform:translateY(-50%)}
+.crumbs a:active{color:var(--blue)}
+@media (hover:hover){ .crumbs a:hover{color:var(--blue)} }
+.crumbs a:focus-visible,.guide a:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px}
+
+.guide__h1{max-width:900px;overflow-wrap:break-word}
+.guide__lead{margin-top:var(--s2);max-width:680px}
+
+/* статья: колонка чтения и содержание сбоку, пока хватает ширины */
+.guide__layout{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);gap:var(--gap-xl);align-items:start}
+.guide__body > .t-lead{margin-top:var(--s2)}
+.guide__body h2.t-h3{margin-top:var(--s5);margin-bottom:var(--s2);overflow-wrap:break-word}
+.guide__body p{font-size:var(--fs-body);line-height:var(--lh-body);letter-spacing:var(--ls-body)}
+.guide__body p + p{margin-top:var(--s2)}
+
+.guide-toc{position:sticky;top:calc(var(--hdr) + var(--s3));margin-top:var(--s2);padding:var(--s3);background:var(--white);border-radius:var(--r)}
+.guide-toc b{display:block;font-size:var(--fs-body);font-weight:500;text-transform:uppercase;line-height:var(--lh-ui)}
+.guide-toc ol{display:grid;gap:12px;margin-top:var(--s2);font-size:var(--fs-cap);line-height:var(--lh-cap);letter-spacing:var(--ls-cap)}
+.guide-toc a{opacity:var(--dim)}
+.guide-toc a:active{opacity:1;color:var(--blue)}
+@media (hover:hover){ .guide-toc a:hover{opacity:1;color:var(--blue)} }
+@media (max-width:1100px){
+  .guide__layout{grid-template-columns:minmax(0,680px)}
+  .guide-toc{display:none}
+}
+
+.guide-src{margin-top:var(--s5);padding:var(--s3);background:var(--white);border-radius:var(--r)}
+.guide-src h2{font-size:var(--fs-sub);font-weight:500;text-transform:uppercase;line-height:var(--lh-sub);letter-spacing:var(--ls-sub)}
+.guide-src ul{display:grid;gap:var(--s2);margin-top:var(--s2)}
+.guide-src li{display:grid;gap:4px;font-size:var(--fs-body);line-height:var(--lh-body)}
+.guide-src a{width:fit-content;max-width:100%;overflow-wrap:anywhere;font-size:var(--fs-cap);line-height:var(--lh-cap);color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.guide-src a:active{color:var(--blue-press)}
+@media (hover:hover){ .guide-src a:hover{color:var(--blue-press)} }
+.guide__note{margin-top:var(--s3)}
+
+.guide-cta{display:grid;justify-items:start;gap:var(--s3);margin-top:var(--gap-l);padding:var(--s4);background:var(--white);border-radius:var(--r)}
+.guide-cta h2{margin:0}
+.guide-cta h2 i{font-style:normal;color:var(--blue)}
+.guide-cta p{margin-top:var(--s1);max-width:48ch;opacity:var(--dim)}
+.guide-cta .btn:active{background:var(--blue-press)}
+@media (hover:hover){ .guide-cta .btn:hover{background:var(--blue-press)} }
+@media (max-width:760px){
+  .guide-cta{justify-items:stretch;padding:var(--s3)}
+}
+
+.guide-more{margin-top:var(--gap-l)}
+.guide-more > h2{margin-bottom:var(--s3)}
+.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2)}
+.guide-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.guide-list{margin-top:var(--gap-s)}
+@media (max-width:1000px){ .guide-grid--3{grid-template-columns:minmax(0,1fr)} }
+@media (max-width:760px){ .guide-grid{grid-template-columns:minmax(0,1fr)} }
+
+.guide-card{display:flex;flex-direction:column;gap:var(--s1);min-width:0;padding:var(--s3);background:var(--white);border:1.5px solid transparent;border-radius:var(--r);transition:border-color .18s var(--ease)}
+.guide-card h2,.guide-card h3{font-size:var(--fs-sub);font-weight:500;text-transform:uppercase;line-height:var(--lh-sub);letter-spacing:var(--ls-sub);overflow-wrap:break-word;text-wrap:balance}
+.guide-card p{font-size:var(--fs-body);line-height:var(--lh-body);letter-spacing:var(--ls-body);opacity:var(--dim)}
+.guide-card__go{margin-top:auto;padding-top:var(--s1);font-size:var(--fs-body);font-weight:500;line-height:var(--lh-ui);color:var(--blue)}
+.guide-card:active{border-color:var(--blue)}
+@media (hover:hover){ .guide-card:hover{border-color:var(--blue)} }
+.guide-card:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media (max-width:760px){ .guide-card{padding:var(--s2)} .guide-src{padding:var(--s2)} }
