@@ -16,13 +16,14 @@ ${LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE
     <xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${r}"/>
   </url>`;
 const urls = rel.flatMap(r => LANGS.map((l) => entry(r, l)));
-// гиды есть на одном языке, поэтому без hreflang; список пишет build-guides.mjs, пока раздел не опубликован он пустой
+// статьи: группа адресов одной статьи на всех её языках, hreflang внутри группы; список пишет build-guides.mjs
 const guidesFile = path.join(root, 'tools', 'guides', 'published.json');
 const guides = fs.existsSync(guidesFile) ? JSON.parse(fs.readFileSync(guidesFile, 'utf8')) : [];
-urls.push(...guides.map((g) => `  <url>
-    <loc>${BASE}${g.rel}</loc>
+for (const g of guides) for (const r of Object.values(g.rels)) urls.push(`  <url>
+    <loc>${BASE}${r}</loc>
     <lastmod>${today}</lastmod>
-  </url>`));
+${Object.entries(g.rels).map(([l, x]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${BASE}${x}"/>`).join('\n')}${g.rels.en ? `\n    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE}${g.rels.en}"/>` : ''}
+  </url>`);
 fs.writeFileSync(path.join(root, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls.join('\n')}
@@ -46,8 +47,8 @@ ${LANGS.filter((l) => l !== 'en').map((l) => `- [Home, ${l}](${BASE}${pre(l)})`)
 ## Formats
 ${units.map((x) => `- [${x.t}](${BASE}units/${x.u.slug}): ${x.d}`).join('\n')}
 
-${guides.length ? `## Guides (in Russian)
-${guides.map((g) => `- [${g.title}](${BASE}${g.rel}): ${g.desc}`).join('\n')}
+${guides.length ? `## Articles for buyers (${Object.keys(guides[0].rels).join(', ')}; same paths under /<code>/guides/)
+${guides.map((g) => `- [${g.title.en || g.title.ru}](${BASE}${g.rels.en || g.rels.ru}): ${g.desc.en || g.desc.ru}`).join('\n')}
 
 ` : ''}## Other
 - [Privacy policy](${BASE}privacy)

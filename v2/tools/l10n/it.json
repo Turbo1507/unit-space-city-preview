@@ -445,7 +445,8 @@
   "unit.yield_lead": "Calcolo di&nbsp;esempio basato su&nbsp;prezzo, tariffa per notte e&nbsp;occupazione prevista di&nbsp;questa villa",
   "cxb.f1": "Formati delle ville a&nbsp;U1 Space Village",
   "cxb.f2": "Formati delle ville a&nbsp;U2 Nuanu Village",
-  "cxb.f3": "Formati delle ville a&nbsp;U3 Nyanyi Village"
+  "cxb.f3": "Formati delle ville a&nbsp;U3 Nyanyi Village",
+  "nav.guides": "Articoli"
  },
  "units": {
   "u1-studio": {

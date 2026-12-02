@@ -12,7 +12,7 @@
 .crumbs a:focus-visible,.guide a:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px}
 
 .guide__h1{max-width:900px;overflow-wrap:break-word}
-.guide__lead{margin-top:var(--s2);max-width:680px}
+.guide__lead{margin-top:var(--s2);max-width:none}
 
 /* статья: колонка чтения и содержание сбоку, пока хватает ширины */
 .guide__layout{display:grid;grid-template-columns:minmax(0,680px) minmax(0,1fr);gap:var(--gap-xl);align-items:start}
@@ -53,17 +53,42 @@
 
 .guide-more{margin-top:var(--gap-l)}
 .guide-more > h2{margin-bottom:var(--s3)}
-.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2)}
-.guide-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.guide-list{margin-top:var(--gap-s)}
-@media (max-width:1000px){ .guide-grid--3{grid-template-columns:minmax(0,1fr)} }
-@media (max-width:760px){ .guide-grid{grid-template-columns:minmax(0,1fr)} }
 
-.guide-card{display:flex;flex-direction:column;gap:var(--s1);min-width:0;padding:var(--s3);background:var(--white);border:1.5px solid transparent;border-radius:var(--r);transition:border-color .18s var(--ease)}
-.guide-card h2,.guide-card h3{font-size:var(--fs-sub);font-weight:500;text-transform:uppercase;line-height:var(--lh-sub);letter-spacing:var(--ls-sub);overflow-wrap:break-word;text-wrap:balance}
-.guide-card p{font-size:var(--fs-body);line-height:var(--lh-body);letter-spacing:var(--ls-body);opacity:var(--dim)}
-.guide-card__go{margin-top:auto;padding-top:var(--s1);font-size:var(--fs-body);font-weight:500;line-height:var(--lh-ui);color:var(--blue)}
+/* сетка карточек: список статей в 3 колонки, последняя плитка зовёт к подбору виллы */
+.guide-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2)}
+.guide-list{margin-top:var(--gap-s)}
+@media (max-width:1000px){
+  .guide-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .guide-list .guide-cta{grid-column:1 / -1}
+}
+@media (max-width:760px){ .guide-list{grid-template-columns:minmax(0,1fr)} }
+/* «Другие статьи» на планшете и телефоне — лента со свайпом, а не узкие колонки или стопка */
+@media (max-width:1000px){
+  .guide-grid--3{display:flex;gap:var(--s1);margin-inline:calc(var(--gut) * -1);padding-inline:var(--gut);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);overscroll-behavior-x:contain;scrollbar-width:none}
+  .guide-grid--3::-webkit-scrollbar{display:none}
+  .guide-grid--3 > .guide-card{flex:0 0 min(82%, 340px);scroll-snap-align:start}
+}
+
+/* карточка: фото вписано в белую подложку с отступом 8, радиус фото = 10 − 8 */
+.guide-card{display:flex;flex-direction:column;min-width:0;padding:var(--s1);background:var(--white);border:1.5px solid transparent;border-radius:var(--r);color:inherit;transition:border-color .3s var(--ease);-webkit-tap-highlight-color:transparent}
+.guide-card__media{display:block;aspect-ratio:3/2;border-radius:2px;overflow:hidden;background:var(--wash)}
+.guide-card__media picture{display:block;width:100%;height:100%}
+.guide-card__media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.guide-card__body{display:flex;flex:1;flex-direction:column;align-items:flex-start;gap:var(--s1);padding:var(--s2) var(--s2) var(--s2)}
+.guide-card__title{font-size:var(--fs-sub);font-weight:500;text-transform:uppercase;line-height:var(--lh-sub);letter-spacing:var(--ls-sub);overflow-wrap:break-word;text-wrap:balance;transition:color .3s var(--ease)}
+.guide-card__desc{display:block;font-size:var(--fs-body);line-height:1.25;letter-spacing:var(--ls-body);opacity:var(--dim)}
+.guide-card__go{margin-top:var(--s1);color:var(--blue);border-color:var(--blue);transition:background-color .3s var(--ease),color .3s var(--ease)}
 .guide-card:active{border-color:var(--blue)}
-@media (hover:hover){ .guide-card:hover{border-color:var(--blue)} }
+.guide-card:active .guide-card__go{background:var(--blue);color:var(--white)}
+@media (hover:hover){
+  .guide-card:hover{border-color:var(--blue)}
+  .guide-card:hover .guide-card__title{color:var(--blue)}
+  .guide-card:hover .guide-card__go{background:var(--blue);color:var(--white)}
+  .guide-card:hover .guide-card__media img{transform:scale(1.02)}
+}
 .guide-card:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
-@media (max-width:760px){ .guide-card{padding:var(--s2)} .guide-src{padding:var(--s2)} }
+
+/* плитка-призыв в конце списка: та же подложка, что у карточек */
+.guide-list .guide-cta{margin-top:0;align-content:start;padding:var(--s3)}
+.guide__note--list{margin-top:var(--s3);max-width:680px}
+@media (max-width:760px){ .guide-src{padding:var(--s2)} }

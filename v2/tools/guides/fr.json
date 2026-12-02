@@ -1,0 +1,410 @@
+{
+  "lang": "fr",
+  "ui": {
+    "section": "Articles",
+    "listTitle": "Acheter et posséder une villa à Bali : nos articles",
+    "home": "Accueil",
+    "read": "Lire l’article",
+    "toc": "Sommaire",
+    "sources": "Sources",
+    "more": "Autres articles",
+    "crumbsAria": "Fil d’Ariane",
+    "cta": "Trois résidences sur un même site, à côté de Nuanu Creative City, Bali"
+  },
+  "intro": "Ces articles répondent aux questions que se posent les acheteurs avant la transaction : quels droits sont accessibles à un étranger, comment évaluer la rentabilité d’un bien, quels documents demander, comment choisir un quartier, organiser un séjour de longue durée et tenir compte de la fiscalité.",
+  "note": "Les règles juridiques et fiscales sont présentées d’après les sources officielles disponibles au 25 novembre 2026. Ce texte ne constitue ni un avis juridique, ni un conseil fiscal, ni un conseil en investissement.",
+  "guides": [
+    {
+      "slug": "buy-villa-in-bali-as-foreigner",
+      "h1": "Acheter une villa à Bali quand on est étranger : le guide 2026",
+      "seoTitle": "Acheter une villa à Bali en tant qu’étranger (2026)",
+      "desc": "Les droits sur le logement et le terrain accessibles à un étranger en Indonésie, Hak Pakai et leasehold comparés, les documents à vérifier avant l’acompte.",
+      "lead": "Un étranger ne peut acquérir un logement en Indonésie que sous une forme prévue par la loi. Avant de choisir une villa, il faut donc vérifier non seulement le prix et la vue, mais aussi quel droit exact l’acheteur obtient, pour quelle durée et sur la base de quel document. La mention « freehold pour étranger » ne prouve rien à elle seule.",
+      "sections": [
+        {
+          "h": "Quels droits existent",
+          "p": [
+            "Le Hak Milik, droit de pleine propriété sur le terrain, est en règle générale réservé aux citoyens indonésiens. Les montages qui tentent de transférer un Hak Milik à un étranger par l’intermédiaire d’un prête-nom et de contre-lettres séparées dites « de protection » comportent un risque élevé : l’acheteur peut ne jamais obtenir le droit qui lui a été promis. Ne concluez pas ce type de montage sans l’avis indépendant d’un avocat indonésien.",
+            "Le PP 18/2021 ouvre à un étranger titulaire de documents d’immigration en cours de validité certaines formes de détention d’un logement. Selon le bien et le fondement juridique, il peut s’agir d’un Hak Pakai sur le terrain concerné ou d’un Hak Pakai fondé sur un accord prévu par la loi. La possibilité et les conditions dépendent du type de bien, des titres fonciers et des restrictions en vigueur.",
+            "Le leasehold est un droit d’usage contractuel, pour une durée convenue avec le propriétaire du terrain. Ce n’est pas un Hak Milik. Il faut lire le contrat en entier : durée, modalités de prolongation, redevance, droit de céder le contrat à l’acheteur suivant, possibilité de louer le logement, conséquences d’un manquement et sort des constructions à l’échéance.",
+            "Une PT PMA, société indonésienne à capitaux étrangers, peut détenir certains droits fonciers pour les besoins de son activité, mais l’existence de la société ne transforme pas le terrain en propriété personnelle de l’actionnaire étranger. L’immatriculation, l’activité autorisée, le capital et les autorisations doivent être vérifiés séparément."
+          ]
+        },
+        {
+          "h": "Ce qu’il faut demander avant de verser de l’argent",
+          "p": [
+            "Un extrait à jour et le certificat foncier, le type de droit, sa durée, le propriétaire, les charges, hypothèques et litiges ; demandez à un notaire/PPAT indépendant de vérifier les inscriptions auprès de l’administration foncière compétente.",
+            "Les limites cadastrales et la conformité réelle du terrain aux documents ; le zonage autorisé et la possibilité d’un usage résidentiel ou touristique à cette adresse précise.",
+            "Pour un bien achevé, les documents relatifs à la construction et attestant l’aptitude du bâtiment à l’usage ; pour un bien en construction, les autorisations, le projet, l’entrepreneur, le calendrier et les modalités de réception.",
+            "Le projet de contrat et toutes ses annexes avant l’acompte. Vérifiez la devise, les parties, les échéances de paiement, le remboursement, les pénalités, les délais de prolongation et la langue du contrat."
+          ]
+        },
+        {
+          "h": "La marche à suivre",
+          "p": [
+            "Définissez d’abord votre objectif : y vivre, louer ou combiner les deux. Choisissez ensuite la forme de droit adaptée et demandez à un juriste indépendant de confirmer qu’elle s’applique au bien concerné.",
+            "Demandez au vendeur d’indiquer par écrit le droit que vous acquérez et de fournir les documents à vérifier. Ne vous fiez ni aux promesses orales d’un agent, ni au mot « propriété » employé dans les annonces.",
+            "Attendez la vérification juridique des parties, du terrain, de l’usage autorisé et du contrat avant de signer quoi que ce soit et de transférer des fonds. Conservez les justificatifs de paiement et les versions signées de toutes les annexes."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Loi indonésienne n° 5/1960 portant dispositions fondamentales du droit agraire, notamment ses articles 21 et 26",
+          "url": "https://peraturan.bpk.go.id/Download/116465/UU0051960.pdf"
+        },
+        {
+          "label": "PP n° 18/2021, dont les règles sur le logement des étrangers",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-rental-yield",
+      "h1": "Rentabilité d’une villa à Bali : comment calculer le rendement net",
+      "seoTitle": "Rentabilité d’une villa à Bali : calculer le rendement net",
+      "desc": "Formules du revenu locatif brut et net, charges du propriétaire et trois scénarios de taux d’occupation. Pourquoi une projection n’est pas une garantie.",
+      "lead": "Le calcul de rentabilité ne commence pas par le prix de la nuitée, mais par trois questions : combien de nuits le bien sera réellement occupé, quelles charges l’exploitant et le propriétaire retiendront, et quel droit sur le bien est inclus dans le prix. Une projection aide à comparer les options, mais ne garantit pas le résultat futur.",
+      "sections": [
+        {
+          "h": "Distinguer chiffre d’affaires et revenu",
+          "p": [
+            "Dans un calcul simplifié, le chiffre d’affaires brut annuel est égal au prix moyen réel de la nuitée multiplié par le nombre de nuits payées. Pour le taux d’occupation, retenez les nuits payées sur l’année, et non le nombre maximal de nuits du calendrier.",
+            "Du chiffre d’affaires se déduisent les commissions des plateformes et de la société de gestion, le ménage et la blanchisserie, les charges courantes, l’entretien de la piscine et du jardin, les réparations, l’assurance, les impôts, les licences, les frais bancaires et une réserve pour le remplacement des équipements. Une partie de ces charges peut dépendre du contrat de gestion.",
+            "Le revenu net d’exploitation n’est pas la même chose que le rendement du capital investi. Pour comparer, divisez le revenu net annuel par le coût d’achat total, frais de transaction, mobilier, équipements et réserve initiale compris. En cas de crédit ou de paiement échelonné, présentez séparément les flux de trésorerie et le coût du financement."
+          ]
+        },
+        {
+          "h": "Établir trois scénarios",
+          "p": [
+            "Prudent : prix modérés, faible occupation, plusieurs semaines d’inactivité, réparations et lancement retardé. Central : des paramètres confirmés par des biens comparables et par le contrat de gestion. Optimiste : uniquement comme plafond, sans le présenter comme une promesse.",
+            "Pour chaque scénario, indiquez la source du prix de la nuitée, la saisonnalité, les nuits occupées estimées, la commission, les charges fixes et la date de collecte des données. Calculez à part la première année, qui peut comporter des frais de lancement et une période sans voyageurs.",
+            "Testez la sensibilité : que se passe-t-il si le taux d’occupation ou le prix moyen baisse, si les charges augmentent, si le bien ouvre plus tard, si le taux de change évolue ou si le droit foncier s’avère plus difficile à revendre ?"
+          ]
+        },
+        {
+          "h": "Ce qu’il faut demander à la société de gestion",
+          "p": [
+            "L’historique du chiffre d’affaires réel de biens comparables sur 12 à 24 mois, avec le quartier, le nombre de chambres, l’état, la saisonnalité et la mention des taxes et commissions incluses ou non.",
+            "Le projet de contrat de gestion : montant et assiette de la commission, liste des frais supplémentaires, qui paie les réparations, comment les réservations sont réparties et quand le propriétaire reçoit son rapport et ses fonds.",
+            "La confirmation que le bâtiment concerné et l’activité peuvent légalement servir à l’hébergement de courte durée, et l’identité du responsable des autorisations et déclarations correspondantes."
+          ]
+        },
+        {
+          "h": "Ce qu’il faut retenir",
+          "p": [
+            "L’achat peut convenir à une personne qui accepte le risque, prévoit d’occuper elle-même le bien et dispose d’une réserve pour l’entretien. Si l’opération n’est rentable qu’avec un taux d’occupation élevé, des prix en hausse constante ou l’absence de réparations, le modèle est trop fragile.",
+            "Comparez des indicateurs identiques et des droits identiques. Un prix bas peut s’expliquer par une durée de leasehold plus courte, une surface plus petite, des frais supplémentaires ou des restrictions sur la location."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Classification officielle des activités et des licences du secteur touristique, OSS Indonesia",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        },
+        {
+          "label": "PP n° 28/2025 sur les licences d’activité fondées sur le risque",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-total-cost",
+      "h1": "Prix d’une villa à Bali : comment calculer le coût total de l’achat",
+      "seoTitle": "Prix d’une villa à Bali : calculer le coût total d’achat",
+      "desc": "Ce que comprend le prix d’une villa à Bali et les frais à prévoir en plus : formalités, mobilier, exploitation, impôts et réserve pour les réparations.",
+      "lead": "Le prix affiché n’est que le point de départ. Pour connaître votre budget réel, comparez des biens équivalents selon le droit foncier, la durée, l’état d’avancement, l’équipement et les frais après la vente. Une même surface peut avoir un coût final et un niveau de risque différents.",
+      "sections": [
+        {
+          "h": "Ce qui compose le montant de la transaction",
+          "p": [
+            "Le prix de base peut inclure la construction, le mobilier, l’électroménager, le terrain ou le droit d’en user, ou au contraire en exclure une partie. Demandez un descriptif avec la surface, le plan, l’équipement, les finitions et la liste de ce qui est remis à l’acheteur.",
+            "Vérifiez le type de droit et la durée restante. En leasehold, le prix doit être comparé à celui d’un bien présentant une durée restante et des conditions de prolongation similaires. Pour le Hak Pakai et les autres droits enregistrés, il faut comparer le type de certificat et les restrictions.",
+            "Demandez une ventilation écrite des frais de notaire/PPAT, d’enregistrement, des impôts et taxes de la transaction, de traduction des documents, de virement bancaire et de conversion. Les frais dépendent du montage de la transaction, du statut des parties et des règles en vigueur ; ne vous fiez pas à un pourcentage unique tiré d’un article publicitaire."
+          ]
+        },
+        {
+          "h": "Les frais après l’achat",
+          "p": [
+            "Prévoyez l’entretien annuel, les charges courantes, l’assurance, la sécurité, le ménage, le jardin et la piscine, les réparations, la gestion, les frais bancaires et les impôts. En cas de location s’ajoutent le marketing, les commissions des plateformes, la préparation entre deux séjours et les licences.",
+            "Si vous achetez en cours de construction, prévoyez une marge de temps et d’argent pour un retard de livraison, le contrôle des défauts, le raccordement aux réseaux et le remplacement d’équipements. Demandez la liste de ce qui vaut achèvement des travaux et qui paie la correction des défauts.",
+            "Pour un calcul en euros ou dans une autre devise, indiquez la devise du contrat et l’échéancier des paiements. La conversion au taux du jour où vous lisez cet article ne correspond pas au prix de la transaction ; tenez compte de la conversion bancaire et de l’existence d’un moyen légal de transfert."
+          ]
+        },
+        {
+          "h": "Comment comparer deux villas",
+          "p": [
+            "Dressez un tableau commun : coût total d’acquisition, type et durée restante du droit, surface utile, état, délai de livraison, équipement, usage autorisé, charges annuelles, coût de la gestion et restrictions à la revente.",
+            "Comparez un bien achevé avec un bien achevé, et un bien en construction avec un projet au même stade et aux garanties contractuelles similaires. Ne comparez pas un prix publicitaire sans mobilier avec un prix « clés en main ».",
+            "Demandez si possible des devis séparés pour le bien et pour le terrain ; vérifiez qu’aucun paiement n’est compté deux fois et qu’aucun supplément obligatoire n’est caché dans les annexes."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP n° 18/2021 sur les droits fonciers et le logement",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "PP n° 34/2017 sur l’impôt sur le revenu tiré de la location de terrains et/ou de bâtiments",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        }
+      ]
+    },
+    {
+      "slug": "buy-or-rent-villa-bali",
+      "h1": "Acheter ou louer une villa à Bali : comment comparer les options",
+      "seoTitle": "Acheter ou louer une villa à Bali : comment comparer",
+      "desc": "Quand la location est plus souple que l’achat, quels frais intégrer au calcul et à partir de quelle durée de détention l’achat peut se justifier.",
+      "lead": "Il n’existe pas de réponse universelle du type « acheter est plus rentable » ou « louer coûte moins cher ». Le choix dépend du temps que vous passerez à Bali, de votre besoin de revenus locatifs, du coût d’entrée total de l’opération et de la nature du droit sur le bien.",
+      "sections": [
+        {
+          "h": "Quand la location peut être plus judicieuse",
+          "p": [
+            "Si vous n’avez pas encore choisi de quartier, venez quelques mois par an ou n’êtes pas sûr de la durée de votre installation, la location permet de tester le quotidien, les trajets, le bruit, l’humidité, Internet et la saisonnalité sans engager les dépenses importantes d’un achat.",
+            "Le locataire ne supporte généralement pas le risque de revente et ne répond pas des gros travaux, sauf disposition contraire du bail. En revanche, une location longue durée ne crée aucun droit sur le bien à la fin du contrat et peut comporter des restrictions sur les modifications, les invités et la prolongation.",
+            "Demandez un bail avec une durée précise, la liste des services inclus, les conditions du dépôt de garantie et du départ anticipé. Précisez qui paie les charges, l’entretien courant, l’entretien de la piscine, le ménage et la prolongation."
+          ]
+        },
+        {
+          "h": "Quand l’achat mérite d’être envisagé",
+          "p": [
+            "L’achat peut être pratique si vous séjournez souvent sur l’île, souhaitez une base permanente ou acceptez en connaissance de cause le rôle de propriétaire et les frais qui l’accompagnent. Si le bien doit être loué, il faut en plus un modèle d’exploitation légal, un exploitant, un entretien et un scénario financier réaliste.",
+            "Dans le calcul, retenez le prix d’achat total, les frais de transaction, le mobilier, l’entretien, les impôts, la gestion, les réparations, les périodes d’inoccupation et le coût du capital. À la fin de la période, tenez compte de la durée restante du droit, des éventuels frais de revente et de l’incertitude sur le prix de sortie.",
+            "Ne considérez pas la plus-value comme acquise et n’assimilez pas les loyers évités à un bénéfice net : le propriétaire paie l’entretien et assume le risque d’une évolution du prix et du droit."
+          ]
+        },
+        {
+          "h": "Comparer sur une même durée",
+          "p": [
+            "Choisissez une période, par exemple la durée réelle de votre séjour plutôt que « dix ans » arbitraires. Calculez le coût de la location sur cette durée avec une éventuelle hausse du loyer et comparez-le au coût d’achat et de détention sur la même période.",
+            "Pour l’achat, établissez trois scénarios de valeur résiduelle : sans hausse, baisse modérée, et hausse uniquement comme variante complémentaire. Pour la location, tenez compte des prolongations, des changements de logement et d’une possible hausse du loyer.",
+            "Testez la sensibilité au taux de change, à un changement de vos projets personnels, aux périodes d’inoccupation et aux frais de réparation. Si le résultat ne tient qu’à une seule hypothèse optimiste, la décision est fragile."
+          ]
+        },
+        {
+          "h": "La décision avant l’acompte",
+          "p": [
+            "Louez d’abord dans le quartier envisagé et testez les trajets aux heures qui vous concernent. Obtenez ensuite les documents d’achat et le calcul du budget complet. Comparez non seulement le prix et la taille de la maison, mais aussi le droit, sa durée, les possibilités d’usage et de sortie de l’opération.",
+            "Si vous achetez pour y vivre, vérifiez séparément que votre statut d’immigration permet la durée de séjour prévue : posséder un bien ne remplace ni un visa ni un titre de séjour."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP n° 18/2021 sur les formes de droits des étrangers sur le logement",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "Liste officielle des visas d’immigration indonésiens",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        }
+      ]
+    },
+    {
+      "slug": "buy-off-plan-villa-bali",
+      "h1": "Acheter une villa sur plan à Bali en toute sécurité",
+      "seoTitle": "Acheter une villa sur plan à Bali en toute sécurité",
+      "desc": "Promoteur, droits sur le terrain, autorisations, échéancier et contrat : ce qu’il faut vérifier avant d’acheter une villa sur plan (off-plan) en Indonésie.",
+      "lead": "Acheter avant la fin des travaux permet de choisir un bien plus tôt, mais une partie du risque passe à l’acheteur : la maison ne peut pas encore être visitée, et les délais, la qualité et les autorisations dépendent des documents et de l’exécution du projet. Avant l’acompte, vérifiez non seulement la société venderesse, mais aussi le terrain, le chantier et le contrat.",
+      "sections": [
+        {
+          "h": "Vérifier les parties et le terrain",
+          "p": [
+            "Identifiez la personne morale qui signe le contrat, ses pouvoirs et ses liens avec le promoteur, le propriétaire du terrain et le futur exploitant. Vérifiez les données d’immatriculation, l’adresse pour les notifications et le compte bancaire du bénéficiaire.",
+            "Contrôlez le certificat du terrain, le type de droit, sa durée, les charges, les limites et l’accord du titulaire du droit pour le projet. Qualifier un terrain d’« investissement » dans une publicité ne prouve pas qu’on peut y construire des logements ou y accueillir des touristes.",
+            "Demandez une confirmation à jour du zonage et de l’usage autorisé, ainsi que les autorisations et validations applicables. En Indonésie, la construction relève du système PBG et SLF ; la liste exacte des documents et le stade de leur obtention dépendent du projet et des exigences locales."
+          ]
+        },
+        {
+          "h": "Évaluer le contrat et l’échéancier",
+          "p": [
+            "Le contrat doit définir le bien et son descriptif, les étapes des travaux, la date de livraison, les tolérances de surface et de finitions, les modalités d’inspection, la correction des défauts et les documents remis à l’acheteur à l’achèvement.",
+            "Vérifiez les conséquences d’un retard de chacune des parties, les motifs de suspension, la force majeure, la résiliation et le remboursement. Précisez comment les paiements sont liés aux étapes de construction confirmées et qui atteste leur réalisation.",
+            "Fixez la devise, les commissions, les impôts et tous les paiements supplémentaires. Ne considérez pas la brochure, les échanges avec le commercial ou les visuels comme faisant partie du contrat si le descriptif et les promesses ne figurent pas dans les documents signés."
+          ]
+        },
+        {
+          "h": "Vérifier que la location promise est possible",
+          "p": [
+            "Si le vendeur présente des revenus futurs, vérifiez séparément si l’usage du bâtiment et l’hébergement de courte durée sont autorisés, qui obtient les autorisations d’activité nécessaires et qui est responsable de leur renouvellement et des déclarations.",
+            "Obtenez le projet de contrat de gestion : commission, charges, réservations du propriétaire, réparations, rapports, assurance et conditions de résiliation. Le rendement affiché dans une présentation doit s’accompagner des hypothèses de calcul et ne constitue pas une garantie si le promoteur ne prend pas d’engagement juridiquement contraignant."
+          ]
+        },
+        {
+          "h": "Réception et contrôle indépendant",
+          "p": [
+            "Avant de payer la dernière échéance, faites réaliser une inspection indépendante de la qualité et une vérification de conformité au descriptif. Consignez les défauts dans un procès-verbal, fixez des délais de correction et précisez quels documents attestent que le bien peut être exploité en toute sécurité.",
+            "Confiez à un juriste indonésien indépendant la vérification du contrat et du terrain ; à un spécialiste du bâtiment, celle du projet et des étapes ; à un notaire/PPAT, les formalités du transfert des droits. Ne vous limitez pas au juriste proposé par le vendeur."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP n° 16/2021 sur la réglementation de la construction, PBG et SLF",
+          "url": "https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021"
+        },
+        {
+          "label": "PP n° 28/2025 sur les licences d’activité fondées sur le risque",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia, classification officielle de l’activité « Villa »",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "where-to-buy-villa-in-bali",
+      "h1": "Où acheter une villa à Bali : choisir le quartier selon votre projet",
+      "seoTitle": "Où acheter une villa à Bali : bien choisir son quartier",
+      "desc": "Le sud, le centre et l’ouest de Bali comparés selon le mode de vie, les infrastructures et les contraintes pratiques. Les questions à vérifier sur place.",
+      "lead": "Le « meilleur quartier de Bali » dépend de l’usage que vous ferez de la villa. Pour y vivre, l’école, la clinique et la route comptent ; pour les vacances, la plage, les restaurants et le calme ; pour la location, l’accessibilité, la demande saisonnière et le modèle d’hébergement autorisé. Définissez d’abord votre projet, puis comparez les lieux.",
+      "sections": [
+        {
+          "h": "Canggu et Seminyak",
+          "p": [
+            "Ces quartiers sont souvent choisis pour leurs cafés, leurs services, leur vie sociale animée et l’accès aux plages. Vérifiez le bruit, la densité du bâti, les embouteillages et le temps de trajet réel vers les lieux utiles aux heures de pointe.",
+            "Pour un acheteur, il est important de savoir si le terrain concerné respecte le zonage local et si le bien peut être utilisé comme le prévoit le plan financier. La popularité d’un quartier ne garantit à elle seule ni le taux d’occupation ni la hausse des prix."
+          ]
+        },
+        {
+          "h": "Uluwatu et la péninsule sud",
+          "p": [
+            "Le secteur attire par ses paysages côtiers et sa culture surf. Mais les distances, le relief, l’accès à l’eau et aux infrastructures peuvent varier nettement, même entre biens voisins. Examinez l’accès routier, l’alimentation en eau, la stabilité de la pente et les conditions selon la saison.",
+            "Ne vous fiez pas à la mention « vue sur l’océan » sans vérifier les limites du terrain, les constructions futures devant la parcelle et le maintien de la vue."
+          ]
+        },
+        {
+          "h": "Ubud et l’intérieur de l’île",
+          "p": [
+            "Le centre de l’île peut convenir à ceux qui recherchent un environnement verdoyant, des lieux culturels et un rythme plus paisible. Il est particulièrement important d’y évaluer l’éloignement de la mer, l’état des routes, l’humidité, le drainage et la proximité des services du quotidien.",
+            "Comparez non pas un nom de quartier abstrait, mais le temps réel jusqu’à l’école, la clinique, le magasin et le lieu de travail, à la saison des pluies comme un jour ordinaire."
+          ]
+        },
+        {
+          "h": "Tabanan et l’ouest de Bali",
+          "p": [
+            "La côte ouest est choisie pour ses espaces plus vastes et ses paysages ruraux. Les infrastructures et les trajets vers les lieux centraux prisés peuvent différer de l’image habituelle des quartiers du sud. Vérifiez les transports, l’accès aux services toute l’année et les projets d’aménagement autour du terrain.",
+            "Si le projet se trouve près d’un grand site culturel ou éducatif, vérifiez ses horaires, son accessibilité pour les résidents et la distance par l’itinéraire réel."
+          ]
+        },
+        {
+          "h": "Plan de visite avant de décider",
+          "p": [
+            "Passez plusieurs jours dans le quartier choisi plutôt qu’une seule courte visite. Visitez le bien le matin, le soir et après la pluie ; vérifiez le bruit, les odeurs, le drainage, Internet, l’éclairage, la sécurité, l’accès et les chantiers voisins.",
+            "Tracez l’itinéraire vers les lieux que vous fréquenterez chaque semaine et chronométrez-le en conditions réelles. Demandez la carte de zonage, vérifiez les documents du terrain et discutez des risques liés aux alentours avec un spécialiste indépendant.",
+            "Pour un investissement, comparez des biens similaires et des statistiques d’exploitation réelles ; pour y vivre, le confort au quotidien. Ne mélangez pas ces critères dans un seul classement."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Page générale OSS sur les licences de l’activité de villa",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "indonesia-visas-property-owners",
+      "h1": "Visa et propriété à Bali : ce que l’achat d’une villa vous apporte",
+      "seoTitle": "Visa pour propriétaires à Bali : ce que permet l’achat",
+      "desc": "Acheter une villa ne donne pas à lui seul le droit de vivre ou de travailler en Indonésie. Comment choisir son visa et où vérifier les exigences.",
+      "lead": "Le droit sur un logement et le statut d’immigration sont deux questions distinctes. L’achat d’une villa ne remplace pas à lui seul un visa, un titre de séjour ou un permis de travail. Le choix de la bonne option dépend du but du voyage, de sa durée, de la source de vos revenus et des exigences actuelles des services de l’immigration.",
+      "sections": [
+        {
+          "h": "Définir d’abord le but du séjour",
+          "p": [
+            "Les courts séjours, la résidence de longue durée, le travail à distance, l’investissement ou le travail pour une société indonésienne peuvent relever de catégories de visas et d’autorisations différentes. Le nom du visa et son code comptent : une description similaire dans le langage courant n’implique pas des droits identiques.",
+            "Sur le site officiel de l’immigration, vérifiez la catégorie en vigueur, la durée autorisée, la possibilité de prolongation ou de changement de statut, le sponsor, la preuve de ressources et les restrictions d’activité. Les exigences peuvent évoluer : ne vous fiez pas à d’anciens articles comme seule source."
+          ]
+        },
+        {
+          "h": "Ce qu’il ne faut pas présumer",
+          "p": [
+            "Posséder un bien ne donne pas automatiquement le droit de vivre en permanence sur l’île et ne garantit pas l’obtention d’un visa. Même si une catégorie de visa accepte un bien immobilier comme élément de la preuve de ressources ou des conditions, cela ne signifie pas que n’importe quelle villa convient, ni que l’achat suffit à lui seul.",
+            "Un statut de touriste ou de visiteur ne peut généralement pas être considéré comme une autorisation d’exercer un travail rémunéré en Indonésie. Pour le travail à distance, la direction d’une société, la prestation de services ou des revenus tirés d’une activité locale, vérifiez les activités autorisées par la catégorie de visa concernée.",
+            "Le statut d’immigration, la fiscalité et la détention d’une société sont liés, mais ne se confondent pas. La résidence fiscale dépend de la législation et des circonstances du séjour, et pas seulement de la possession d’un bien."
+          ]
+        },
+        {
+          "h": "La marche à suivre pour vérifier",
+          "p": [
+            "Formulez votre projet : combien de mois par an vous serez en Indonésie, si vous allez y travailler, percevoir des revenus d’une société locale, louer votre logement et faire venir votre famille.",
+            "Confrontez ce projet à la liste officielle des visas et aux règles publiées sur le site de la Direction générale de l’immigration. Notez la date de vérification et conservez la page ou le document officiel.",
+            "Avant de déposer la demande, demandez à un consultant en immigration agréé ou à un avocat de confirmer par écrit la catégorie, les documents, le coût, les délais et les restrictions. Renseignez-vous sur les conséquences d’un dépassement de séjour et sur la procédure de prolongation."
+          ]
+        },
+        {
+          "h": "Comment lire les promesses du vendeur",
+          "p": [
+            "Si le vendeur associe la propriété d’une villa à un « titre de séjour », demandez le code exact du visa, la source officielle, les critères d’admissibilité, les exigences de prix ou de forme de propriété et la confirmation que le bien concerné y répond.",
+            "N’intégrez pas une économie sur le visa ou l’obtention garantie d’un statut de résident dans le calcul de l’achat sans la confirmation écrite d’un spécialiste compétent."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Liste officielle des catégories de visas indonésiens, Direction de l’immigration",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        },
+        {
+          "label": "Communication officielle de l’immigration sur le visa E33G pour les travailleurs à distance",
+          "url": "https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/"
+        },
+        {
+          "label": "PP n° 18/2021, exigences relatives aux documents d’immigration du propriétaire étranger d’un logement",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-owner-taxes-costs",
+      "h1": "Impôts et charges d’un propriétaire de villa à Bali",
+      "seoTitle": "Impôts et charges d’un propriétaire de villa à Bali",
+      "desc": "Questions fiscales et pratiques quand un étranger achète, détient ou met en location une villa, et ce qu’il faut vérifier avec un expert indonésien.",
+      "lead": "La fiscalité dépend de qui détient le bien, du droit enregistré, de qui perçoit les revenus locatifs et de la façon dont l’activité est organisée. Un « taux d’imposition de la villa » fixe, sans description de la transaction, peut donc induire l’acheteur en erreur. Avant l’achat, demandez un tableau écrit des impôts et des charges propre à votre structure.",
+      "sections": [
+        {
+          "h": "Distinguer les étapes et les types de paiements",
+          "p": [
+            "À l’achat, des paiements peuvent être liés au transfert des droits, à l’enregistrement, aux formalités notariales, au virement et au règlement bancaire. Leur nature exacte et leur répartition entre les parties dépendent de la transaction et des règles en vigueur.",
+            "Pendant la détention, vérifiez les taxes locales et foncières annuelles, l’entretien des parties communes, les charges courantes, l’assurance, l’entretien et les réparations. Précisez au nom de qui les factures sont émises et qui doit déposer les déclarations.",
+            "En cas de location, vérifiez l’imposition des revenus, les obligations de retenue à la source et de déclaration, l’immatriculation de l’activité et les taxes touristiques applicables. Il existe une règle officielle sur les revenus de la location de terrains et/ou de bâtiments, mais son application à un modèle précis doit être confirmée par un fiscaliste.",
+            "Si le bien est détenu par une société, le calcul peut différer d’une détention en nom propre : s’ajoutent la comptabilité, l’impôt sur les sociétés et les exigences en matière de licences. Ne transposez pas à une société les conclusions valables pour un propriétaire particulier."
+          ]
+        },
+        {
+          "h": "Ce qu’il faut transmettre au comptable ou au conseiller",
+          "p": [
+            "La nationalité et la résidence fiscale du propriétaire, le statut de personne morale ou de personne physique, le type de droit foncier, le projet de contrat et la durée de détention envisagée.",
+            "Le plan d’utilisation : résidence personnelle, location longue durée, hébergement de courte durée ou formule mixte ; qui sera l’exploitant et où les paiements seront encaissés.",
+            "Le pays de résidence fiscale du propriétaire et l’existence de conventions visant à éviter la double imposition, le cas échéant. Des obligations fiscales peuvent naître dans plus d’un pays."
+          ]
+        },
+        {
+          "h": "Les charges d’exploitation souvent oubliées",
+          "p": [
+            "La gestion et les commissions des plateformes, le ménage et le linge, le personnel, la piscine et le jardin, l’eau et l’électricité, Internet, les réparations, l’assurance, les frais bancaires, le remplacement du mobilier et de l’électroménager.",
+            "Les périodes sans locataires, les frais de lancement, les services juridiques et comptables, les licences et la réserve pour gros travaux. Calculez le montant de la réserve d’après un devis et l’âge du bien, et non d’après un pourcentage publicitaire universel."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP n° 34/2017 sur l’impôt sur le revenu tiré de la location de terrains et/ou de bâtiments",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        },
+        {
+          "label": "PP n° 28/2025 sur les licences d’activité fondées sur le risque",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia : classification des activités touristiques et des villas",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "lang": "tr",
+  "ui": {
+    "section": "Makaleler",
+    "listTitle": "Bali'de Villa Satın Alma ve Mülk Sahipliği Rehberi",
+    "home": "Ana sayfa",
+    "read": "Makaleyi okuyun",
+    "toc": "İçindekiler",
+    "sources": "Kaynaklar",
+    "more": "Diğer makaleler",
+    "crumbsAria": "Bölüm içi gezinme",
+    "cta": "Nuanu Creative City yakınında, tek bölgede üç konut kompleksi, Bali"
+  },
+  "intro": "Bu yazılar, alıcıların satın alma öncesinde sorduğu sorulara yanıt verir: bir yabancı hangi haklara sahip olabilir, mülkün ekonomisi nasıl değerlendirilir, hangi belgeler istenmelidir, bölge nasıl seçilir, uzun süreli kalış nasıl düzenlenir ve vergiler nasıl hesaba katılır.",
+  "note": "Hukuki ve vergisel kurallar, 25 Kasım 2026 itibarıyla erişilebilen resmi kaynaklara göre aktarılmıştır. Bu metin hukuki, vergisel veya yatırım danışmanlığı niteliği taşımaz.",
+  "guides": [
+    {
+      "slug": "buy-villa-in-bali-as-foreigner",
+      "h1": "Yabancı olarak Bali'de villa nasıl satın alınır: 2026 rehberi",
+      "seoTitle": "Yabancı Olarak Bali'de Villa Satın Alma Rehberi 2026",
+      "desc": "Endonezya'da yabancıların sahip olabileceği konut ve arazi hakları, Hak Pakai ile leasehold arasındaki fark ve kaporadan önce kontrol edilecek belgeler.",
+      "lead": "Bir yabancı, Endonezya'da konutu ancak kanunun öngördüğü biçimde edinebilir. Bu nedenle villa seçmeden önce yalnızca fiyatı ve manzarayı değil, alıcının tam olarak hangi hakkı, ne kadar süreyle ve hangi belgeye dayanarak elde ettiğini de netleştirmek önemlidir. “Yabancıya freehold” ifadesi tek başına hiçbir şeyi kanıtlamaz.",
+      "sections": [
+        {
+          "h": "Hangi haklar mevcut",
+          "p": [
+            "Hak Milik, yani arazi üzerindeki tam mülkiyet hakkı, genel olarak Endonezya vatandaşlarına tanınır. Hak Milik'i bir yabancıya göstermelik (nominee) bir malik ve ayrı “güvence” senetleri aracılığıyla devretmeye çalışan işlemler yüksek risk taşır: alıcı, kendisine vaat edilen hakkı elde edemeyebilir. Bağımsız bir Endonezyalı avukatın görüşü olmadan bu tür yapılar kurmayın.",
+            "PP 18/2021, geçerli göçmenlik belgelerine sahip yabancılara konut üzerinde belirli sahiplik biçimlerine imkân tanır. Mülke ve hukuki dayanağa bağlı olarak bu, ilgili arsa üzerinde Hak Pakai ya da kanunda öngörülen bir sözleşmeye dayanan Hak Pakai olabilir. Bu imkânın olup olmadığı ve koşulları mülkün türüne, arazi belgelerine ve yürürlükteki kısıtlamalara bağlıdır.",
+            "Leasehold, arsa sahibiyle kararlaştırılan süre boyunca geçerli, sözleşmeye dayalı bir kullanım hakkıdır. Hak Milik değildir. Sözleşmeyi baştan sona okumak gerekir: süre, uzatma usulü, bedel, sözleşmeyi sonraki alıcıya devretme hakkı, konutu kiraya verme olanağı, ihlalin sonuçları ve süre sonunda yapıların akıbeti.",
+            "PT PMA, yani yabancı sermayeli Endonezya şirketi, şirketin faaliyetleri için belirli arazi haklarına sahip olabilir; ancak şirketin varlığı tek başına arsayı yabancı hissedarın kişisel mülkü hâline getirmez. Şirket tescili, izin verilen faaliyet türü, sermaye ve izinler ayrıca incelenmelidir."
+          ]
+        },
+        {
+          "h": "Para ödemeden önce neler istenmeli",
+          "p": [
+            "Güncel kayıt dökümü ve arazi sertifikası; hakkın türü, süresi, maliki, takyidatlar, ipotekler ve uyuşmazlıklar. Kayıtları yetkili arazi idaresi üzerinden bağımsız bir noter/PPAT'ye kontrol ettirin.",
+            "Kadastro sınırları ve arsanın fiilen belgelere uygunluğu; izin verilen imar durumu ve tam olarak bu adreste konut ya da turistik kullanımın mümkün olup olmadığı.",
+            "Tamamlanmış bir mülk için inşaata ve kullanıma uygunluğa ilişkin belgeler; inşaatı süren bir mülk için izinler, proje, yüklenici, iş takvimi ve teslim alma usulü.",
+            "Kaporadan önce sözleşme taslağı ve tüm ekleri. Para birimini, tarafları, ödeme aşamalarını, paranın iadesini, cezaları, uzatma sürelerini ve sözleşme dilini kontrol edin."
+          ]
+        },
+        {
+          "h": "Basit bir yol haritası",
+          "p": [
+            "Önce amacınızı belirleyin: yaşamak, kiraya vermek ya da ikisini birleştirmek. Ardından uygun hak biçimini seçin ve bağımsız bir avukattan bunun söz konusu mülke uygulanabilirliğini teyit etmesini isteyin.",
+            "Satıcıdan, edindiğiniz hakkı yazılı olarak belirtmesini ve kontrol için belgeleri vermesini isteyin. Emlak danışmanının sözlü vaatlerine veya reklamdaki “mülkiyet” kelimesine dayanmayın.",
+            "Taraflar, arsa, izin verilen kullanım ve sözleşme hukuki incelemeden geçmeden imza atmayın ve para göndermeyin. Ödeme belgelerini ve tüm eklerin imzalı nüshalarını saklayın."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Endonezya'nın 5/1960 sayılı Temel Tarım Hükümleri Kanunu, 21. ve 26. maddeler dahil",
+          "url": "https://peraturan.bpk.go.id/Download/116465/UU0051960.pdf"
+        },
+        {
+          "label": "PP 18/2021, yabancıların konut edinimine ilişkin kurallar dahil",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-rental-yield",
+      "h1": "Bali'de villa kira getirisi: net sonuç nasıl hesaplanır",
+      "seoTitle": "Bali'de Villa Kira Getirisi: Net Getiri Nasıl Hesaplanır",
+      "desc": "Brüt ve net kira gelirinin formülleri, mal sahibinin giderleri ve üç doluluk senaryosu. Bir getiri tahmini neden garanti anlamına gelmez, anlatıyoruz.",
+      "lead": "Getiri hesabı gecelik fiyatla değil, üç sorunun yanıtıyla başlar: mülk gerçekte kaç gece dolu olacak, işletmeci ve mal sahibi payından hangi giderler düşülecek ve fiyata hangi mülkiyet hakkı dahil. Tahmin, seçenekleri karşılaştırmaya yardımcı olur ancak gelecekteki sonucu garanti etmez.",
+      "sections": [
+        {
+          "h": "Hasılat ile geliri birbirinden ayırın",
+          "p": [
+            "Basitleştirilmiş hesapta yıllık brüt hasılat, gerçekleşen ortalama gecelik fiyatın ödenmiş gece sayısıyla çarpımına eşittir. Doluluk hesabı için takvimdeki azami gece sayısını değil, yıl içinde ödenmiş geceleri kullanın.",
+            "Hasılattan platform ve yönetim şirketi komisyonları, temizlik ve çamaşırhane, faturalar, havuz ve bahçe bakımı, onarım, sigorta, vergiler, lisanslama, banka masrafları ve ekipman yenileme rezervi düşülür. Giderlerin bir kısmı yönetim sözleşmesine bağlı olabilir.",
+            "Net faaliyet geliri, yatırılan sermayenin getirisiyle aynı şey değildir. Karşılaştırma için yıllık net geliri; işlem masrafları, mobilya, ekipman ve başlangıç rezervi dahil toplam satın alma maliyetine bölün. Kredi ya da taksitli ödeme varsa nakit akışını ve finansman maliyetini ayrıca gösterin."
+          ]
+        },
+        {
+          "h": "Üç senaryo hazırlayın",
+          "p": [
+            "Temkinli: orta düzey fiyatlar, düşük doluluk, birkaç haftalık boş dönem, onarım ve açılışta gecikme. Temel: karşılaştırılabilir mülkler ve yönetim sözleşmesiyle doğrulanmış parametreler. İyimser: yalnızca üst sınır olarak ve bir vaat gibi sunulmadan.",
+            "Her senaryoda gecelik fiyatın kaynağını, sezonluk dalgalanmayı, öngörülen dolu geceleri, komisyonu, sabit giderleri ve verilerin toplandığı tarihi belirtin. Açılış giderlerinin ve misafirsiz bir dönemin yaşanabileceği ilk yılı ayrıca hesaplayın.",
+            "Duyarlılığı test edin: doluluk veya ortalama fiyat düştüğünde, giderler arttığında, mülk daha geç açıldığında, döviz kuru değiştiğinde ya da arazi hakkının yeniden satışı zorlaştığında sonucun ne olacağına bakın."
+          ]
+        },
+        {
+          "h": "Yönetim şirketinden neler istenmeli",
+          "p": [
+            "Karşılaştırılabilir mülklerin son 12–24 aydaki gerçekleşen hasılat geçmişi; bölge, yatak odası sayısı, mülkün durumu, sezonluk dağılım ve vergilerle komisyonların dahil olup olmadığı belirtilerek.",
+            "Yönetim sözleşmesi taslağı: komisyonun oranı ve hangi tutar üzerinden hesaplandığı, ek ödemelerin listesi, onarımı kimin ödediği, rezervasyonların nasıl dağıtıldığı ve mal sahibinin raporu ve parayı ne zaman aldığı.",
+            "Söz konusu binanın ve faaliyetin kısa süreli konaklama için yasal olarak kullanılabileceğine ve ilgili izinlerle raporlamadan kimin sorumlu olduğuna dair teyit."
+          ]
+        },
+        {
+          "h": "Alıcı için sonuç",
+          "p": [
+            "Bu satın alma, riski kabul eden, mülkü kendisi de kullanmayı planlayan ve bakım için rezervi olan biri için uygun olabilir. Hesap ancak yüksek doluluk, sürekli artan fiyatlar ya da hiç onarım gerekmemesi varsayımıyla tutuyorsa model fazla kırılgandır.",
+            "Aynı göstergeleri ve aynı hakları karşılaştırın. Düşük fiyatın nedeni daha kısa bir leasehold süresi, daha küçük alan, ek giderler veya kiralama kısıtlamaları olabilir."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Turizm sektöründe faaliyetlerin ve lisanslamanın resmi sınıflandırması, OSS Indonesia",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        },
+        {
+          "label": "Risk bazlı işletme lisanslamasına ilişkin PP 28/2025",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-total-cost",
+      "h1": "Bali'de bir villa kaça mal olur: toplam satın alma maliyetini hesaplıyoruz",
+      "seoTitle": "Bali'de Villa Fiyatları: Toplam Satın Alma Maliyeti",
+      "desc": "Bali'de villa fiyatına neler dahildir ve hangi giderler eklenmelidir: işlem masrafları, mobilya, işletme giderleri, vergiler ve onarım rezervi.",
+      "lead": "İlandaki fiyat hesabın yalnızca başlangıcıdır. Gerçek bütçeyi anlamak için benzer mülkleri arazi hakkı, süre, tamamlanma durumu, donanım ve satış sonrası giderler açısından karşılaştırın. Aynı büyüklükteki mülklerin toplam maliyeti ve riski farklı olabilir.",
+      "sections": [
+        {
+          "h": "İşlem bedeli nelerden oluşur",
+          "p": [
+            "Taban fiyat; yapıyı, mobilyayı, beyaz eşya ve elektroniği, arsayı ya da arsanın kullanım hakkını içerebilir veya bunların bir kısmını içermeyebilir. Alan, plan, donanım, ince işler ve alıcıya devredilen her şeyin listesini içeren bir şartname isteyin.",
+            "Hakkın türünü ve kalan süresini kontrol edin. Leasehold'da fiyat, kalan süresi ve uzatma koşulları benzer bir mülkle kıyaslanabilir olmalıdır. Hak Pakai ve diğer tescilli haklarda sertifika türü ve kısıtlamalar karşılaştırılmalıdır.",
+            "Noter/PPAT, tescil, işlem vergi ve harçları, belge tercümesi, banka havalesi ve döviz çevrimi giderlerinin yazılı dökümünü isteyin. Ödeme kalemleri işlemin yapısına, tarafların statüsüne ve yürürlükteki kurallara bağlıdır; bir reklam yazısındaki tek bir yüzdeye güvenmeyin."
+          ]
+        },
+        {
+          "h": "Satın alma sonrası giderler",
+          "p": [
+            "Yıllık bakım, faturalar, sigorta, güvenlik, temizlik, bahçe ve havuz, onarım, yönetim, banka masrafları ve vergileri hesaba katın. Kiraya verilecekse pazarlama, platform komisyonları, misafirler arasındaki hazırlık ve lisans giderleri de eklenir.",
+            "İnşaat aşamasında satın alıyorsanız teslimdeki gecikme, kusur kontrolü, altyapı bağlantıları ve ekipman yenileme için zaman ve para rezervi ayırın. Hangi durumun işlerin tamamlanması sayılacağını ve kusurların giderilmesini kimin ödeyeceğini gösteren bir liste isteyin.",
+            "Türk lirası veya başka bir para birimiyle hesap yaparken sözleşmenin para birimini ve ödeme takvimini gösterin. Makaleyi okuduğunuz günün kuruyla yapılan çevrim işlem fiyatı değildir; bankadaki döviz çevrimini ve yasal bir transfer yolunun bulunup bulunmadığını dikkate alın."
+          ]
+        },
+        {
+          "h": "İki villa nasıl karşılaştırılır",
+          "p": [
+            "Ortak bir tablo hazırlayın: toplam giriş maliyeti, hakkın türü ve kalan süresi, kullanılabilir alan, durum, teslime kalan süre, donanım, izin verilen kullanım, yıllık giderler, yönetim maliyeti ve yeniden satış kısıtlamaları.",
+            "Tamamlanmış mülkü tamamlanmış mülkle, inşaatı süren mülkü ise aynı aşamadaki ve benzer sözleşmesel güvencelere sahip bir projeyle karşılaştırın. Mobilyasız reklam fiyatını “anahtar teslim” fiyatla kıyaslamayın.",
+            "Mümkünse yapı ve arsa için ayrı maliyet dökümleri isteyin; ödemelerin iki kez sayılıp sayılmadığını ve eklerde zorunlu ek ödemelerin gizlenip gizlenmediğini kontrol edin."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Arazi ve konut haklarına ilişkin PP 18/2021",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "Arazi ve/veya bina kiralamasından elde edilen gelirin vergilendirilmesine ilişkin PP 34/2017",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        }
+      ]
+    },
+    {
+      "slug": "buy-or-rent-villa-bali",
+      "h1": "Bali'de villa almak mı, kiralamak mı: seçenekler nasıl karşılaştırılır",
+      "seoTitle": "Bali'de Villa Almak mı, Kiralamak mı? Nasıl Karşılaştırılır",
+      "desc": "Kiralama ne zaman satın almaktan daha esnektir, hesaba hangi giderler katılmalıdır ve satın alma hangi sahiplik süresinde anlamlı olabilir.",
+      "lead": "“Satın almak daha kârlı” ya da “kiralamak daha ucuz” şeklinde evrensel bir yanıt yoktur. Seçim; Bali'de ne kadar süre yaşayacağınıza, misafirlerden gelir elde etmek isteyip istemediğinize, işleme toplam giriş maliyetine ve mülk üzerindeki hakkın nasıl kurgulandığına bağlıdır.",
+      "sections": [
+        {
+          "h": "Kiralama ne zaman daha mantıklı olabilir",
+          "p": [
+            "Henüz bölge seçmediyseniz, yılda birkaç ay geliyorsanız ya da taşınma zamanınız belirsizse kiralama; büyük satın alma masraflarına girmeden günlük yaşamı, yolu, gürültüyü, nemi, interneti ve sezonluk değişimi denemenizi sağlar.",
+            "Sözleşmede aksi belirtilmedikçe kiracı genellikle yeniden satış riskini taşımaz ve büyük çaplı onarımlardan sorumlu olmaz. Buna karşılık uzun süreli kiralama, sözleşme bittikten sonra mülk üzerinde bir hak doğurmaz ve değişiklik, misafir ve uzatma konularında kısıtlamalar içerebilir.",
+            "Kesin süreyi, dahil hizmetlerin listesini, depozito ve erken çıkış koşullarını içeren bir sözleşme isteyin. Faturaları, olağan onarımları, havuz bakımını, temizliği ve uzatmayı kimin ödediğini netleştirin."
+          ]
+        },
+        {
+          "h": "Satın alma ne zaman değerlendirilmeye değer",
+          "p": [
+            "Adada sık sık yaşıyorsanız, kalıcı bir üs istiyorsanız ya da mal sahibi rolünü ve bununla gelen giderleri bilinçli olarak üstleniyorsanız satın alma pratik olabilir. Mülk kiraya verilecekse ayrıca yasal bir kullanım modeli, işletmeci, bakım ve gerçekçi bir finansal senaryo gerekir.",
+            "Hesapta toplam satın alma fiyatını, işlem masraflarını, mobilyayı, bakımı, vergileri, yönetimi, onarımı, boş dönemleri ve sermayenin maliyetini kullanın. Hesap döneminin sonunda hakkın kalan süresini, olası yeniden satış giderlerini ve çıkış fiyatındaki belirsizliği hesaba katın.",
+            "Değer artışını garanti saymayın ve ödemekten kurtulduğunuz kira toplamını net kâra eşitlemeyin: mal sahibi bakım masraflarını öder, fiyatın ve hakkın değişmesi riskini üstlenir."
+          ]
+        },
+        {
+          "h": "Aynı zaman diliminde karşılaştırma",
+          "p": [
+            "Bir dönem seçin; örneğin varsayımsal “on yıl” değil, gerçekte yaşayacağınız süre. Bu süre için kira giderini olası kira artışlarıyla birlikte hesaplayın ve aynı dönemdeki satın alma ve sahiplik maliyetleriyle karşılaştırın.",
+            "Satın alma için üç kalıntı değer senaryosu hazırlayın: artış yok, ılımlı düşüş ve yalnızca ek bir seçenek olarak artış. Kiralama için uzatmayı, ev değiştirmeyi ve olası kira artışını hesaba katın.",
+            "Döviz kuruna, kişisel planlardaki değişikliklere, boş dönemlere ve onarım giderlerine duyarlılığı test edin. Sonuç tek bir iyimser varsayıma bağlıysa karar sağlam değildir."
+          ]
+        },
+        {
+          "h": "Kaporadan önce karar",
+          "p": [
+            "Önce düşündüğünüz bölgede kiralayın ve yolu ihtiyaç duyduğunuz saatlerde deneyin. Ardından satın alma belgelerini ve toplam bütçe hesabını edinin. Yalnızca fiyatı ve evin büyüklüğünü değil; hakkı, süreyi, kullanım olanağını ve işlemden çıkış imkânını da karşılaştırın.",
+            "Satın alma yaşamak içinse göçmenlik statünüzün planladığınız kalış süresine izin verdiğinden ayrıca emin olun: mülk sahibi olmak vizenin veya oturum izninin yerini tutmaz."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Yabancıların konut haklarının biçimlerine ilişkin PP 18/2021",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "Endonezya göçmenlik vizelerinin resmi listesi",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        }
+      ]
+    },
+    {
+      "slug": "buy-off-plan-villa-bali",
+      "h1": "Bali'de inşaat aşamasındaki bir villa güvenle nasıl satın alınır",
+      "seoTitle": "Bali'de Topraktan Villa Almak: Güvenli Satın Alma Rehberi",
+      "desc": "Endonezya'da topraktan (off-plan) villa alırken geliştirici, arsa hakları, izinler, ödeme planı ve sözleşme nasıl kontrol edilir, adım adım anlatıyoruz.",
+      "lead": "İnşaat tamamlanmadan satın almak, mülkü daha erken seçmenizi sağlar; ancak riskin bir kısmı alıcıya geçer: ev henüz görülemez, süreler, kalite ve izinler ise belgelere ve projenin hayata geçirilmesine bağlıdır. Kaporadan önce yalnızca satıcı şirketi değil, arsayı, inşaatı ve sözleşmeyi de kontrol edin.",
+      "sections": [
+        {
+          "h": "Tarafları ve araziyi kontrol edin",
+          "p": [
+            "Sözleşmeyi imzalayan tüzel kişiyi, yetkilerini ve geliştirici, arsa sahibi ve gelecekteki işletmeciyle bağlantısını tespit edin. Tescil bilgilerini, bildirim adresini ve ödemeyi alacak banka hesabını kontrol edin.",
+            "Arsa sertifikasını, hakkın türünü, süresini, takyidatları, sınırları ve hak sahibinin projeye onayını kontrol edin. Arsanın reklamda “yatırımlık” diye tanıtılması, üzerinde konut yapılmasına ya da turist ağırlanmasına izin verildiğini kanıtlamaz.",
+            "İmar durumunun ve izin verilen kullanımın güncel teyidini, ayrıca uygulanacak izin ve onayları isteyin. Endonezya'da inşaat için PBG ve SLF sistemi geçerlidir; gereken belgelerin tam listesi ve hangi aşamada alındıkları projeye ve yerel gerekliliklere bağlıdır."
+          ]
+        },
+        {
+          "h": "Sözleşmeyi ve ödeme planını değerlendirin",
+          "p": [
+            "Sözleşmede mülk ve şartnamesi, iş aşamaları, teslim tarihi, alan ve ince işlerdeki toleranslar, denetim usulü, kusurların giderilmesi ve alıcının inşaat tamamlandığında alacağı belgeler tanımlanmış olmalıdır.",
+            "Her iki tarafın gecikmesinin sonuçlarını, askıya alma gerekçelerini, mücbir sebebi, feshi ve paranın iadesini kontrol edin. Ödemelerin doğrulanmış inşaat aşamalarına nasıl bağlandığını ve bu aşamaların tamamlandığını kimin onayladığını netleştirin.",
+            "Para birimini, komisyonları, vergileri ve tüm ek ödemeleri yazılı hâle getirin. Şartname ve vaatler imzalı belgelere işlenmemişse broşürü, satış temsilcisiyle yazışmaları veya görselleri sözleşmenin parçası saymayın."
+          ]
+        },
+        {
+          "h": "Vaat edilen kiralamanın mümkün olduğunu doğrulayın",
+          "p": [
+            "Satıcı gelecekteki geliri gösteriyorsa binanın bu şekilde kullanımına ve kısa süreli konaklamaya izin verilip verilmediğini, gerekli işletme izinlerini kimin alacağını ve bunların yenilenmesinden ve raporlamasından kimin sorumlu olduğunu ayrıca kontrol edin.",
+            "Yönetim sözleşmesi taslağını edinin: komisyon, giderler, mal sahibi rezervasyonları, onarım, raporlar, sigorta ve sözleşmenin sona erme usulü. Sunumdaki getiri, hesaplama varsayımlarıyla birlikte verilmeli ve geliştirici hukuken bağlayıcı bir taahhütte bulunmuyorsa garanti olarak sunulmamalıdır."
+          ]
+        },
+        {
+          "h": "Teslim alma ve bağımsız kontrol",
+          "p": [
+            "Son aşamanın ödemesinden önce bağımsız bir kalite denetimi yaptırın ve mülkü şartnameyle karşılaştırın. Kusurları tutanağa geçirin, giderilme sürelerini belirleyin ve güvenli kullanıma uygunluğu hangi belgelerin kanıtladığını netleştirin.",
+            "Sözleşmeyi ve araziyi bağımsız bir Endonezyalı avukata, projeyi ve aşamaları bir inşaat uzmanına, hak devrinin usule uygunluğunu bir noter/PPAT'ye kontrol ettirin. Satıcının önerdiği avukatla yetinmeyin."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Binaların inşasının düzenlenmesine ilişkin PP 16/2021, PBG ve SLF",
+          "url": "https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021"
+        },
+        {
+          "label": "Risk bazlı işletme lisanslamasına ilişkin PP 28/2025",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia, “Villa” faaliyetinin resmi sınıflandırması",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "where-to-buy-villa-in-bali",
+      "h1": "Bali'de villa nereden alınır: kullanım amacınıza göre bölge nasıl seçilir",
+      "seoTitle": "Bali'de Villa Nereden Alınır? Doğru Bölgeyi Seçme Rehberi",
+      "desc": "Bali'nin güneyini, merkezini ve batısını yaşam tarzı, altyapı ve pratik kısıtlamalar açısından karşılaştırıyoruz. Bölgeyi yerinde görürken sorulacaklar.",
+      "lead": "“Bali'nin en iyi bölgesi”, villayı nasıl kullanacağınıza bağlıdır. Yaşamak için okul, klinik ve yol; tatil için plaj, restoranlar ve sessizlik; kiraya vermek için ulaşılabilirlik, sezonluk talep ve izin verilen konaklama modeli önemlidir. Önce kullanım amacınızı netleştirin, sonra bölgeleri karşılaştırın.",
+      "sections": [
+        {
+          "h": "Canggu ve Seminyak",
+          "p": [
+            "Bu bölgeler genellikle kafeleri, hizmetleri, hareketli sosyal yaşamı ve plajlara yakınlığıyla tercih edilir. Gürültüyü, yapılaşma yoğunluğunu, trafiği ve yoğun saatlerde ihtiyaç duyduğunuz yerlere gerçek ulaşım süresini kontrol edin.",
+            "Alıcı için söz konusu arsanın yerel imar planına uygun olup olmadığını ve mülkün finansal planda belirtildiği şekilde kullanılıp kullanılamayacağını öğrenmek önemlidir. Bölgenin popülerliği tek başına doluluğu veya fiyat artışını garanti etmez."
+          ]
+        },
+        {
+          "h": "Uluwatu ve güney yarımada",
+          "p": [
+            "Bölge kıyı manzaraları ve sörf kültürüyle ilgi çeker. Ancak mesafeler, arazinin eğimi, suya ve altyapıya erişim komşu mülkler arasında bile belirgin biçimde farklılık gösterebilir. Mülke giden yolu, su temininin durumunu, yamacın sağlamlığını ve sezonluk koşulları yerinde inceleyin.",
+            "Sınırları, arsanın önüne ileride yapılabilecek binaları ve manzaranın korunup korunmayacağını kontrol etmeden “okyanus manzarası” ifadesine güvenmeyin."
+          ]
+        },
+        {
+          "h": "Ubud ve iç bölgeler",
+          "p": [
+            "Adanın orta kesimi yeşil bir çevreye, kültürel mekânlara ve daha sakin bir yaşam temposuna önem verenlere uygun olabilir. Burada denize uzaklığı, yolların durumunu, nemi, drenajı ve günlük hizmetlere yakınlığı değerlendirmek özellikle önemlidir.",
+            "Bölgenin soyut adını değil; yağmur mevsiminde ve sıradan bir günde okula, kliniğe, markete ve iş yerine gerçek ulaşım süresini karşılaştırın."
+          ]
+        },
+        {
+          "h": "Tabanan ve Bali'nin batısı",
+          "p": [
+            "Batı kıyısı daha ferah çevresi ve kırsal manzaraları nedeniyle tercih edilir. Altyapı ve popüler merkezi noktalara ulaşım, güney bölgelerine dair alışılmış imajdan farklı olabilir. Ulaşımı, hizmetlere yıl boyu erişimi ve arsanın çevresinde planlanan gelişmeleri kontrol edin.",
+            "Proje büyük bir kültür veya eğitim alanının yakınındaysa, bu alanın çalışma düzenini, bölge sakinlerine açık olup olmadığını ve gerçek güzergâh üzerindeki mesafeyi teyit edin."
+          ]
+        },
+        {
+          "h": "Karar öncesi inceleme planı",
+          "p": [
+            "Seçtiğiniz bölgede kısa bir ziyaret yerine birkaç gün geçirin. Mülkü sabah, akşam ve yağmurdan sonra görün; gürültüyü, kokuları, drenajı, interneti, aydınlatmayı, güvenliği, yolu ve yakındaki inşaatları kontrol edin.",
+            "Her hafta kullanacağınız yerlere giden güzergâhı çıkarın ve süresini gerçek koşullarda ölçün. İmar haritasını isteyin, arsa belgelerini kontrol edin ve çevredeki alanın risklerini bağımsız bir uzmanla görüşün.",
+            "Yatırım için karşılaştırılabilir mülkleri ve gerçekleşen işletme verilerini, yaşamak için ise günlük konforu karşılaştırın. Bu ölçütleri tek bir sıralamada birleştirmeyin."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Villa faaliyetinin lisanslanmasına ilişkin genel OSS sayfası",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "indonesia-visas-property-owners",
+      "h1": "Bali'de mülk sahipleri için vizeler: villa satın almak ne sağlar",
+      "seoTitle": "Bali'de Villa Almak Oturum İzni Sağlar mı? Vize Rehberi",
+      "desc": "Villa satın almak tek başına Endonezya'da yaşama veya çalışma hakkı vermez. Vize statüsü nasıl seçilir, koşullar nereden kontrol edilir, anlatıyoruz.",
+      "lead": "Konut hakkı ile göçmenlik statüsü ayrı konulardır. Villa satın almak tek başına vizenin, oturum izninin veya çalışma izninin yerini tutmaz. Uygun seçenek; seyahatin amacına, süresine, gelir kaynağına ve göçmenlik idaresinin güncel koşullarına göre belirlenmelidir.",
+      "sections": [
+        {
+          "h": "Önce kalış amacınızı belirleyin",
+          "p": [
+            "Kısa seyahatler, uzun süreli yaşam, uzaktan çalışma, yatırım veya bir Endonezya şirketinde çalışma için farklı vize ve izin kategorileri uygulanabilir. Vizenin adı ve kodu önemlidir: günlük dilde benzer bir tanım aynı haklar anlamına gelmez.",
+            "Göçmenlik idaresinin resmi sitesinde güncel kategoriyi, izin verilen süreyi, uzatma veya statü değiştirme olanağını, sponsoru, mali yeterlilik kanıtını ve faaliyet kısıtlamalarını kontrol edin. Koşullar güncellenebilir; bu yüzden eski yazıları tek kaynak olarak kullanmayın."
+          ]
+        },
+        {
+          "h": "Neleri varsaymamalısınız",
+          "p": [
+            "Mülk sahibi olmak, adada kalıcı olarak yaşama hakkını otomatik olarak vermez ve vizeyi garanti etmez. Belirli bir vize kategorisi mülkü mali yeterlilik kanıtının veya koşulların bir parçası olarak kabul etse bile, bu her villanın uygun olduğu ve satın almanın tek başına yeterli olduğu anlamına gelmez.",
+            "Turist veya ziyaretçi statüsü genellikle Endonezya'da ücretli iş yapma izni olarak kabul edilemez. Uzaktan çalışma, şirket yönetimi, hizmet sunma veya yerel bir işletmeden gelir elde etme için ilgili vize kategorisinde hangi faaliyetlere izin verildiğini netleştirin.",
+            "Göçmenlik statüsü, vergilendirme ve şirket sahipliği birbiriyle bağlantılıdır ancak aynı şey değildir. Vergi mukimliği yalnızca mülk sahipliğine değil, mevzuata ve kalışın koşullarına bağlıdır."
+          ]
+        },
+        {
+          "h": "Kontrol adımları",
+          "p": [
+            "Bir plan oluşturun: yılda kaç ay Endonezya'da bulunacaksınız, çalışacak mısınız, yerel bir şirketten gelir elde edecek misiniz, konutu kiraya verecek misiniz ve ailenizi getirecek misiniz.",
+            "Bu planı resmi vize listesiyle ve Göçmenlik Genel Müdürlüğü'nün sitesindeki kurallarla karşılaştırın. Kontrol tarihini not edin ve sayfayı ya da resmi belgeyi kaydedin.",
+            "Başvurmadan önce lisanslı bir göçmenlik danışmanından veya avukattan kategoriyi, belgeleri, maliyeti, süreleri ve kısıtlamaları yazılı olarak teyit etmesini isteyin. İzin süresinin aşılmasının sonuçlarını ve uzatma usulünü netleştirin."
+          ]
+        },
+        {
+          "h": "Satıcının vaatleri nasıl okunmalı",
+          "p": [
+            "Satıcı villa sahipliğini “oturum izni” ile ilişkilendiriyorsa tam vize kodunu, resmi kaynağı, uygunluk kriterlerini, fiyata ve sahiplik biçimine ilişkin koşulları ve söz konusu mülkün bunlara uyduğunun teyidini isteyin.",
+            "Yetkin bir uzmanın yazılı teyidi olmadan vize masraflarından tasarrufu veya mukim statüsünün kesin olarak alınacağını satın alma hesabına katmayın."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Endonezya vize kategorilerinin resmi listesi, Göçmenlik Genel Müdürlüğü",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        },
+        {
+          "label": "Uzaktan çalışanlara yönelik E33G vizesi hakkında göçmenlik idaresinin resmi duyurusu",
+          "url": "https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/"
+        },
+        {
+          "label": "PP 18/2021, yabancı konut sahibinin göçmenlik belgelerine ilişkin koşullar",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-owner-taxes-costs",
+      "h1": "Bali'de villa sahibinin vergileri ve giderleri",
+      "seoTitle": "Bali'de Villa Sahibinin Vergileri ve Giderleri",
+      "desc": "Bir yabancının villa alırken, sahip olurken ve kiraya verirken karşılaştığı vergi ve işletme konuları. Endonezyalı bir uzmana nelerin sorulması gerekir.",
+      "lead": "Vergiler; mülkün kime ait olduğuna, hangi hakkın tescil edildiğine, kira gelirini kimin elde ettiğine ve faaliyetin nasıl yapılandırıldığına bağlıdır. Bu nedenle işlem tanımlanmadan verilen sabit bir “villa vergi oranı” alıcıyı yanıltabilir. Satın almadan önce kendi yapınıza özel, yazılı bir vergi ve gider haritası isteyin.",
+      "sections": [
+        {
+          "h": "Aşamaları ve ödeme türlerini ayırın",
+          "p": [
+            "Satın alma sırasında hak devri, tescil, noter işlemleri, tercüme ve banka ödemesiyle ilgili ödemeler doğabilir. Bunların tam kapsamı ve taraflar arasındaki paylaşımı işleme ve yürürlükteki kurallara bağlıdır.",
+            "Sahiplik süresince yıllık yerel ve emlak ödemelerini, ortak alan giderlerini, faturaları, sigortayı, bakımı ve onarımı kontrol edin. Faturaların kimin adına kesildiğini ve beyanname vermekle kimin yükümlü olduğunu netleştirin.",
+            "Kiraya verirken gelirin vergilendirilmesini, stopaj ve raporlama yükümlülüklerini, işletme tescilini ve uygulanabilecek turizm harçlarını kontrol edin. Arazi ve/veya bina kiralamasından elde edilen gelire ilişkin resmi bir düzenleme vardır; ancak bunun belirli bir modele uygulanmasını bir vergi uzmanı teyit etmelidir.",
+            "Mülk bir şirket üzerindeyse hesap, gerçek kişi sahipliğinden farklı olabilir: muhasebe raporlaması, kurumlar vergisi ve lisans gereklilikleri eklenir. Bireysel malik için varılan sonuçları şirkete uyarlamayın."
+          ]
+        },
+        {
+          "h": "Muhasebeciye veya danışmana neler iletilmeli",
+          "p": [
+            "Malikin vatandaşlığı ve vergi mukimliği, malikin tüzel kişi mi gerçek kişi mi olduğu, arazi hakkının türü, sözleşme taslağı ve öngörülen sahiplik süresi.",
+            "Kullanım planı: mülkte kendinizin yaşaması, uzun süreli kiralama, kısa süreli konaklama veya karma model; işletmecinin kim olacağı ve ödemelerin nerede tahsil edileceği.",
+            "Malikin vergi mukimi olduğu ülke ve uygulanabiliyorsa çifte vergilendirmeyi önleme anlaşmaları. Vergi yükümlülükleri birden fazla ülkede doğabilir."
+          ]
+        },
+        {
+          "h": "Sıklıkla unutulan işletme giderleri",
+          "p": [
+            "Yönetim ve platform komisyonları, temizlik ve çamaşır, personel, havuz ve bahçe, su ve elektrik, internet, onarım, sigorta, banka masrafları, mobilya ve beyaz eşya yenileme.",
+            "Kiracısız dönemler, açılış giderleri, hukuk ve muhasebe hizmetleri, lisanslar ve büyük onarımlar için rezerv. Rezerv tutarını evrensel bir reklam yüzdesine göre değil, maliyet tahminine ve mülkün yaşına göre hesaplayın."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Arazi ve/veya bina kiralamasından elde edilen gelir vergisine ilişkin PP 34/2017",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        },
+        {
+          "label": "Risk bazlı işletme lisanslamasına ilişkin PP 28/2025",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia: turizm faaliyetleri ve villalar için sınıflandırma",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru" data-assets="../../photos/" data-privacy="../privacy">
+<html lang="ru" data-assets="../../photos/" data-privacy="../privacy" data-root="../../" data-gpage="{{GPAGE}}" data-glangs="{{GLANGS}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,13 +7,14 @@
 <title>{{TITLE}} | UNIT. SPACE CITY</title>
 <meta name="description" content="{{DESC}}">
 <link rel="canonical" href="{{URL}}">
+{{HREFLANG}}
 <meta property="og:type" content="{{OGTYPE}}">
 <meta property="og:site_name" content="UNIT. SPACE CITY">
 <meta property="og:title" content="{{TITLE}} | UNIT. SPACE CITY">
 <meta property="og:description" content="{{DESC}}">
 <meta property="og:url" content="{{URL}}">
 <meta property="og:image" content="{{OGIMG}}">
-<meta property="og:locale" content="ru_RU">
+<meta property="og:locale" content="{{OGLOCALE}}">
 <meta name="twitter:card" content="summary_large_image">
 {{JSONLD}}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233a3a3a'/%3E%3Ccircle cx='23' cy='23' r='4.5' fill='%230433FF'/%3E%3C/svg%3E">
@@ -36,6 +37,7 @@
       <a href="../#yield" data-i18n="nav.yield">Доходность</a>
       <a href="../#location" data-i18n="nav.location">Локация</a>
       <a href="../#company" data-i18n="nav.company">О&nbsp;компании</a>
+      <a href="index" data-i18n="nav.guides">Статьи</a>
       <a href="../#faq">FAQ</a>
     </nav>
     <div class="header-right">
@@ -81,6 +83,7 @@
     <a href="../#yield" data-i18n="nav.yield">Доходность</a>
     <a href="../#location" data-i18n="nav.location">Локация</a>
     <a href="../#company" data-i18n="nav.company">О&nbsp;компании</a>
+    <a href="index" data-i18n="nav.guides">Статьи</a>
     <a href="../#faq">FAQ</a>
   </nav>
   <div class="menu-foot">
@@ -132,7 +135,7 @@
       </div>
     </div>
     <div><h3 data-i18n="nav.complexes">Комплексы</h3><ul><li><a href="../#cx-u1">U1 Space Village</a></li><li><a href="../#cx-u2">U2 Nuanu Village</a></li><li><a href="../#cx-u3">U3 Nyanyi Village</a></li></ul></div>
-    <div><h3 data-i18n="foot.sections">Разделы</h3><ul><li><a href="../#plans" data-i18n="nav.catalog">Виллы</a></li><li><a href="../#yield" data-i18n="nav.yield">Доходность</a></li><li><a href="../#location" data-i18n="nav.location">Локация</a></li><li><a href="../#company" data-i18n="nav.company">О&nbsp;компании</a></li></ul></div>
+    <div><h3 data-i18n="foot.sections">Разделы</h3><ul><li><a href="../#plans" data-i18n="nav.catalog">Виллы</a></li><li><a href="../#yield" data-i18n="nav.yield">Доходность</a></li><li><a href="../#location" data-i18n="nav.location">Локация</a></li><li><a href="../#company" data-i18n="nav.company">О&nbsp;компании</a></li><li><a href="index" data-i18n="nav.guides">Статьи</a></li></ul></div>
     <div><h3 data-i18n="foot.contacts">Контакты</h3><ul><li><a href="https://wa.me/628133917731" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="mailto:hello@unit.now">hello@unit.now</a></li><li><a href="../#lead" data-i18n="nav.cta">Подобрать виллу</a></li></ul></div>
     </div>
     <p class="disclaimer" data-i18n="foot.disc">Материалы носят информационный характер и&nbsp;не&nbsp;являются публичной офертой. Визуализации, планировки и&nbsp;цифры могут отличаться от&nbsp;готового объекта. Юнит-микс предварительный, актуальную шахматку пришлём по&nbsp;запросу</p>
@@ -147,6 +150,6 @@
 <script src="../../assets/units.js"></script>
 <script src="../../assets/i18n.js"></script>
 <script src="../../assets/site.js"></script>
-<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-lang]');if(!b)return;var l=b.getAttribute('data-lang');if(l==='ru')return;e.stopImmediatePropagation();try{document.cookie='usc_lang='+l+'; path=/; max-age=31536000; SameSite=Lax'}catch(x){}location.href='../../'+(l==='en'?'':l+'/')},true)</script>
+<script>/* language switch: same article in the chosen language */document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-lang]');if(!b)return;var d=document.documentElement,l=b.getAttribute('data-lang');if(l===d.lang)return;e.stopImmediatePropagation();try{document.cookie='usc_lang='+l+'; path=/; max-age=31536000; SameSite=Lax'}catch(x){}var has=(d.getAttribute('data-glangs')||'').split(',').indexOf(l)>-1;location.href=d.getAttribute('data-root')+(l==='en'?'':l+'/')+(has?'guides/'+d.getAttribute('data-gpage'):'')},true)</script>
 </body>
 </html>

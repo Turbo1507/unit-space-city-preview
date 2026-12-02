@@ -445,7 +445,8 @@
   "unit.yield_lead": "Contoh perhitungan berdasarkan harga vila ini, tarif per malam, dan proyeksi okupansi",
   "cxb.f1": "Format vila di&nbsp;U1 Space Village",
   "cxb.f2": "Format vila di&nbsp;U2 Nuanu Village",
-  "cxb.f3": "Format vila di&nbsp;U3 Nyanyi Village"
+  "cxb.f3": "Format vila di&nbsp;U3 Nyanyi Village",
+  "nav.guides": "Artikel"
  },
  "units": {
   "u1-studio": {

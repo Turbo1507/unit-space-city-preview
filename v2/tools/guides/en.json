@@ -1,0 +1,410 @@
+{
+  "lang": "en",
+  "ui": {
+    "section": "Articles",
+    "listTitle": "Buying and Owning a Villa in Bali: Buyer Guides",
+    "home": "Home",
+    "read": "Read article",
+    "toc": "Contents",
+    "sources": "Sources",
+    "more": "More articles",
+    "crumbsAria": "Breadcrumbs",
+    "cta": "Three residential complexes in one location next to Nuanu Creative City, Bali"
+  },
+  "intro": "These articles answer the questions buyers ask before they commit to a purchase: which rights are available to foreigners, how to assess a property's economics, which documents to request, how to choose an area, how to arrange a long-term stay and how to account for taxes.",
+  "note": "Legal and tax rules are described based on available official sources as of 25 November 2026. This text is not legal, tax or investment advice.",
+  "guides": [
+    {
+      "slug": "buy-villa-in-bali-as-foreigner",
+      "h1": "How to Buy a Villa in Bali as a Foreigner in 2026",
+      "seoTitle": "How to Buy a Villa in Bali as a Foreigner (2026)",
+      "desc": "Which property and land rights foreigners can hold in Indonesia, how Hak Pakai differs from leasehold, and what to check before paying a deposit.",
+      "lead": "Foreigners can acquire residential property in Indonesia only in the forms provided for by law. So before choosing a villa, find out not only the price and the view, but exactly which right the buyer receives, for how long and on the basis of which document. The phrase \"freehold for foreigners\" proves nothing on its own.",
+      "sections": [
+        {
+          "h": "Which property rights exist",
+          "p": [
+            "Hak Milik, the right of full ownership of land, is generally available to Indonesian citizens. Deals that try to transfer Hak Milik to a foreigner through a nominee owner and separate \"protective\" side agreements carry a high risk: the buyer may not get the right that was promised. Do not enter into such arrangements without an independent opinion from an Indonesian lawyer.",
+            "PP 18/2021 allows foreigners who hold valid immigration documents to own residential property in certain forms. Depending on the property and the legal basis, this may be Hak Pakai on the relevant plot or Hak Pakai under an agreement provided for by law. Whether this is possible, and on what terms, depends on the type of property, the land documents and the restrictions in force.",
+            "Leasehold is a contractual right of use for a term agreed with the landowner. It is not Hak Milik. Read the entire agreement: the term, the extension procedure, the payments, the right to assign the lease to the next buyer, the right to rent out the property, the consequences of a breach and what happens to the buildings when the term ends.",
+            "A PT PMA, an Indonesian company with foreign capital, may hold certain land rights for the company's business, but having a company does not turn the land into the personal property of its foreign shareholder. Business registration, permitted activities, capital and permits each need to be checked separately."
+          ]
+        },
+        {
+          "h": "What to request before you pay",
+          "p": [
+            "A current extract and land certificate showing the type of right, term, owner, encumbrances, mortgages and disputes; ask an independent notary/PPAT to verify the records with the competent land authority.",
+            "The cadastral boundaries and whether the plot actually matches its documents; the permitted zoning and whether residential or tourism use is allowed at this specific address.",
+            "For a completed property, documents confirming its construction and its fitness for occupation; for one under construction, the permits, design, contractor, schedule and handover procedure.",
+            "The draft contract and all its annexes before paying the deposit. Check the currency, the parties, the payment stages, refunds, penalties, extension terms and the language of the contract."
+          ]
+        },
+        {
+          "h": "A simple step-by-step process",
+          "p": [
+            "First define your goal: to live there, to rent the property out, or both. Then choose a suitable form of right and have an independent lawyer confirm that it applies to the specific property.",
+            "Ask the seller to state in writing which right you are acquiring and to provide documents for verification. Do not rely on an agent's verbal promises or on the marketing word \"ownership\".",
+            "Only sign and transfer money after legal due diligence on the parties, the land, the permitted use and the contract. Keep payment records and the signed versions of all annexes."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Indonesian Law No. 5/1960 on Basic Agrarian Principles, including Articles 21 and 26",
+          "url": "https://peraturan.bpk.go.id/Download/116465/UU0051960.pdf"
+        },
+        {
+          "label": "PP No. 18/2021, including the rules on housing for foreigners",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-rental-yield",
+      "h1": "Bali Villa Rental Yield: How to Calculate Your Net Return",
+      "seoTitle": "Bali Villa Rental Yield: How to Calculate Your Net Return",
+      "desc": "Formulas for gross and net rental income, owner costs and three occupancy scenarios for a Bali villa, and why a yield forecast is not a guarantee.",
+      "lead": "A yield calculation starts not with the nightly rate but with three questions: how many nights the property will actually be occupied, which costs the operator and the owner will deduct, and which property right is included in the price. A forecast helps you compare options, but it does not guarantee future results.",
+      "sections": [
+        {
+          "h": "Separate revenue from income",
+          "p": [
+            "In a simplified calculation, annual gross revenue equals the average actual nightly rate multiplied by the number of paid nights. To calculate occupancy, use the paid nights over the year, not the maximum number of nights on the calendar.",
+            "From revenue, deduct platform and management company commissions, cleaning and laundry, utilities, pool and garden maintenance, repairs, insurance, taxes, licensing, bank fees and a reserve for replacing equipment. Some of these costs may depend on the management agreement.",
+            "Net operating income is not the same as the return on invested capital. For comparison, divide annual net income by the full purchase cost, including transaction costs, furniture, equipment and the initial reserve. If you use a loan or pay in instalments, show the cash flow and the cost of financing separately."
+          ]
+        },
+        {
+          "h": "Build three scenarios",
+          "p": [
+            "Conservative: moderate rates, low occupancy, several weeks of vacancy, repairs and a delayed launch. Base: parameters supported by comparable properties and the management agreement. Optimistic: only as an upper bound, not presented as a promise.",
+            "In each scenario, state the source of the nightly rate, seasonality, assumed occupied nights, commission, fixed costs and the date the data was collected. Calculate the first year separately, since it may include launch costs and a period without guests.",
+            "Test sensitivity: what happens if occupancy or the average rate falls, costs rise, the property opens later, the exchange rate changes or the land right turns out to be harder to resell."
+          ]
+        },
+        {
+          "h": "What to ask the management company",
+          "p": [
+            "Actual revenue history for comparable properties over 12 to 24 months, stating the area, number of bedrooms, condition, seasonality and whether taxes and commissions are included.",
+            "The draft management agreement: the commission rate and what it is calculated on, the list of additional fees, who pays for repairs, how bookings are allocated, and when the owner receives reports and payouts.",
+            "Confirmation that the specific building and activity can legally be used for short-term accommodation, and who is responsible for the relevant permits and reporting."
+          ]
+        },
+        {
+          "h": "Takeaway for buyers",
+          "p": [
+            "A purchase may suit someone who accepts the risk, plans to use the property personally and has a reserve for upkeep. If the decision only pays off with high occupancy, constantly rising rates or no repairs, the model is too fragile.",
+            "Compare like with like: the same metrics and the same rights. A low price may reflect a shorter leasehold term, a smaller area, additional costs or restrictions on renting."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official classification of tourism activities and licensing, OSS Indonesia",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        },
+        {
+          "label": "PP No. 28/2025 on risk-based business licensing",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-total-cost",
+      "h1": "How Much Does a Villa in Bali Cost? Calculating the Full Purchase Price",
+      "seoTitle": "How Much Does It Really Cost to Buy a Villa in Bali?",
+      "desc": "What the price of a Bali villa includes and which costs to add on top: transaction fees, furniture, running costs, taxes and a reserve for repairs.",
+      "lead": "The listing price is only the starting point. To understand your real budget, compare similar properties by land right, term, stage of completion, furnishing and post-purchase costs. Two properties of the same size can have a different total cost and a different level of risk.",
+      "sections": [
+        {
+          "h": "What goes into the total price",
+          "p": [
+            "The base price may include the building, furniture, appliances, the land or the right to use it, or it may exclude some of these. Ask for a specification with the floor area, layout, furnishing, finishes and a list of what is transferred to the buyer.",
+            "Check the type of right and the remaining term. For leasehold, the price should be compared with properties that have a similar remaining term and similar extension terms. For Hak Pakai and other registered rights, compare the certificate type and restrictions.",
+            "Request a written breakdown of costs for the notary/PPAT, registration, transaction taxes and fees, document translation, the bank transfer and currency conversion. The set of payments depends on how the deal is structured, the status of the parties and the rules in force; do not rely on a single percentage from a promotional article."
+          ]
+        },
+        {
+          "h": "Costs after the purchase",
+          "p": [
+            "Include annual maintenance, utilities, insurance, security, cleaning, garden and pool care, repairs, management, bank fees and taxes. If you rent the property out, add marketing, platform commissions, changeovers between guests and licences.",
+            "If you buy during construction, budget extra time and money for a delayed handover, defect inspection, utility connections and equipment replacement. Ask for a list of what counts as completion of the works and who pays to fix defects.",
+            "When calculating in your home currency or any other currency, show the contract currency and the payment schedule. A conversion at the exchange rate on the day you read this article is not the deal price; factor in bank conversion and the availability of a legal way to transfer funds."
+          ]
+        },
+        {
+          "h": "How to compare two villas",
+          "p": [
+            "Build one table: the full all-in purchase cost, the type and remaining term of the right, usable area, condition, time to handover, furnishing, permitted use, annual costs, management fees and resale restrictions.",
+            "Compare a completed property with a completed one, and an off-plan property with a project at the same stage and with similar contractual safeguards. Do not compare an unfurnished advertised price with a turnkey price.",
+            "Ask for separate estimates for the building and the land where possible; check that no payments are counted twice and that no mandatory extra charges are hidden in the annexes."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP No. 18/2021 on land and housing rights",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "PP No. 34/2017 on income tax on the rental of land and/or buildings",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        }
+      ]
+    },
+    {
+      "slug": "buy-or-rent-villa-bali",
+      "h1": "Buying vs Renting a Villa in Bali: How to Compare Your Options",
+      "seoTitle": "Buy or Rent a Villa in Bali? How to Compare the Options",
+      "desc": "When renting in Bali is more flexible than buying a villa, which costs to include in the comparison, and over what holding period buying may make sense.",
+      "lead": "There is no universal answer that buying is better or renting is cheaper. The choice depends on how long you will live in Bali, whether you need income from guests, what the full upfront cost of the purchase is and how the right to the property is structured.",
+      "sections": [
+        {
+          "h": "When renting may be the smarter choice",
+          "p": [
+            "If you have not chosen an area yet, come for a few months a year or are unsure how long you will stay, renting lets you test daily life, the commute, noise, humidity, internet and seasonality without the large costs of buying.",
+            "A tenant usually does not bear resale risk and is not responsible for major structural repairs, unless the lease says otherwise. On the other hand, a long-term lease creates no right to the property once it ends and may restrict alterations, guests and renewal.",
+            "Ask for a lease with an exact term, a list of included services, deposit terms and the conditions for leaving early. Clarify who pays for utilities, routine repairs, pool maintenance, cleaning and renewal."
+          ]
+        },
+        {
+          "h": "When buying is worth considering",
+          "p": [
+            "Buying may be practical if you spend a lot of time on the island, want a permanent base or knowingly accept the role of owner and the costs that come with it. If the property will be rented out, you also need a legal model of use, an operator, maintenance and a realistic financial scenario.",
+            "In your calculation, use the full purchase price, transaction costs, furniture, maintenance, taxes, management, repairs, vacancy and the cost of capital. At the end of the horizon, account for the remaining term of the right, possible resale costs and uncertainty about the exit price.",
+            "Do not treat price growth as guaranteed, and do not equate the rent you avoided paying with net profit: an owner pays for upkeep and takes on the risk that the price or the right itself may change."
+          ]
+        },
+        {
+          "h": "Compare over the same time horizon",
+          "p": [
+            "Choose a period, for example the time you actually plan to live there rather than an arbitrary \"ten years\". Calculate rent for that period, allowing for possible rate increases, and compare it with the costs of buying and owning over the same period.",
+            "For buying, build three residual value scenarios: no growth, a moderate decline, and growth only as an additional option. For renting, account for renewals, moving house and possible price increases.",
+            "Test sensitivity to the exchange rate, changes in personal plans, vacancy and repair costs. If the result hinges on a single optimistic assumption, the decision is not robust."
+          ]
+        },
+        {
+          "h": "Decide before you pay a deposit",
+          "p": [
+            "First rent in the area you are considering and test the commute at the times of day that matter to you. Then obtain the purchase documents and a full budget calculation. Compare not only the price and size of the house, but also the right, the term, how you can use the property and how you can exit the deal.",
+            "If you are buying to live there, separately make sure your immigration status allows the length of stay you plan: owning property does not replace a visa or a residence permit."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP No. 18/2021 on the forms of housing rights available to foreigners",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "Official list of Indonesian immigration visas",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        }
+      ]
+    },
+    {
+      "slug": "buy-off-plan-villa-bali",
+      "h1": "How to Safely Buy an Off-Plan Villa in Bali",
+      "seoTitle": "How to Safely Buy an Off-Plan Villa in Bali",
+      "desc": "Buying an off-plan villa in Bali: how to check the developer, land rights, building permits, payment schedule and contract before you pay a deposit.",
+      "lead": "Buying before construction is finished lets you secure a property earlier, but part of the risk shifts to the buyer: the house cannot be inspected yet, and timelines, quality and permits depend on the documents and on how the project is delivered. Before paying a deposit, check not only the selling company but also the land, the construction and the contract.",
+      "sections": [
+        {
+          "h": "Check the parties and the land",
+          "p": [
+            "Identify the legal entity that signs the contract, its authority and its relationship to the developer, the landowner and the future operator. Check its registration details, its address for notices and the recipient's bank account.",
+            "Verify the land certificate, the type of right, term, encumbrances, boundaries and the right holder's consent to the project. Marketing a plot as an \"investment plot\" does not prove that housing may be built on it or that guests may be accommodated there.",
+            "Ask for current confirmation of the zoning and permitted use, as well as the applicable permits and approvals. Construction in Indonesia is governed by the PBG and SLF system; the exact set of documents and the stage at which they are obtained depend on the project and local requirements."
+          ]
+        },
+        {
+          "h": "Review the contract and payment schedule",
+          "p": [
+            "The contract should define the property and its specification, the construction stages, the handover date, tolerances for floor area and finishes, the inspection procedure, defect rectification and the documents the buyer receives on completion.",
+            "Check the consequences of delay by either party, grounds for suspension, force majeure, termination and refunds. Clarify how payments are tied to verified construction milestones and who certifies that they have been reached.",
+            "Set out the currency, commissions, taxes and all additional payments in writing. Do not treat a brochure, messages with a sales manager or renderings as part of the contract unless the specification and promises are included in the signed documents."
+          ]
+        },
+        {
+          "h": "Check that the promised rental is possible",
+          "p": [
+            "If the seller shows projected income, separately check whether the building's use and short-term accommodation are permitted, who obtains the required business licences and who is responsible for renewing them and for reporting.",
+            "Get the draft management agreement: commission, costs, owner bookings, repairs, reports, insurance and the termination procedure. Any yield shown in a presentation should come with its calculation assumptions and is not a guarantee unless the developer gives a legally enforceable commitment."
+          ]
+        },
+        {
+          "h": "Handover and independent inspection",
+          "p": [
+            "Before paying the final instalment, arrange an independent quality inspection and a check against the specification. Record defects in a handover report, set deadlines for fixing them and clarify which documents confirm that the property is safe to use.",
+            "Have an independent Indonesian lawyer review the contract and the land, a construction specialist review the design and the stages, and a notary/PPAT handle the formal transfer of rights. Do not rely solely on a lawyer recommended by the seller."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP No. 16/2021 on building regulations, PBG and SLF",
+          "url": "https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021"
+        },
+        {
+          "label": "PP No. 28/2025 on risk-based business licensing",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia, official classification of the \"Villa\" activity",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "where-to-buy-villa-in-bali",
+      "h1": "Where to Buy a Villa in Bali: How to Choose the Right Area for You",
+      "seoTitle": "Where to Buy a Villa in Bali: Choosing the Best Area",
+      "desc": "South, central and west Bali compared by lifestyle, infrastructure and practical limits, plus questions to ask when you visit an area in person.",
+      "lead": "The \"best area in Bali\" depends on how you will use the villa. For living, schools, clinics and roads matter; for holidays, beaches, restaurants and quiet; for rentals, accessibility, seasonal demand and a permitted accommodation model. Define your scenario first, then compare locations.",
+      "sections": [
+        {
+          "h": "Canggu and Seminyak",
+          "p": [
+            "These areas are often considered for their cafés, services, active social life and beach access. Check noise, building density, traffic and the actual travel time to the places you need at rush hour.",
+            "A buyer needs to find out whether the specific plot complies with local zoning and whether the property can be used as described in the financial plan. An area's popularity alone does not guarantee occupancy or price growth."
+          ]
+        },
+        {
+          "h": "Uluwatu and the southern peninsula",
+          "p": [
+            "The area draws buyers with its coastal scenery and surf culture. But distances, terrain, and access to water and infrastructure can vary noticeably even between neighbouring properties. Inspect the access road, water supply, slope stability and seasonal conditions.",
+            "Do not rely on the phrase \"ocean view\" without checking the boundaries, future development in front of the plot and whether the view will be preserved."
+          ]
+        },
+        {
+          "h": "Ubud and inland areas",
+          "p": [
+            "The centre of the island may suit those who value green surroundings, cultural sites and a calmer pace. Here it is especially important to assess the distance from the sea, road conditions, humidity, drainage and proximity to everyday services.",
+            "Rather than comparing area names in the abstract, compare the actual travel time to school, a clinic, the shops and your workplace, both in the rainy season and on an ordinary day."
+          ]
+        },
+        {
+          "h": "Tabanan and west Bali",
+          "p": [
+            "People choose the west coast for its more spacious surroundings and rural landscapes. Infrastructure and travel times to popular central locations may differ from the familiar image of the southern areas. Check transport, year-round access to services and planned development around the plot.",
+            "If a project is located near a major cultural or educational venue, confirm its opening hours, accessibility for residents and the distance along the actual route."
+          ]
+        },
+        {
+          "h": "Your viewing plan before you decide",
+          "p": [
+            "Spend several days in the area you have chosen, not just one short visit. View the property in the morning, in the evening and after rain; check noise, smells, drainage, internet, lighting, safety, access and nearby construction sites.",
+            "Map the routes to the places you will use every week and time them in real conditions. Ask for a zoning map, check the land documents and discuss the risks of the surrounding area with an independent specialist.",
+            "For investment, compare similar properties and actual operating data; for living, compare everyday comfort. Do not mix these criteria into a single rating."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OSS general page on villa business licensing",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "indonesia-visas-property-owners",
+      "h1": "Visas for Property Owners in Bali: What Buying a Villa Does and Does Not Give You",
+      "seoTitle": "Does Buying Property in Bali Give You a Visa or Residency?",
+      "desc": "Buying a villa does not by itself give you the right to live or work in Indonesia. How to choose a visa status and where to check current requirements.",
+      "lead": "Property rights and immigration status are separate matters. Buying a villa does not in itself replace a visa, a stay permit or a work permit. Choose the right option based on the purpose of your trip, its length, your source of income and the current requirements of the immigration service.",
+      "sections": [
+        {
+          "h": "Start with the purpose of your stay",
+          "p": [
+            "Different categories of visas and permits may apply to short trips, long-term residence, remote work, investment or work for an Indonesian company. The visa name and its code matter: a similar everyday description does not mean the same rights.",
+            "On the official immigration website, check the current category, the permitted length of stay, whether you can extend or change your status, the sponsor, proof of funds and restrictions on activities. Requirements may change, so do not use old articles as your only source."
+          ]
+        },
+        {
+          "h": "What not to assume",
+          "p": [
+            "Owning property does not automatically give you the right to live on the island permanently and does not guarantee a visa. Even if a particular visa category accepts property as part of the proof of funds or eligibility conditions, this does not mean that any villa qualifies or that the purchase is sufficient on its own.",
+            "Tourist or visitor status generally cannot be treated as permission to do paid work in Indonesia. For remote work, managing a company, providing services or earning income from a local business, check which activities are permitted under the specific visa category.",
+            "Immigration status, taxation and company ownership are related but not the same thing. Tax residency depends on the law and the circumstances of your stay, not only on owning property."
+          ]
+        },
+        {
+          "h": "How to check",
+          "p": [
+            "Draw up a plan: how many months a year you will spend in Indonesia, and whether you will work, earn income from a local company, rent out your home or bring your family.",
+            "Compare this plan with the official list of visas and the rules on the website of the Directorate General of Immigration. Note the date you checked and save the page or official document.",
+            "Before applying, ask a licensed immigration consultant or lawyer to confirm in writing the category, documents, cost, timelines and restrictions. Clarify the consequences of overstaying and the extension procedure."
+          ]
+        },
+        {
+          "h": "How to read a seller's promises",
+          "p": [
+            "If a seller links owning a villa to a \"residence permit\", ask for the exact visa code, the official source, the eligibility criteria, any requirements on price or form of ownership, and confirmation that the specific property meets them.",
+            "Do not factor visa savings or a guaranteed residence status into your purchase calculation without written confirmation from a qualified specialist."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Official list of Indonesian visa categories, Directorate General of Immigration",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        },
+        {
+          "label": "Official immigration notice on the E33G visa for remote workers",
+          "url": "https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/"
+        },
+        {
+          "label": "PP No. 18/2021, immigration document requirements for foreign homeowners",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-owner-taxes-costs",
+      "h1": "Taxes and Costs for Villa Owners in Bali",
+      "seoTitle": "Bali Property Tax for Foreigners: Villa Owner Costs",
+      "desc": "The tax and operating questions a foreigner faces when buying, owning and renting out a villa in Bali, and what to clarify with an Indonesian specialist.",
+      "lead": "Taxes depend on who owns the property, which right has been registered, who receives the rental income and how the business is organised. That is why a fixed \"villa tax rate\" without a description of the deal can mislead a buyer. Before buying, ask for a written breakdown of taxes and costs for your own structure.",
+      "sections": [
+        {
+          "h": "Separate the stages and types of payments",
+          "p": [
+            "When buying, there may be payments related to the transfer of rights, registration, notarisation, translation and bank settlement. The exact set and how it is split between the parties depend on the deal and the rules in force.",
+            "During ownership, check annual local and property charges, upkeep of common areas, utilities, insurance, maintenance and repairs. Clarify whose name the bills are issued in and who is required to file tax returns.",
+            "When renting out, check the taxation of income, withholding and reporting obligations, business registration and applicable tourism levies. An official regulation on income from renting land and/or buildings exists, but how it applies to a specific model should be confirmed by a tax specialist.",
+            "If a company holds the property, the calculation may differ from ownership by an individual: accounting, corporate taxes and licensing requirements come into play. Do not apply conclusions drawn for a private owner to a company."
+          ]
+        },
+        {
+          "h": "What to give your accountant or adviser",
+          "p": [
+            "The owner's citizenship and tax residency, whether the owner is a company or an individual, the type of land right, the draft contract and the expected holding period.",
+            "The plan of use: your own residence, long-term rental, short-term accommodation or a mix; who will be the operator and where payments will be received.",
+            "The country where the owner is tax resident and any applicable double taxation agreements. Tax obligations may arise in more than one country."
+          ]
+        },
+        {
+          "h": "Operating costs that are often forgotten",
+          "p": [
+            "Management and platform commissions, cleaning and linen, staff, pool and garden, water and electricity, internet, repairs, insurance, bank fees, and replacement of furniture and appliances.",
+            "Periods without tenants, launch costs, legal and accounting services, licences and a reserve for major repairs. Base the reserve on a cost estimate and the age of the property, not on a generic percentage from an advert."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP No. 34/2017 on income tax on the rental of land and/or buildings",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        },
+        {
+          "label": "PP No. 28/2025 on risk-based business licensing",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia: classification of tourism and villa activities",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    }
+  ]
+}

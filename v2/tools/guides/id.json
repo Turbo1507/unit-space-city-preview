@@ -1,0 +1,410 @@
+{
+  "lang": "id",
+  "ui": {
+    "section": "Artikel",
+    "listTitle": "Artikel tentang Membeli dan Memiliki Properti di Bali",
+    "home": "Beranda",
+    "read": "Baca artikel",
+    "toc": "Daftar isi",
+    "sources": "Sumber",
+    "more": "Artikel lainnya",
+    "crumbsAria": "Navigasi bagian",
+    "cta": "Tiga kompleks hunian dalam satu kawasan di samping Nuanu Creative City, Bali"
+  },
+  "intro": "Artikel-artikel ini menjawab pertanyaan pembeli sebelum transaksi: hak apa yang tersedia bagi warga negara asing, cara menilai keekonomian properti, dokumen apa yang perlu diminta, cara memilih kawasan, mengurus izin tinggal jangka panjang, dan memperhitungkan pajak.",
+  "note": "Ketentuan hukum dan perpajakan disajikan berdasarkan sumber resmi yang tersedia per 25 November 2026. Teks ini bukan merupakan nasihat hukum, perpajakan, atau investasi.",
+  "guides": [
+    {
+      "slug": "buy-villa-in-bali-as-foreigner",
+      "h1": "Cara Warga Negara Asing Membeli Vila di Bali pada 2026",
+      "seoTitle": "Cara WNA Membeli Vila di Bali 2026: Hak dan Dokumen",
+      "desc": "Hak atas hunian dan tanah yang tersedia bagi WNA di Indonesia, beda Hak Pakai dan leasehold, serta dokumen yang wajib dicek sebelum deposit.",
+      "lead": "Warga negara asing dapat memperoleh hunian di Indonesia hanya dalam bentuk yang diatur oleh undang-undang. Karena itu, sebelum memilih vila, penting untuk memastikan bukan hanya harga dan pemandangannya, tetapi juga hak apa persisnya yang diperoleh pembeli, untuk jangka waktu berapa lama, dan berdasarkan dokumen apa. Istilah “freehold untuk WNA” dengan sendirinya tidak membuktikan apa pun.",
+      "sections": [
+        {
+          "h": "Hak apa saja yang ada",
+          "p": [
+            "Hak Milik, yaitu hak milik penuh atas tanah, pada umumnya tersedia bagi warga negara Indonesia. Transaksi yang mencoba mengalihkan Hak Milik kepada WNA melalui pemilik nominee (pinjam nama) dan surat pernyataan “perlindungan” terpisah mengandung risiko tinggi: pembeli bisa saja tidak memperoleh hak yang dijanjikan kepadanya. Jangan gunakan skema semacam ini tanpa pendapat independen dari advokat Indonesia.",
+            "PP No. 18 Tahun 2021 memungkinkan WNA yang memiliki dokumen keimigrasian yang berlaku untuk memiliki rumah tempat tinggal dalam bentuk tertentu. Tergantung pada objek dan dasar hukumnya, bentuknya dapat berupa Hak Pakai atas bidang tanah yang bersangkutan atau Hak Pakai berdasarkan perjanjian yang diatur oleh undang-undang. Kemungkinan dan syaratnya bergantung pada jenis properti, dokumen tanah, dan pembatasan yang berlaku.",
+            "Leasehold adalah hak sewa berdasarkan perjanjian untuk jangka waktu yang disepakati dengan pemilik tanah. Ini bukan Hak Milik. Bacalah perjanjiannya secara utuh: jangka waktu, tata cara perpanjangan, pembayaran, hak untuk mengalihkan perjanjian kepada pembeli berikutnya, kemungkinan menyewakan hunian, akibat pelanggaran, serta status bangunan setelah masa sewa berakhir.",
+            "PT PMA, yaitu perusahaan Indonesia dengan modal asing, dapat memegang hak atas tanah tertentu untuk kegiatan usaha perusahaan, tetapi keberadaan perusahaan tidak serta-merta menjadikan tanah tersebut milik pribadi pemegang saham asing. Pendaftaran usaha, bidang usaha yang diperbolehkan, permodalan, dan perizinan perlu diperiksa tersendiri."
+          ]
+        },
+        {
+          "h": "Apa yang perlu diminta sebelum menyetor uang",
+          "p": [
+            "Sertifikat tanah dan data pertanahan terbaru, jenis hak, jangka waktu, pemilik, beban, hak tanggungan, dan sengketa; mintalah notaris/PPAT independen untuk memeriksa catatan tersebut melalui kantor pertanahan yang berwenang.",
+            "Batas bidang tanah menurut data kadaster dan kesesuaian fisik tanah dengan dokumennya; zonasi yang berlaku serta kemungkinan penggunaan untuk hunian atau pariwisata tepat di alamat tersebut.",
+            "Untuk properti yang sudah jadi: dokumen pembangunan dan kelaikan fungsi bangunan; untuk properti yang sedang dibangun: perizinan, desain, kontraktor, jadwal, dan tata cara serah terima.",
+            "Rancangan perjanjian dan semua lampirannya sebelum deposit. Periksa mata uang, para pihak, tahapan pembayaran, pengembalian dana, denda, jangka waktu perpanjangan, dan bahasa perjanjian."
+          ]
+        },
+        {
+          "h": "Langkah-langkah sederhana",
+          "p": [
+            "Pertama, tentukan tujuannya: untuk ditinggali, disewakan, atau keduanya. Lalu pilih bentuk hak yang sesuai dan mintalah pengacara independen memastikan bahwa bentuk hak tersebut dapat diterapkan pada properti yang bersangkutan.",
+            "Mintalah penjual menyebutkan secara tertulis hak yang Anda peroleh dan menyerahkan dokumen untuk diperiksa. Jangan berpegang pada janji lisan agen atau kata “kepemilikan” dalam iklan.",
+            "Tanda tangani perjanjian dan transfer uang hanya setelah pemeriksaan hukum atas para pihak, tanah, peruntukan, dan perjanjian. Simpan bukti pembayaran dan versi bertanda tangan dari semua lampiran."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "UU No. 5 Tahun 1960 tentang Peraturan Dasar Pokok-Pokok Agraria, termasuk Pasal 21 dan 26",
+          "url": "https://peraturan.bpk.go.id/Download/116465/UU0051960.pdf"
+        },
+        {
+          "label": "PP No. 18 Tahun 2021, termasuk ketentuan tentang rumah tempat tinggal bagi orang asing",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-rental-yield",
+      "h1": "Imbal Hasil Vila di Bali: Cara Menghitung Hasil Bersih",
+      "seoTitle": "Imbal Hasil Sewa Vila di Bali: Cara Hitung Hasil Bersih",
+      "desc": "Rumus pendapatan sewa kotor dan bersih, biaya pemilik, dan tiga skenario okupansi vila di Bali. Mengapa proyeksi tidak sama dengan jaminan.",
+      "lead": "Perhitungan imbal hasil tidak dimulai dari tarif per malam, melainkan dari jawaban atas tiga pertanyaan: berapa malam properti benar-benar akan terisi, biaya apa saja yang akan dipotong operator dan ditanggung pemilik, dan hak atas properti apa yang termasuk dalam harga. Proyeksi membantu membandingkan pilihan, tetapi tidak menjamin hasil di masa depan.",
+      "sections": [
+        {
+          "h": "Bedakan pendapatan kotor dan pendapatan bersih",
+          "p": [
+            "Dalam perhitungan sederhana, pendapatan kotor tahunan sama dengan harga rata-rata aktual per malam dikalikan jumlah malam yang terbayar. Untuk menghitung okupansi, gunakan jumlah malam terbayar dalam setahun, bukan jumlah malam maksimum di kalender.",
+            "Dari pendapatan tersebut dikurangi komisi platform dan perusahaan pengelola, kebersihan dan binatu, utilitas, perawatan kolam renang dan taman, perbaikan, asuransi, pajak, perizinan, biaya bank, serta cadangan untuk penggantian peralatan. Sebagian biaya dapat bergantung pada perjanjian pengelolaan.",
+            "Pendapatan operasional bersih tidak sama dengan imbal hasil atas modal yang ditanamkan. Untuk perbandingan, bagilah pendapatan bersih tahunan dengan total biaya pembelian, termasuk biaya pengurusan, furnitur, peralatan, dan cadangan awal. Jika ada kredit atau pembayaran cicilan, tampilkan arus kas dan biaya pembiayaan secara terpisah."
+          ]
+        },
+        {
+          "h": "Susun tiga skenario",
+          "p": [
+            "Konservatif: harga moderat, okupansi rendah, beberapa minggu tanpa tamu, perbaikan, dan keterlambatan mulai beroperasi. Dasar: parameter yang didukung oleh properti sebanding dan perjanjian pengelolaan. Optimistis: hanya sebagai batas atas, tanpa disajikan sebagai janji.",
+            "Di setiap skenario, cantumkan sumber tarif per malam, pola musiman, perkiraan malam terisi, komisi, biaya tetap, dan tanggal pengumpulan data. Hitung tahun pertama secara terpisah, karena pada tahun itu mungkin ada biaya awal operasional dan periode tanpa tamu.",
+            "Uji sensitivitasnya: apa yang terjadi jika okupansi atau tarif rata-rata turun, biaya naik, properti mulai beroperasi lebih lambat, kurs berubah, atau hak atas tanah ternyata lebih sulit dijual kembali."
+          ]
+        },
+        {
+          "h": "Apa yang perlu diminta dari perusahaan pengelola",
+          "p": [
+            "Riwayat pendapatan aktual properti sebanding selama 12–24 bulan, dengan keterangan kawasan, jumlah kamar tidur, kondisi, pola musiman, dan apakah pajak serta komisi sudah termasuk.",
+            "Rancangan perjanjian pengelolaan: besaran dan dasar perhitungan komisi, daftar biaya tambahan, siapa yang membayar perbaikan, bagaimana pemesanan dialokasikan, dan kapan pemilik menerima laporan serta uang.",
+            "Konfirmasi bahwa bangunan dan kegiatan tersebut secara sah dapat digunakan untuk akomodasi jangka pendek, serta siapa yang bertanggung jawab atas perizinan dan pelaporan terkait."
+          ]
+        },
+        {
+          "h": "Kesimpulan bagi pembeli",
+          "p": [
+            "Pembelian bisa cocok bagi orang yang siap menerima risiko, berencana menggunakan properti sendiri, dan memiliki cadangan dana untuk perawatan. Jika pembelian hanya balik modal dengan okupansi tinggi, harga yang terus naik, atau tanpa perbaikan sama sekali, model tersebut terlalu rentan.",
+            "Bandingkan indikator yang sama dan hak yang sama. Harga rendah bisa disebabkan oleh masa leasehold yang lebih pendek, luas yang lebih kecil, biaya tambahan, atau pembatasan penyewaan."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Klasifikasi resmi kegiatan usaha dan perizinan di sektor pariwisata, OSS Indonesia",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        },
+        {
+          "label": "PP No. 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-total-cost",
+      "h1": "Berapa Harga Vila di Bali: Menghitung Total Biaya Pembelian",
+      "seoTitle": "Harga Vila di Bali: Cara Menghitung Total Biaya Beli",
+      "desc": "Apa saja yang termasuk dalam harga vila di Bali dan biaya yang perlu ditambahkan: pengurusan, furnitur, operasional, pajak, dan cadangan perbaikan.",
+      "lead": "Harga di iklan hanyalah awal perhitungan. Untuk memahami anggaran yang sebenarnya, bandingkan properti sejenis berdasarkan hak atas tanah, jangka waktu, kesiapan, kelengkapan, dan biaya setelah transaksi. Luas yang sama bisa memiliki total biaya dan risiko yang berbeda.",
+      "sections": [
+        {
+          "h": "Komponen nilai transaksi",
+          "p": [
+            "Harga dasar dapat mencakup bangunan, furnitur, peralatan elektronik, tanah atau hak untuk menggunakannya, tetapi bisa juga tidak mencakup sebagian di antaranya. Mintalah spesifikasi yang memuat luas, denah, kelengkapan, finishing, dan daftar apa saja yang diserahkan kepada pembeli.",
+            "Periksa jenis hak dan sisa jangka waktunya. Untuk leasehold, harga harus dibandingkan dengan properti yang sisa masa sewa dan syarat perpanjangannya serupa. Untuk Hak Pakai dan hak terdaftar lainnya, bandingkan jenis sertifikat dan pembatasannya.",
+            "Mintalah rincian tertulis biaya notaris/PPAT, pendaftaran, pajak dan pungutan transaksi, penerjemahan dokumen, transfer bank, dan konversi mata uang. Jenis pembayaran bergantung pada skema transaksi, status para pihak, dan aturan yang berlaku; jangan berpegang pada satu persentase dari artikel promosi."
+          ]
+        },
+        {
+          "h": "Biaya setelah pembelian",
+          "p": [
+            "Masukkan perawatan tahunan, utilitas, asuransi, keamanan, kebersihan, taman dan kolam renang, perbaikan, pengelolaan, biaya bank, dan pajak. Jika disewakan, tambahkan biaya pemasaran, komisi platform, persiapan di antara pergantian tamu, dan perizinan.",
+            "Jika membeli saat masih dibangun, siapkan cadangan waktu dan dana untuk keterlambatan serah terima, pemeriksaan cacat, penyambungan utilitas, dan penggantian peralatan. Mintalah daftar hal yang dianggap sebagai penyelesaian pekerjaan dan siapa yang menanggung perbaikan cacat.",
+            "Jika Anda menghitung dalam mata uang negara Anda atau mata uang lain, tunjukkan mata uang perjanjian dan jadwal pembayarannya. Konversi dengan kurs pada tanggal artikel dibaca bukanlah harga transaksi; perhitungkan konversi bank dan ketersediaan cara transfer yang sah."
+          ]
+        },
+        {
+          "h": "Cara membandingkan dua vila",
+          "p": [
+            "Buat satu tabel perbandingan: total biaya perolehan, jenis dan sisa masa hak, luas efektif, kondisi, waktu hingga serah terima, kelengkapan, peruntukan, biaya tahunan, biaya pengelolaan, dan pembatasan penjualan kembali.",
+            "Bandingkan properti jadi dengan properti jadi, dan properti yang sedang dibangun dengan proyek pada tahap yang sama serta jaminan kontraktual yang serupa. Jangan bandingkan harga iklan tanpa furnitur dengan harga “terima kunci”.",
+            "Jika memungkinkan, mintalah estimasi biaya terpisah untuk bangunan dan tanah; periksa apakah ada pembayaran yang dihitung dua kali dan apakah ada biaya tambahan wajib yang tersembunyi di lampiran."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP No. 18 Tahun 2021 tentang hak atas tanah dan hunian",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "PP No. 34 Tahun 2017 tentang Pajak Penghasilan atas Penghasilan dari Persewaan Tanah dan/atau Bangunan",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        }
+      ]
+    },
+    {
+      "slug": "buy-or-rent-villa-bali",
+      "h1": "Beli atau Sewa Vila di Bali: Cara Membandingkan Pilihan",
+      "seoTitle": "Beli atau Sewa Vila di Bali? Cara Membandingkannya",
+      "desc": "Kapan sewa lebih fleksibel daripada membeli, biaya apa yang perlu dihitung, dan pada jangka kepemilikan berapa lama membeli vila bisa masuk akal.",
+      "lead": "Tidak ada jawaban universal bahwa “membeli lebih menguntungkan” atau “menyewa lebih murah”. Pilihannya bergantung pada berapa lama Anda akan tinggal di Bali, apakah Anda membutuhkan pendapatan dari tamu, berapa total biaya perolehan, dan bagaimana bentuk hak atas properti tersebut.",
+      "sections": [
+        {
+          "h": "Kapan menyewa bisa lebih bijak",
+          "p": [
+            "Jika Anda belum memilih kawasan, datang beberapa bulan dalam setahun, atau belum yakin kapan akan pindah, menyewa memungkinkan Anda menguji keseharian, akses jalan, kebisingan, kelembapan, internet, dan pengaruh musim tanpa biaya besar untuk membeli.",
+            "Penyewa biasanya tidak menanggung risiko penjualan kembali dan tidak bertanggung jawab atas perbaikan besar, kecuali perjanjian menentukan lain. Namun, sewa jangka panjang tidak menimbulkan hak atas properti setelah perjanjian berakhir dan dapat memuat pembatasan terkait perubahan, tamu, dan perpanjangan.",
+            "Mintalah perjanjian dengan jangka waktu yang pasti, daftar layanan yang termasuk, ketentuan deposit, dan ketentuan pengakhiran sewa lebih awal. Pastikan siapa yang membayar utilitas, perbaikan rutin, perawatan kolam renang, kebersihan, dan perpanjangan."
+          ]
+        },
+        {
+          "h": "Kapan membeli layak dipertimbangkan",
+          "p": [
+            "Membeli bisa praktis jika Anda sering tinggal di pulau ini, ingin memiliki tempat tinggal tetap, atau secara sadar menerima peran sebagai pemilik beserta biayanya. Jika properti akan disewakan, diperlukan juga model penggunaan yang sah, operator, perawatan, dan skenario keuangan yang realistis.",
+            "Dalam perhitungan, gunakan total harga pembelian, biaya pengurusan, furnitur, perawatan, pajak, pengelolaan, perbaikan, masa kosong, dan biaya modal. Di akhir periode perhitungan, perhitungkan sisa masa hak, kemungkinan biaya penjualan kembali, dan ketidakpastian harga jual.",
+            "Jangan menganggap kenaikan nilai sebagai hal yang pasti dan jangan menyamakan jumlah sewa yang tidak perlu Anda bayar dengan laba bersih: pemilik membayar biaya pemeliharaan serta menanggung risiko perubahan harga dan hak."
+          ]
+        },
+        {
+          "h": "Perbandingan dalam periode yang sama",
+          "p": [
+            "Pilih satu periode, misalnya lama tinggal yang sebenarnya, bukan angka patokan seperti “sepuluh tahun”. Hitung biaya sewa untuk periode tersebut dengan kemungkinan kenaikan tarif, lalu bandingkan dengan biaya pembelian dan kepemilikan untuk periode yang sama.",
+            "Untuk pembelian, susun tiga skenario nilai sisa: tanpa kenaikan, penurunan moderat, dan kenaikan hanya sebagai opsi tambahan. Untuk sewa, perhitungkan perpanjangan, pindah hunian, dan kemungkinan kenaikan harga.",
+            "Uji sensitivitas terhadap kurs, perubahan rencana pribadi, masa kosong, dan biaya perbaikan. Jika hasilnya berubah hanya karena satu asumsi optimistis, keputusan tersebut tidak stabil."
+          ]
+        },
+        {
+          "h": "Keputusan sebelum deposit",
+          "p": [
+            "Sewalah dulu di kawasan yang Anda incar dan periksa waktu tempuh pada jam-jam yang Anda perlukan. Setelah itu, dapatkan dokumen pembelian dan perhitungan total anggaran. Bandingkan tidak hanya harga dan ukuran rumah, tetapi juga hak, jangka waktu, kemungkinan penggunaan, dan cara keluar dari transaksi.",
+            "Jika membeli untuk ditinggali, pastikan secara terpisah bahwa status keimigrasian Anda memungkinkan lama tinggal yang direncanakan: kepemilikan properti tidak menggantikan visa atau izin tinggal."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP No. 18 Tahun 2021 tentang bentuk hak orang asing atas hunian",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "Daftar resmi visa keimigrasian Indonesia",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        }
+      ]
+    },
+    {
+      "slug": "buy-off-plan-villa-bali",
+      "h1": "Cara Aman Membeli Vila di Bali yang Masih Tahap Pembangunan",
+      "seoTitle": "Cara Aman Membeli Vila Off-Plan di Bali",
+      "desc": "Cara memeriksa pengembang, hak atas tanah, perizinan, jadwal pembayaran, dan perjanjian saat membeli vila off-plan di Bali, Indonesia.",
+      "lead": "Membeli sebelum pembangunan selesai memungkinkan Anda memilih unit lebih awal, tetapi sebagian risiko berpindah ke pembeli: rumahnya belum bisa dilihat, sementara jadwal, kualitas, dan perizinan bergantung pada dokumen dan pelaksanaan proyek. Sebelum deposit, periksa bukan hanya perusahaan penjual, tetapi juga tanah, proses pembangunan, dan perjanjiannya.",
+      "sections": [
+        {
+          "h": "Periksa para pihak dan tanahnya",
+          "p": [
+            "Pastikan badan hukum yang menandatangani perjanjian, kewenangannya, serta hubungannya dengan pengembang, pemilik tanah, dan calon operator. Periksa data pendaftarannya, alamat untuk pemberitahuan, dan rekening bank penerima.",
+            "Cocokkan sertifikat tanah, jenis hak, jangka waktu, beban, batas, dan persetujuan pemegang hak atas proyek tersebut. Sebutan “tanah investasi” dalam iklan tidak membuktikan bahwa di atasnya boleh dibangun hunian atau dijadikan akomodasi wisatawan.",
+            "Mintalah konfirmasi terbaru tentang zonasi dan penggunaan yang diperbolehkan, serta perizinan dan persetujuan yang berlaku. Untuk pembangunan di Indonesia berlaku sistem PBG dan SLF; dokumen spesifik dan tahap perolehannya bergantung pada proyek dan ketentuan setempat."
+          ]
+        },
+        {
+          "h": "Nilai perjanjian dan jadwal pembayaran",
+          "p": [
+            "Perjanjian harus menetapkan objek dan spesifikasinya, tahapan pekerjaan, tanggal serah terima, toleransi luas dan finishing, tata cara inspeksi, perbaikan cacat, serta dokumen yang diterima pembeli saat pekerjaan selesai.",
+            "Periksa akibat keterlambatan dari kedua belah pihak, alasan penghentian sementara, keadaan kahar, pemutusan perjanjian, dan pengembalian dana. Pastikan bagaimana pembayaran dikaitkan dengan tahapan pembangunan yang terverifikasi dan siapa yang mengesahkan penyelesaiannya.",
+            "Tetapkan mata uang, komisi, pajak, dan semua pembayaran tambahan. Jangan menganggap brosur, korespondensi dengan manajer, atau visualisasi sebagai bagian dari perjanjian jika spesifikasi dan janji tersebut tidak dimuat dalam dokumen yang ditandatangani."
+          ]
+        },
+        {
+          "h": "Pastikan sewa yang dijanjikan memang dimungkinkan",
+          "p": [
+            "Jika penjual menunjukkan proyeksi pendapatan, periksa secara terpisah apakah penggunaan bangunan dan akomodasi jangka pendek diperbolehkan, siapa yang mengurus perizinan berusaha yang diperlukan, dan siapa yang bertanggung jawab atas perpanjangan serta pelaporannya.",
+            "Dapatkan rancangan perjanjian pengelolaan: komisi, biaya, pemesanan oleh pemilik, perbaikan, laporan, asuransi, dan tata cara pengakhiran perjanjian. Imbal hasil dalam presentasi harus disertai asumsi perhitungannya dan bukan merupakan jaminan, kecuali pengembang memberikan komitmen yang dapat ditegakkan secara hukum."
+          ]
+        },
+        {
+          "h": "Serah terima dan pemeriksaan independen",
+          "p": [
+            "Sebelum membayar tahap akhir, lakukan inspeksi kualitas secara independen dan cocokkan hasilnya dengan spesifikasi. Catat cacat dalam berita acara, tetapkan tenggat perbaikan, dan pastikan dokumen apa yang membuktikan bahwa bangunan aman digunakan.",
+            "Mintalah pengacara Indonesia yang independen memeriksa perjanjian dan tanah; ahli konstruksi memeriksa desain dan tahapan pekerjaan; notaris/PPAT memeriksa formalitas pengalihan hak. Jangan hanya mengandalkan pengacara yang disarankan penjual."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP No. 16 Tahun 2021 tentang Peraturan Pelaksanaan UU No. 28 Tahun 2002 tentang Bangunan Gedung (PBG dan SLF)",
+          "url": "https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021"
+        },
+        {
+          "label": "PP No. 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia, klasifikasi resmi kegiatan usaha “Vila”",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "where-to-buy-villa-in-bali",
+      "h1": "Di Mana Membeli Vila di Bali: Memilih Kawasan Sesuai Kebutuhan",
+      "seoTitle": "Di Mana Beli Vila di Bali? Cara Memilih Kawasan",
+      "desc": "Perbandingan Bali selatan, tengah, dan barat dari sisi gaya hidup, infrastruktur, dan batasan praktis. Disertai daftar pertanyaan untuk survei kawasan.",
+      "lead": "“Kawasan terbaik di Bali” bergantung pada cara Anda akan menggunakan vila. Untuk tinggal, yang penting adalah sekolah, klinik, dan akses jalan; untuk berlibur: pantai, restoran, dan ketenangan; untuk disewakan: kemudahan akses, permintaan musiman, dan model akomodasi yang diizinkan. Rumuskan dulu skenarionya, lalu bandingkan lokasinya.",
+      "sections": [
+        {
+          "h": "Canggu dan Seminyak",
+          "p": [
+            "Kawasan ini sering dipertimbangkan karena kafe, ragam layanan, kehidupan sosial yang aktif, dan akses ke pantai. Periksa kebisingan, kepadatan bangunan, kemacetan, dan waktu tempuh sebenarnya ke tempat-tempat yang Anda perlukan pada jam sibuk.",
+            "Bagi pembeli, penting untuk memastikan apakah bidang tanah tersebut sesuai dengan zonasi setempat dan apakah properti dapat digunakan sebagaimana tercantum dalam rencana keuangan. Popularitas kawasan dengan sendirinya tidak menjamin okupansi atau kenaikan harga."
+          ]
+        },
+        {
+          "h": "Uluwatu dan semenanjung selatan",
+          "p": [
+            "Kawasan ini menarik karena lanskap pesisirnya dan budaya selancar. Namun, jarak, kontur tanah, ketersediaan air dan infrastruktur bisa sangat berbeda bahkan antara properti yang bersebelahan. Periksa jalan masuk, pasokan air, kestabilan lereng, dan kondisi musiman.",
+            "Jangan berpegang pada frasa “pemandangan laut” tanpa memeriksa batas tanah, rencana bangunan di depan bidang tanah, dan apakah pemandangan itu akan tetap terjaga."
+          ]
+        },
+        {
+          "h": "Ubud dan kawasan pedalaman",
+          "p": [
+            "Bagian tengah pulau bisa cocok bagi yang mengutamakan lingkungan hijau, tempat-tempat budaya, dan ritme hidup yang lebih tenang. Di sini sangat penting menilai jarak ke laut, kondisi jalan, kelembapan, drainase, dan kedekatan dengan layanan sehari-hari.",
+            "Yang perlu dibandingkan bukan nama kawasan secara abstrak, melainkan waktu tempuh nyata ke sekolah, klinik, toko, dan tempat kerja pada musim hujan dan pada hari biasa."
+          ]
+        },
+        {
+          "h": "Tabanan dan Bali barat",
+          "p": [
+            "Pesisir barat dipilih karena lingkungannya yang lebih lapang dan lanskap pedesaannya. Infrastruktur dan waktu tempuh ke pusat-pusat keramaian yang populer bisa berbeda dari gambaran umum kawasan selatan. Periksa transportasi, ketersediaan layanan sepanjang tahun, dan rencana pengembangan di sekitar bidang tanah.",
+            "Jika proyek berada di dekat pusat budaya atau pendidikan berskala besar, pastikan jam operasionalnya, aksesnya bagi penghuni, dan jaraknya menurut rute yang sebenarnya."
+          ]
+        },
+        {
+          "h": "Rencana survei sebelum memutuskan",
+          "p": [
+            "Habiskan beberapa hari di kawasan pilihan Anda, bukan sekadar satu kunjungan singkat. Lihat properti pada pagi hari, malam hari, dan setelah hujan; periksa kebisingan, bau, drainase, internet, penerangan, keamanan, jalan masuk, dan proyek konstruksi di sekitarnya.",
+            "Petakan rute ke tempat-tempat yang akan Anda kunjungi setiap minggu dan ukur waktu tempuhnya secara langsung. Mintalah peta zonasi, periksa dokumen tanah, dan diskusikan risiko kawasan di sekitarnya dengan ahli independen.",
+            "Untuk investasi, bandingkan properti sebanding dan statistik operasional yang nyata; untuk tinggal, utamakan kenyamanan sehari-hari. Jangan mencampur kedua kriteria ini dalam satu peringkat."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Halaman umum OSS tentang perizinan usaha vila",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "indonesia-visas-property-owners",
+      "h1": "Visa bagi Pemilik Properti di Bali: Apa yang Didapat dari Membeli",
+      "seoTitle": "Beli Vila di Bali, Apakah Dapat Visa? Panduan WNA",
+      "desc": "Membeli vila tidak dengan sendirinya memberi hak tinggal atau bekerja di Indonesia. Cara memilih status visa dan di mana mengecek persyaratannya.",
+      "lead": "Hak atas hunian dan status keimigrasian adalah dua hal yang berbeda. Membeli vila tidak dengan sendirinya menggantikan visa, izin tinggal, atau izin kerja. Pilihan yang tepat harus ditentukan berdasarkan tujuan perjalanan, lama tinggal, sumber penghasilan, dan persyaratan imigrasi yang berlaku saat ini.",
+      "sections": [
+        {
+          "h": "Tentukan dulu tujuan tinggal",
+          "p": [
+            "Untuk perjalanan singkat, tinggal jangka panjang, kerja jarak jauh, investasi, atau bekerja pada perusahaan Indonesia, dapat berlaku kategori visa dan izin yang berbeda. Nama dan kode visa itu penting: deskripsi sehari-hari yang mirip tidak berarti haknya sama.",
+            "Di situs resmi imigrasi, periksa kategori terkini, jangka waktu yang diizinkan, kemungkinan perpanjangan atau alih status, penjamin, bukti dana, dan pembatasan kegiatan. Persyaratan dapat diperbarui, jadi jangan gunakan artikel lama sebagai satu-satunya sumber."
+          ]
+        },
+        {
+          "h": "Apa yang tidak boleh diasumsikan",
+          "p": [
+            "Kepemilikan properti tidak otomatis memberi hak untuk tinggal di pulau ini secara permanen dan tidak menjamin visa. Bahkan jika kategori visa tertentu menerima properti sebagai bagian dari bukti dana atau persyaratan, itu tidak berarti setiap vila memenuhi syarat dan bahwa pembelian saja sudah cukup.",
+            "Status turis atau tamu umumnya tidak dapat dianggap sebagai izin untuk melakukan pekerjaan berbayar di Indonesia. Untuk kerja jarak jauh, mengelola perusahaan, memberikan jasa, atau memperoleh penghasilan dari usaha lokal, pastikan kegiatan yang diperbolehkan untuk kategori visa yang bersangkutan.",
+            "Status keimigrasian orang asing, perpajakan, dan kepemilikan perusahaan saling berkaitan, tetapi tidak sama. Status residen pajak bergantung pada peraturan perundang-undangan dan keadaan tinggal, bukan hanya pada kepemilikan properti."
+          ]
+        },
+        {
+          "h": "Langkah pemeriksaan",
+          "p": [
+            "Rumuskan rencana Anda: berapa bulan dalam setahun Anda akan berada di Indonesia, apakah akan bekerja, menerima penghasilan dari perusahaan lokal, menyewakan hunian, dan membawa keluarga.",
+            "Cocokkan rencana ini dengan daftar resmi visa dan ketentuan di situs Direktorat Jenderal Imigrasi. Catat tanggal pemeriksaan dan simpan halaman atau dokumen resminya.",
+            "Sebelum mengajukan permohonan, mintalah konsultan imigrasi berlisensi atau pengacara untuk mengonfirmasi secara tertulis kategori, dokumen, biaya, jangka waktu, dan pembatasannya. Tanyakan akibat overstay dan tata cara perpanjangan."
+          ]
+        },
+        {
+          "h": "Cara membaca janji penjual",
+          "p": [
+            "Jika penjual mengaitkan kepemilikan vila dengan “izin tinggal”, mintalah kode visa yang tepat, sumber resmi, kriteria kelayakan, persyaratan harga atau bentuk kepemilikan, dan konfirmasi bahwa properti tersebut memenuhinya.",
+            "Jangan masukkan penghematan biaya visa atau kepastian memperoleh izin tinggal ke dalam perhitungan pembelian tanpa konfirmasi tertulis dari ahli yang kompeten."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Daftar resmi kategori visa Indonesia, Direktorat Jenderal Imigrasi",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        },
+        {
+          "label": "Informasi resmi imigrasi tentang visa E33G bagi pekerja jarak jauh",
+          "url": "https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/"
+        },
+        {
+          "label": "PP No. 18 Tahun 2021, persyaratan dokumen keimigrasian bagi orang asing pemilik hunian",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-owner-taxes-costs",
+      "h1": "Pajak dan Biaya Pemilik Vila di Bali",
+      "seoTitle": "Pajak dan Biaya Pemilik Vila di Bali bagi WNA",
+      "desc": "Persoalan pajak dan operasional yang muncul saat WNA membeli, memiliki, dan menyewakan vila di Bali. Hal yang perlu dikonfirmasi ke ahli di Indonesia.",
+      "lead": "Pajak bergantung pada siapa pemilik properti, hak apa yang didaftarkan, siapa yang menerima pendapatan sewa, dan bagaimana kegiatan usahanya diatur. Karena itu, “tarif pajak vila” yang tetap tanpa uraian transaksinya dapat menyesatkan pembeli. Sebelum membeli, mintalah rincian tertulis pajak dan biaya untuk struktur kepemilikan Anda.",
+      "sections": [
+        {
+          "h": "Pisahkan tahapan dan jenis pembayaran",
+          "p": [
+            "Saat membeli, dapat timbul pembayaran terkait pengalihan hak, pendaftaran, pengurusan notaris, transfer, dan penyelesaian melalui bank. Komposisi spesifik dan pembagiannya antara para pihak bergantung pada transaksi dan ketentuan yang berlaku.",
+            "Selama masa kepemilikan, periksa pungutan daerah dan pajak properti tahunan, pemeliharaan fasilitas bersama, biaya utilitas, asuransi, perawatan, dan perbaikan. Pastikan atas nama siapa tagihan diterbitkan dan siapa yang wajib menyampaikan SPT.",
+            "Jika disewakan, periksa pengenaan pajak atas penghasilan, kewajiban pemotongan dan pelaporan, pendaftaran usaha, serta pungutan pariwisata yang berlaku. Ketentuan resmi tentang penghasilan dari persewaan tanah dan/atau bangunan memang ada, tetapi penerapannya pada model tertentu harus dikonfirmasi oleh ahli pajak.",
+            "Jika properti dipegang oleh perusahaan, perhitungannya bisa berbeda dari kepemilikan oleh orang pribadi: ada tambahan pembukuan, pajak badan, dan persyaratan perizinan. Jangan menerapkan kesimpulan untuk pemilik pribadi pada perusahaan."
+          ]
+        },
+        {
+          "h": "Apa yang perlu diberikan kepada akuntan atau konsultan",
+          "p": [
+            "Kewarganegaraan dan status residen pajak pemilik, badan hukum atau orang pribadi, jenis hak atas tanah, rancangan perjanjian, dan perkiraan lama kepemilikan.",
+            "Rencana penggunaan: ditinggali sendiri, sewa jangka panjang, akomodasi jangka pendek, atau campuran; siapa yang akan menjadi operator dan di mana pembayaran akan diterima.",
+            "Negara tempat pemilik menjadi residen pajak dan ada tidaknya persetujuan penghindaran pajak berganda (P3B), jika berlaku. Kewajiban pajak dapat timbul di lebih dari satu negara."
+          ]
+        },
+        {
+          "h": "Biaya operasional yang sering terlupakan",
+          "p": [
+            "Pengelolaan dan komisi platform, kebersihan dan linen, staf, kolam renang dan taman, air dan listrik, internet, perbaikan, asuransi, biaya bank, penggantian furnitur dan peralatan.",
+            "Periode tanpa penyewa, biaya awal operasional, jasa hukum dan akuntansi, perizinan, dan cadangan untuk perbaikan besar. Hitung besaran cadangan berdasarkan estimasi biaya dan usia properti, bukan berdasarkan persentase umum dari iklan."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP No. 34 Tahun 2017 tentang Pajak Penghasilan atas Penghasilan dari Persewaan Tanah dan/atau Bangunan",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        },
+        {
+          "label": "PP No. 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia: klasifikasi kegiatan usaha pariwisata dan vila",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    }
+  ]
+}

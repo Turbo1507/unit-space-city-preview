@@ -1,0 +1,410 @@
+{
+  "lang": "nl",
+  "ui": {
+    "section": "Artikelen",
+    "listTitle": "Vastgoed kopen en bezitten op Bali: alle artikelen",
+    "home": "Home",
+    "read": "Lees artikel",
+    "toc": "Inhoud",
+    "sources": "Bronnen",
+    "more": "Meer artikelen",
+    "crumbsAria": "Navigatie binnen de sectie",
+    "cta": "Drie wooncomplexen op één locatie naast Nuanu Creative City, Bali"
+  },
+  "intro": "Deze artikelen beantwoorden de vragen die kopers vóór de transactie hebben: welke rechten een buitenlander kan verkrijgen, hoe u de financiële kant van een woning beoordeelt, welke documenten u opvraagt, hoe u een gebied kiest, een langdurig verblijf regelt en rekening houdt met belastingen.",
+  "note": "De juridische en fiscale regels zijn gebaseerd op de beschikbare officiële bronnen, met als peildatum 25 november 2026. De tekst is geen juridisch, fiscaal of beleggingsadvies.",
+  "guides": [
+    {
+      "slug": "buy-villa-in-bali-as-foreigner",
+      "h1": "Als buitenlander een villa kopen op Bali in 2026: zo werkt het",
+      "seoTitle": "Als buitenlander een villa kopen op Bali (2026)",
+      "desc": "Welke rechten op woning en grond een buitenlander in Indonesië kan krijgen, Hak Pakai versus leasehold en wat u controleert vóór de aanbetaling.",
+      "lead": "Een buitenlander kan in Indonesië alleen een woning verwerven in een vorm die de wet toestaat. Kijk daarom bij het kiezen van een villa niet alleen naar de prijs en het uitzicht, maar ook naar welk recht de koper precies krijgt, voor hoe lang en op basis van welk document. De term „freehold voor buitenlanders” bewijst op zichzelf niets.",
+      "sections": [
+        {
+          "h": "Welke rechten er bestaan",
+          "p": [
+            "Hak Milik, het volledige eigendomsrecht op grond, is in het algemeen voorbehouden aan Indonesische staatsburgers. Constructies die Hak Milik via een stroman (nominee) en losse „beschermende” verklaringen aan een buitenlander proberen over te dragen, brengen een groot risico met zich mee: de koper krijgt mogelijk niet het recht dat hem is beloofd. Ga zo’n constructie niet aan zonder onafhankelijk advies van een Indonesische advocaat.",
+            "PP 18/2021 staat buitenlanders met geldige immigratiedocumenten bepaalde vormen van eigendom van woonruimte toe. Afhankelijk van het object en de rechtsgrond kan dat Hak Pakai op het betreffende perceel zijn, of Hak Pakai op basis van een wettelijk voorziene overeenkomst. Of dit mogelijk is en onder welke voorwaarden, hangt af van het type vastgoed, de documenten van de grond en de geldende beperkingen.",
+            "Leasehold is een contractueel gebruiksrecht voor een termijn die met de eigenaar van het perceel is afgesproken. Het is geen Hak Milik. Lees het contract volledig: de looptijd, de verlengingsregeling, de vergoeding, het recht om het contract over te dragen aan een volgende koper, de mogelijkheid om te verhuren, de gevolgen van een tekortkoming en wat er met de gebouwen gebeurt als de termijn afloopt.",
+            "Een PT PMA, een Indonesische vennootschap met buitenlands kapitaal, kan bepaalde rechten op grond houden voor de activiteiten van de vennootschap. Het bestaan van een vennootschap maakt het perceel echter niet tot persoonlijk eigendom van de buitenlandse aandeelhouder. Bedrijfsregistratie, toegestane activiteit, kapitaal en vergunningen moeten apart worden gecontroleerd."
+          ]
+        },
+        {
+          "h": "Wat u opvraagt voordat u betaalt",
+          "p": [
+            "Een actueel uittreksel en het grondcertificaat, het type recht, de looptijd, de eigenaar, lasten, hypotheken en geschillen; laat een onafhankelijke notaris/PPAT de registraties via de bevoegde grondautoriteit controleren.",
+            "De kadastrale grenzen en of het perceel in werkelijkheid overeenkomt met de documenten; de toegestane bestemming en of wonen of toeristisch gebruik op precies dit adres mogelijk is.",
+            "Bij een opgeleverd object: documenten over de bouw en de geschiktheid voor gebruik; bij een object in aanbouw: vergunningen, ontwerp, aannemer, planning en de opleveringsprocedure.",
+            "Het conceptcontract en alle bijlagen, vóór de aanbetaling. Controleer de valuta, de partijen, de betalingstermijnen, de terugbetaling, de boetes, de verlengingstermijnen en de taal van het contract."
+          ]
+        },
+        {
+          "h": "Een eenvoudig stappenplan",
+          "p": [
+            "Bepaal eerst het doel: zelf wonen, verhuren of beide. Kies daarna de passende vorm van het recht en laat een onafhankelijke jurist bevestigen dat die op deze specifieke woning van toepassing is.",
+            "Vraag de verkoper om schriftelijk te vermelden welk recht u verwerft en om de documenten ter controle te verstrekken. Vertrouw niet op mondelinge beloftes van een makelaar of op het wervende woord „eigendom” in advertenties.",
+            "Teken en maak pas geld over na een juridische controle van de partijen, het perceel, de toegestane bestemming en het contract. Bewaar de betalingsbewijzen en de ondertekende versies van alle bijlagen."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Indonesische wet nr. 5/1960 over de basisbepalingen van het agrarisch recht, inclusief art. 21 en 26",
+          "url": "https://peraturan.bpk.go.id/Download/116465/UU0051960.pdf"
+        },
+        {
+          "label": "PP nr. 18/2021, inclusief de regels over woningen van buitenlanders",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-rental-yield",
+      "h1": "Rendement van een villa op Bali: zo berekent u het nettoresultaat",
+      "seoTitle": "Rendement villa op Bali: netto huurrendement berekenen",
+      "desc": "Formules voor bruto- en netto huurinkomsten, de kosten van de eigenaar en drie bezettingsscenario’s. Waarom een prognose geen garantie is.",
+      "lead": "Een rendementsberekening begint niet bij de prijs per nacht, maar bij drie vragen: hoeveel nachten is het object werkelijk bezet, welke kosten houden de beheerder en de eigenaar in, en welk recht op het vastgoed is in de prijs inbegrepen. Een prognose helpt opties te vergelijken, maar garandeert geen toekomstig resultaat.",
+      "sections": [
+        {
+          "h": "Maak onderscheid tussen omzet en inkomen",
+          "p": [
+            "De jaarlijkse bruto-omzet is in een vereenvoudigde berekening de gemiddelde werkelijke prijs per nacht, vermenigvuldigd met het aantal betaalde nachten. Gebruik voor de bezettingsgraad het aantal betaalde nachten per jaar, niet het maximale aantal nachten in de kalender.",
+            "Van de omzet gaan af: commissies van boekingsplatforms en de beheermaatschappij, schoonmaak en was, nutsvoorzieningen, onderhoud van zwembad en tuin, reparaties, verzekering, belastingen, vergunningen, bankkosten en een reserve voor vervanging van apparatuur. Een deel van de kosten kan afhangen van het beheercontract.",
+            "Het netto operationeel inkomen is niet hetzelfde als het rendement op het geïnvesteerde vermogen. Deel voor een vergelijking het jaarlijkse netto-inkomen door de totale investering, inclusief juridische afhandeling, meubels, apparatuur en de initiële reserve. Bij een lening of betaling in termijnen toont u de kasstroom en de financieringskosten apart."
+          ]
+        },
+        {
+          "h": "Stel drie scenario’s op",
+          "p": [
+            "Conservatief: gematigde prijzen, lage bezetting, enkele weken leegstand, reparaties en een latere start. Basis: parameters die worden bevestigd door vergelijkbare objecten en het beheercontract. Optimistisch: alleen als bovengrens, niet gepresenteerd als belofte.",
+            "Vermeld in elk scenario de bron van de prijs per nacht, de seizoensinvloeden, het verwachte aantal bezette nachten, de commissie, de vaste kosten en de datum waarop de gegevens zijn verzameld. Bereken het eerste jaar apart, omdat er dan opstartkosten en een periode zonder gasten kunnen zijn.",
+            "Toets de gevoeligheid: wat gebeurt er als de bezetting of het gemiddelde tarief daalt, de kosten stijgen, het object later opengaat, de wisselkoers verandert of het recht op de grond moeilijker door te verkopen blijkt?"
+          ]
+        },
+        {
+          "h": "Wat u bij de beheermaatschappij opvraagt",
+          "p": [
+            "De werkelijke omzet van vergelijkbare objecten over 12–24 maanden, met vermelding van de locatie, het aantal slaapkamers, de staat, de seizoensinvloed en of belastingen en commissies zijn meegerekend.",
+            "Het concept van het beheercontract: hoogte en grondslag van de commissie, overzicht van extra kosten, wie reparaties betaalt, hoe boekingen worden verdeeld en wanneer de eigenaar een afrekening en de uitbetaling ontvangt.",
+            "Een bevestiging dat dit specifieke gebouw en de activiteit wettelijk voor kortetermijnverhuur mogen worden gebruikt, en wie verantwoordelijk is voor de bijbehorende vergunningen en rapportages."
+          ]
+        },
+        {
+          "h": "Conclusie voor de koper",
+          "p": [
+            "Een aankoop kan passen bij iemand die het risico accepteert, het object ook zelf wil gebruiken en een reserve voor onderhoud heeft. Als de beslissing alleen rendabel is bij een hoge bezetting, steeds stijgende prijzen of geen reparaties, is het model te kwetsbaar.",
+            "Vergelijk dezelfde kengetallen en dezelfde rechten. Een lage prijs kan worden verklaard door een kortere leaseholdtermijn, een kleinere oppervlakte, extra kosten of beperkingen op verhuur."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Officiële classificatie van activiteiten en vergunningen in de toeristische sector, OSS Indonesia",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        },
+        {
+          "label": "PP nr. 28/2025 over risicogebaseerde bedrijfsvergunningen",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-total-cost",
+      "h1": "Wat kost een villa op Bali? Zo berekent u de totale aankoopprijs",
+      "seoTitle": "Wat kost een villa op Bali? Alle aankoopkosten op een rij",
+      "desc": "Wat zit er in de prijs van een villa op Bali en welke kosten komen erbij: afhandeling, meubels, exploitatie, belastingen en een reserve voor onderhoud.",
+      "lead": "De vraagprijs in een advertentie is slechts het begin van de berekening. Om het werkelijke budget te kennen, vergelijkt u gelijkwaardige objecten op het recht op de grond, de looptijd, de staat van oplevering, de inrichting en de kosten na de transactie. Dezelfde oppervlakte kan een andere totaalprijs en een ander risico hebben.",
+      "sections": [
+        {
+          "h": "Waaruit het transactiebedrag bestaat",
+          "p": [
+            "De basisprijs kan het gebouw, meubels, apparatuur, het perceel of het gebruiksrecht daarop omvatten, maar een deel daarvan kan ook ontbreken. Vraag een specificatie met oppervlakte, plattegrond, inrichting, afwerking en een lijst van wat aan de koper wordt overgedragen.",
+            "Controleer het type recht en de resterende looptijd. Bij leasehold moet de prijs vergelijkbaar zijn met een object met een vergelijkbare resterende looptijd en verlengingsvoorwaarden. Bij Hak Pakai en andere geregistreerde rechten vergelijkt u het type certificaat en de beperkingen.",
+            "Vraag een schriftelijke uitsplitsing van de kosten voor notaris/PPAT, registratie, belastingen en heffingen bij de transactie, vertaling van documenten, bankoverschrijving en valutawissel. Welke betalingen er zijn, hangt af van de opzet van de transactie, de status van de partijen en de geldende regels; vertrouw niet op één percentage uit een reclameartikel."
+          ]
+        },
+        {
+          "h": "Kosten na de aankoop",
+          "p": [
+            "Reken met jaarlijks onderhoud, nutsvoorzieningen, verzekering, beveiliging, schoonmaak, tuin en zwembad, reparaties, beheer, bankkosten en belastingen. Bij verhuur komen daar marketing, platformcommissies, voorbereiding tussen gasten en vergunningen bij.",
+            "Koopt u tijdens de bouw, houd dan tijd en geld in reserve voor een vertraagde oplevering, controle op gebreken, aansluiting van nutsvoorzieningen en vervanging van apparatuur. Vraag een lijst van wat als voltooiing van de werkzaamheden geldt en wie het herstel van gebreken betaalt.",
+            "Rekent u in euro’s of een andere valuta, vermeld dan de valuta van het contract en het betalingsschema. Een omrekening tegen de koers op de dag dat u dit artikel leest, is geen transactieprijs; houd rekening met de valutawissel bij de bank en met de beschikbaarheid van een legale manier om geld over te maken."
+          ]
+        },
+        {
+          "h": "Zo vergelijkt u twee villa’s",
+          "p": [
+            "Maak één overzichtstabel: totale instapprijs, type en resterende looptijd van het recht, bruikbare oppervlakte, staat, tijd tot oplevering, inrichting, toegestane bestemming, jaarlijkse kosten, beheerkosten en beperkingen bij doorverkoop.",
+            "Vergelijk een opgeleverd object met een opgeleverd object, en een object in aanbouw met een project in dezelfde fase en met vergelijkbare contractuele zekerheden. Vergelijk geen reclameprijs zonder meubels met een prijs „instapklaar”.",
+            "Vraag zo mogelijk aparte begrotingen voor het object en het perceel; controleer of betalingen niet dubbel zijn meegeteld en of er geen verplichte bijbetalingen in de bijlagen verborgen zitten."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP nr. 18/2021 over rechten op grond en woningen",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "PP nr. 34/2017 over de inkomstenbelasting op verhuur van grond en/of gebouwen",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        }
+      ]
+    },
+    {
+      "slug": "buy-or-rent-villa-bali",
+      "h1": "Een villa op Bali kopen of huren: zo vergelijkt u de opties",
+      "seoTitle": "Villa op Bali kopen of huren? Zo vergelijkt u de opties",
+      "desc": "Wanneer huren flexibeler is dan kopen, welke kosten u in de berekening meeneemt en bij welke bezitsduur kopen zinvol kan zijn op Bali.",
+      "lead": "Er is geen algemeen antwoord als „kopen is voordeliger” of „huren is goedkoper”. De keuze hangt af van hoe lang u op Bali woont, of u inkomsten uit verhuur aan gasten wilt, wat de aankoop u in totaal kost en hoe het recht op het object is geregeld.",
+      "sections": [
+        {
+          "h": "Wanneer huren verstandiger kan zijn",
+          "p": [
+            "Hebt u nog geen gebied gekozen, komt u een paar maanden per jaar of weet u nog niet hoe lang u blijft, dan kunt u met huren het dagelijks leven, het verkeer, het geluid, de vochtigheid, het internet en de seizoenen testen zonder grote aankoopkosten.",
+            "Een huurder draagt doorgaans geen doorverkooprisico en is niet verantwoordelijk voor groot onderhoud, tenzij het contract iets anders bepaalt. Langdurige huur levert na afloop van het contract echter geen recht op het object op en kan beperkingen kennen voor aanpassingen, gasten en verlenging.",
+            "Vraag een contract met een exacte looptijd, een lijst van inbegrepen diensten en de voorwaarden voor de borg en voortijdig vertrek. Vraag na wie de nutsvoorzieningen, het lopend onderhoud, het zwembadonderhoud, de schoonmaak en de verlenging betaalt."
+          ]
+        },
+        {
+          "h": "Wanneer kopen het overwegen waard is",
+          "p": [
+            "Kopen kan praktisch zijn als u vaak op het eiland verblijft, een vaste uitvalsbasis wilt of bewust de rol van eigenaar en de bijbehorende kosten aanvaardt. Wordt het object verhuurd, dan zijn daarnaast een legaal gebruiksmodel, een beheerder, onderhoud en een realistisch financieel scenario nodig.",
+            "Neem in de berekening de volledige aankoopprijs, afhandelingskosten, meubels, onderhoud, belastingen, beheer, reparaties, leegstand en de kosten van het kapitaal mee. Houd aan het einde van de periode rekening met de resterende looptijd van het recht, mogelijke kosten bij doorverkoop en de onzekere verkoopprijs.",
+            "Beschouw waardestijging niet als gegarandeerd en stel de huur die u niet hoeft te betalen niet gelijk aan nettowinst: een eigenaar betaalt voor het onderhoud en draagt het risico van veranderingen in prijs en recht."
+          ]
+        },
+        {
+          "h": "Vergelijken over dezelfde periode",
+          "p": [
+            "Kies een periode, bijvoorbeeld de werkelijke duur van uw verblijf in plaats van een willekeurige termijn van „tien jaar”. Bereken de huur over die periode, met een mogelijke stijging van het tarief, en vergelijk die met de kosten van aankoop en bezit over dezelfde periode.",
+            "Stel bij kopen drie scenario’s voor de restwaarde op: geen stijging, een gematigde daling en een stijging alleen als extra variant. Houd bij huren rekening met verlenging, verhuizing en een mogelijke prijsverhoging.",
+            "Toets de gevoeligheid voor de wisselkoers, veranderingen in uw persoonlijke plannen, leegstand en reparatiekosten. Als de uitkomst staat of valt met één optimistische aanname, is de beslissing niet robuust."
+          ]
+        },
+        {
+          "h": "De beslissing vóór de aanbetaling",
+          "p": [
+            "Huur eerst in het gebied dat u op het oog hebt en test de reistijd op de tijdstippen die voor u belangrijk zijn. Vraag daarna de aankoopdocumenten en een berekening van het volledige budget op. Vergelijk niet alleen de prijs en de grootte van het huis, maar ook het recht, de looptijd, de gebruiksmogelijkheden en de mogelijkheid om uit de transactie te stappen.",
+            "Koopt u om er te wonen, controleer dan apart of uw immigratiestatus de geplande verblijfsduur toelaat: vastgoedbezit vervangt geen visum of verblijfsvergunning."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP nr. 18/2021 over de vormen van woonrechten voor buitenlanders",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        },
+        {
+          "label": "Officiële lijst van Indonesische immigratievisa",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        }
+      ]
+    },
+    {
+      "slug": "buy-off-plan-villa-bali",
+      "h1": "Veilig een villa in aanbouw kopen op Bali: waar u op let",
+      "seoTitle": "Villa in aanbouw kopen op Bali: zo doet u het veilig",
+      "desc": "Controle van de ontwikkelaar, de grondrechten, vergunningen, het betalingsschema en het contract bij de aankoop van een off-plan villa in Indonesië.",
+      "lead": "Wie koopt voordat de bouw klaar is, kan eerder een woning kiezen, maar een deel van het risico verschuift naar de koper: het huis is nog niet te bezichtigen, en de termijnen, de kwaliteit en de vergunningen hangen af van de documenten en de uitvoering van het project. Controleer vóór de aanbetaling niet alleen de verkopende partij, maar ook het perceel, de bouw en het contract.",
+      "sections": [
+        {
+          "h": "Controleer de partijen en de grond",
+          "p": [
+            "Stel vast welke rechtspersoon het contract tekent, welke bevoegdheden die heeft en hoe die verbonden is met de ontwikkelaar, de grondeigenaar en de toekomstige beheerder. Controleer de registratiegegevens, het correspondentieadres en de bankrekening van de ontvanger.",
+            "Controleer het certificaat van het perceel, het type recht, de looptijd, de lasten, de grenzen en de toestemming van de rechthebbende voor het project. Dat een perceel in de reclame „investeringsgrond” heet, bewijst niet dat er woningen gebouwd of toeristen ondergebracht mogen worden.",
+            "Vraag een actuele bevestiging van de bestemming en het toegestane gebruik, en de toepasselijke vergunningen en goedkeuringen. Voor bouwen in Indonesië geldt het systeem van PBG en SLF; welke documenten precies nodig zijn en in welke fase ze worden verkregen, hangt af van het project en de lokale eisen."
+          ]
+        },
+        {
+          "h": "Beoordeel het contract en het betalingsschema",
+          "p": [
+            "Het contract moet het object en de specificatie vastleggen, de bouwfasen, de opleverdatum, de toleranties voor oppervlakte en afwerking, de inspectieprocedure, het herstel van gebreken en de documenten die de koper bij voltooiing ontvangt.",
+            "Controleer de gevolgen van vertraging door beide partijen, de gronden voor opschorting, overmacht, ontbinding en terugbetaling. Vraag na hoe de betalingen gekoppeld zijn aan bevestigde bouwfasen en wie de voltooiing daarvan vaststelt.",
+            "Leg de valuta, commissies, belastingen en alle extra betalingen vast. Beschouw een brochure, correspondentie met een verkoopmedewerker of een visualisatie niet als onderdeel van het contract als de specificatie en beloftes niet in de ondertekende documenten zijn opgenomen."
+          ]
+        },
+        {
+          "h": "Controleer of de beloofde verhuur mogelijk is",
+          "p": [
+            "Toont de verkoper toekomstige inkomsten, controleer dan apart of het gebruik van het gebouw en kortetermijnverhuur zijn toegestaan, wie de benodigde bedrijfsvergunningen aanvraagt en wie verantwoordelijk is voor de verlenging en de rapportage.",
+            "Vraag het concept van het beheercontract op: commissie, kosten, boekingen door de eigenaar, reparaties, rapportages, verzekering en de opzegprocedure. Het rendement in een presentatie hoort gepaard te gaan met de aannames achter de berekening en is geen garantie, tenzij de ontwikkelaar een juridisch afdwingbare verplichting aangaat."
+          ]
+        },
+        {
+          "h": "Oplevering en onafhankelijke controle",
+          "p": [
+            "Laat vóór de betaling van de laatste termijn een onafhankelijke kwaliteitsinspectie uitvoeren en de oplevering met de specificatie vergelijken. Leg gebreken vast in een proces-verbaal, stel hersteltermijnen en vraag na welke documenten bevestigen dat het object veilig in gebruik kan worden genomen.",
+            "Laat een onafhankelijke Indonesische jurist het contract en de grond controleren, een bouwkundige het ontwerp en de fasen, en een notaris/PPAT de formele overdracht van de rechten. Beperk u niet tot een jurist die de verkoper voorstelt."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP nr. 16/2021 over de regelgeving voor gebouwen, PBG en SLF",
+          "url": "https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021"
+        },
+        {
+          "label": "PP nr. 28/2025 over risicogebaseerde bedrijfsvergunningen",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia, officiële classificatie van de activiteit „Villa”",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "where-to-buy-villa-in-bali",
+      "h1": "Waar koopt u een villa op Bali? Kies het gebied dat bij u past",
+      "seoTitle": "Waar een villa kopen op Bali? Zo kiest u het juiste gebied",
+      "desc": "Het zuiden, midden en westen van Bali vergeleken op levensstijl, voorzieningen en praktische beperkingen. Plus vragen voor uw eigen bezichtiging.",
+      "lead": "Het „beste gebied van Bali” hangt af van hoe u de villa gaat gebruiken. Om er te wonen zijn een school, een kliniek en de wegen belangrijk; voor vakantie het strand, restaurants en rust; voor verhuur de bereikbaarheid, de seizoensvraag en het toegestane verhuurmodel. Bepaal eerst uw scenario en vergelijk daarna de plekken.",
+      "sections": [
+        {
+          "h": "Canggu en Seminyak",
+          "p": [
+            "Deze gebieden worden vaak gekozen vanwege de cafés, de diensten, het levendige sociale leven en de toegang tot stranden. Controleer het geluid, de bebouwingsdichtheid, de files en de werkelijke reistijd in de spits naar de plekken waar u vaak moet zijn.",
+            "Voor een koper is het belangrijk na te gaan of het specifieke perceel binnen de lokale bestemmingsregels past en of het object gebruikt mag worden zoals het financiële plan veronderstelt. De populariteit van een gebied garandeert op zichzelf geen bezetting of waardestijging."
+          ]
+        },
+        {
+          "h": "Uluwatu en het zuidelijke schiereiland",
+          "p": [
+            "Het gebied trekt mensen aan met zijn kustlandschappen en surfcultuur. Maar afstanden, hoogteverschillen, toegang tot water en voorzieningen kunnen zelfs tussen naburige objecten sterk verschillen. Bekijk de toegangsweg, de watervoorziening, de stabiliteit van de helling en de omstandigheden per seizoen.",
+            "Vertrouw niet op de zin „uitzicht op de oceaan” zonder de grenzen, toekomstige bebouwing vóór het perceel en het behoud van het uitzicht te controleren."
+          ]
+        },
+        {
+          "h": "Ubud en het binnenland",
+          "p": [
+            "Het midden van het eiland kan passen bij wie groen, culturele plekken en een rustiger ritme belangrijk vindt. Hier is het vooral belangrijk om de afstand tot de zee, de staat van de wegen, de vochtigheid, de afwatering en de nabijheid van dagelijkse voorzieningen te beoordelen.",
+            "Vergelijk niet de abstracte naam van een gebied, maar de concrete reistijd naar school, kliniek, winkel en werkplek in het regenseizoen en op een gewone dag."
+          ]
+        },
+        {
+          "h": "Tabanan en het westen van Bali",
+          "p": [
+            "De westkust wordt gekozen vanwege de ruimere omgeving en de landelijke landschappen. De voorzieningen en de reistijd naar populaire centrale plekken kunnen afwijken van het vertrouwde beeld van het zuiden. Controleer het vervoer, de beschikbaarheid van diensten het hele jaar door en de geplande ontwikkeling rond het perceel.",
+            "Ligt een project naast een grote culturele of educatieve locatie, controleer dan de openingstijden, de toegankelijkheid voor bewoners en de afstand via de werkelijke route."
+          ]
+        },
+        {
+          "h": "Bezichtigingsplan vóór de beslissing",
+          "p": [
+            "Breng een paar dagen door in het gekozen gebied in plaats van één kort bezoek. Bekijk het object ’s ochtends, ’s avonds en na regen; controleer geluid, geuren, afwatering, internet, verlichting, veiligheid, de toegangsweg en bouwprojecten in de buurt.",
+            "Plan de route naar de plekken die u elke week gebruikt en meet de reistijd onder reële omstandigheden. Vraag de bestemmingskaart op, controleer de documenten van het perceel en bespreek de risico’s van de omgeving met een onafhankelijke specialist.",
+            "Vergelijk voor een investering vergelijkbare objecten en werkelijke exploitatiecijfers; om er te wonen het dagelijks comfort. Voeg deze criteria niet samen in één ranglijst."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Algemene OSS-pagina over vergunningen voor villa-activiteiten",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    },
+    {
+      "slug": "indonesia-visas-property-owners",
+      "h1": "Visum voor vastgoedeigenaren op Bali: wat een aankoop u oplevert",
+      "seoTitle": "Visum op Bali als vastgoedeigenaar: wat levert kopen op?",
+      "desc": "Een villa kopen geeft op zichzelf geen recht om in Indonesië te wonen of te werken. Zo kiest u de juiste visumstatus en controleert u de eisen.",
+      "lead": "Het recht op een woning en de immigratiestatus zijn twee verschillende zaken. Een villa kopen vervangt op zichzelf geen visum, verblijfsvergunning of werkvergunning. De juiste optie kiest u op basis van het doel van uw reis, de duur, de bron van uw inkomen en de actuele eisen van de immigratiedienst.",
+      "sections": [
+        {
+          "h": "Bepaal eerst het doel van uw verblijf",
+          "p": [
+            "Voor korte reizen, een langer verblijf, werken op afstand, investeren of werken voor een Indonesisch bedrijf kunnen verschillende categorieën visa en vergunningen gelden. De naam van het visum en de code ervan doen ertoe: een vergelijkbare omschrijving in de volksmond betekent niet dezelfde rechten.",
+            "Controleer op de officiële website van de immigratiedienst de actuele categorie, de toegestane verblijfsduur, de mogelijkheid tot verlenging of wijziging van de status, de sponsor, het bewijs van middelen en de beperkingen op activiteiten. De eisen kunnen worden bijgewerkt, dus gebruik oude artikelen niet als enige bron."
+          ]
+        },
+        {
+          "h": "Waar u niet van moet uitgaan",
+          "p": [
+            "Vastgoedbezit geeft geen automatisch recht om permanent op het eiland te wonen en garandeert geen visum. Zelfs als een bepaalde visumcategorie vastgoed accepteert als onderdeel van het bewijs van middelen of de voorwaarden, betekent dat niet dat elke villa in aanmerking komt of dat de aankoop op zichzelf voldoende is.",
+            "Een toeristen- of bezoekersstatus geldt doorgaans niet als toestemming om in Indonesië betaald werk te doen. Voor werken op afstand, het leiden van een bedrijf, het verlenen van diensten of het ontvangen van inkomsten uit een lokaal bedrijf vraagt u na welke activiteiten de specifieke visumcategorie toestaat.",
+            "Immigratiestatus, belastingheffing en eigendom van een vennootschap hangen samen, maar zijn niet hetzelfde. Fiscaal inwonerschap hangt af van de wetgeving en de omstandigheden van uw verblijf, niet alleen van het bezit van vastgoed."
+          ]
+        },
+        {
+          "h": "Zo controleert u het",
+          "p": [
+            "Maak een plan: hoeveel maanden per jaar u in Indonesië verblijft, of u gaat werken, inkomsten uit een lokale vennootschap ontvangt, de woning verhuurt en uw gezin meeneemt.",
+            "Vergelijk dat plan met de officiële lijst van visa en de regels op de website van het Directoraat-Generaal Immigratie. Noteer de datum van uw controle en bewaar de pagina/het officiële document.",
+            "Vraag voordat u de aanvraag indient een erkende immigratieadviseur of jurist om de categorie, de documenten, de kosten, de termijnen en de beperkingen schriftelijk te bevestigen. Vraag na wat de gevolgen zijn van een overschrijding van de verblijfstermijn en hoe verlenging verloopt."
+          ]
+        },
+        {
+          "h": "Zo leest u de beloftes van een verkoper",
+          "p": [
+            "Koppelt een verkoper het bezit van een villa aan een „verblijfsvergunning”, vraag dan naar de exacte visumcode, de officiële bron, de toelatingscriteria, de eisen aan de prijs/eigendomsvorm en een bevestiging dat het concrete object daaraan voldoet.",
+            "Neem een besparing op het visum of het gegarandeerd verkrijgen van een verblijfsstatus niet op in uw aankoopberekening zonder schriftelijke bevestiging van een bevoegde specialist."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "Officiële lijst van visumcategorieën in Indonesië, Directoraat-Generaal Immigratie",
+          "url": "https://kanwilsultra.imigrasi.go.id/wna/daftar-visa-indonesia"
+        },
+        {
+          "label": "Officiële mededeling van de immigratiedienst over het E33G-visum voor wie op afstand werkt",
+          "url": "https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/"
+        },
+        {
+          "label": "PP nr. 18/2021, eisen aan de immigratiedocumenten van een buitenlandse woningeigenaar",
+          "url": "https://peraturan.bpk.go.id/Details/161848/pp-no-18-tahun-2021"
+        }
+      ]
+    },
+    {
+      "slug": "bali-villa-owner-taxes-costs",
+      "h1": "Belastingen en kosten voor eigenaren van een villa op Bali",
+      "seoTitle": "Belastingen en kosten als villa-eigenaar op Bali",
+      "desc": "Welke fiscale en operationele vragen spelen bij het kopen, bezitten en verhuren van een villa als buitenlander. Wat u navraagt bij een Indonesische expert.",
+      "lead": "Belastingen hangen af van wie het object bezit, welk recht is gevestigd, wie de huurinkomsten ontvangt en hoe de activiteit is georganiseerd. Een vast „belastingtarief voor een villa” zonder beschrijving van de transactie kan een koper daarom misleiden. Vraag vóór de aankoop om een schriftelijk overzicht van belastingen en kosten voor uw eigen structuur.",
+      "sections": [
+        {
+          "h": "Onderscheid fasen en soorten betalingen",
+          "p": [
+            "Bij de aankoop kunnen betalingen ontstaan die verband houden met de overdracht van rechten, registratie, notariële afhandeling, overboeking en bankafwikkeling. Welke betalingen er precies zijn en hoe ze over de partijen worden verdeeld, hangt af van de transactie en de geldende regels.",
+            "Controleer tijdens het bezit de jaarlijkse lokale en vastgoedgerelateerde heffingen, de bijdragen voor gemeenschappelijke delen, nutsvoorzieningen, verzekering, onderhoud en reparaties. Vraag na op wiens naam de rekeningen staan en wie aangifte moet doen.",
+            "Bij verhuur controleert u de belasting op de inkomsten, de inhoudings- en rapportageplichten, de bedrijfsregistratie en de toepasselijke toeristenheffingen. Er bestaat een officiële regeling voor inkomsten uit verhuur van grond en/of gebouwen, maar of die op uw specifieke verhuurmodel van toepassing is, moet een belastingspecialist bevestigen.",
+            "Houdt een vennootschap het object, dan kan de berekening anders uitvallen dan bij bezit door een natuurlijk persoon: er komen boekhoudkundige rapportages, vennootschapsbelasting en vergunningseisen bij. Pas conclusies voor een particuliere eigenaar niet toe op een vennootschap."
+          ]
+        },
+        {
+          "h": "Wat u aan uw boekhouder of adviseur doorgeeft",
+          "p": [
+            "Nationaliteit en fiscale woonplaats van de eigenaar, rechtspersoon of natuurlijk persoon, het type recht op de grond, het conceptcontract en de verwachte bezitsduur.",
+            "Het gebruiksplan: zelf wonen, langetermijnverhuur, kortetermijnverhuur of een combinatie; wie de beheerder wordt en waar de betalingen worden ontvangen.",
+            "Het land waar de eigenaar fiscaal inwoner is en of er verdragen ter voorkoming van dubbele belasting van toepassing zijn. Belastingplichten kunnen in meer dan één land ontstaan."
+          ]
+        },
+        {
+          "h": "Operationele kosten die vaak worden vergeten",
+          "p": [
+            "Beheer en platformcommissies, schoonmaak en linnengoed, personeel, zwembad en tuin, water en elektriciteit, internet, reparaties, verzekering, bankkosten, vervanging van meubels en apparatuur.",
+            "Perioden zonder huurders, opstartkosten, juridische en boekhoudkundige diensten, vergunningen en een reserve voor groot onderhoud. Bereken de reserve op basis van een begroting en de leeftijd van het object, niet op basis van een algemeen reclamepercentage."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "PP nr. 34/2017 over de inkomstenbelasting op verhuur van grond en/of gebouwen",
+          "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
+        },
+        {
+          "label": "PP nr. 28/2025 over risicogebaseerde bedrijfsvergunningen",
+          "url": "https://peraturan.bpk.go.id/Details/319773/pp-no-28-tahun-2025?_thumbnail_id=6900"
+        },
+        {
+          "label": "OSS Indonesia: classificatie van toeristische activiteiten en villa’s",
+          "url": "https://oss.go.id/id/kbli/detail/020ef0e4-d14b-5c5b-9b3b-63d9c0ee2f4d"
+        }
+      ]
+    }
+  ]
+}

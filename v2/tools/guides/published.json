@@ -1,1 +1,326 @@
-[]
+[
+  {
+    "page": "index",
+    "rels": {
+      "en": "guides/index",
+      "ru": "ru/guides/index",
+      "id": "id/guides/index",
+      "fr": "fr/guides/index",
+      "es": "es/guides/index",
+      "uk": "uk/guides/index",
+      "it": "it/guides/index",
+      "tr": "tr/guides/index",
+      "nl": "nl/guides/index"
+    },
+    "title": {
+      "en": "Buying and Owning a Villa in Bali: Buyer Guides",
+      "ru": "Статьи о покупке и владении недвижимостью на Бали",
+      "id": "Artikel tentang Membeli dan Memiliki Properti di Bali",
+      "fr": "Acheter et posséder une villa à Bali : nos articles",
+      "es": "Guías para comprar y tener una villa en Bali",
+      "uk": "Купівля та володіння нерухомістю на Балі: статті",
+      "it": "Guide all’acquisto e alla proprietà di una villa a Bali",
+      "tr": "Bali'de Villa Satın Alma ve Mülk Sahipliği Rehberi",
+      "nl": "Vastgoed kopen en bezitten op Bali: alle artikelen"
+    },
+    "desc": {
+      "en": "These articles answer the questions buyers ask before they commit to a purchase: which rights are available to foreigners, how to assess a property's economics, which documents to request, how to choose an area, how to arrange a long-term stay and how to account for taxes.",
+      "ru": "Материалы отвечают на вопросы покупателей до сделки: какие права доступны иностранцу, как оценивать экономику объекта, какие документы запросить, как выбрать район, оформить долгосрочное пребывание и учитывать налоги.",
+      "id": "Artikel-artikel ini menjawab pertanyaan pembeli sebelum transaksi: hak apa yang tersedia bagi warga negara asing, cara menilai keekonomian properti, dokumen apa yang perlu diminta, cara memilih kawasan, mengurus izin tinggal jangka panjang, dan memperhitungkan pajak.",
+      "fr": "Ces articles répondent aux questions que se posent les acheteurs avant la transaction : quels droits sont accessibles à un étranger, comment évaluer la rentabilité d’un bien, quels documents demander, comment choisir un quartier, organiser un séjour de longue durée et tenir compte de la fiscalité.",
+      "es": "Estos artículos responden a las preguntas que se hace un comprador antes de cerrar la operación: qué derechos están al alcance de un extranjero, cómo evaluar la economía de una propiedad, qué documentos solicitar, cómo elegir la zona, cómo tramitar una estancia de larga duración y cómo tener en cuenta los impuestos.",
+      "uk": "Матеріали відповідають на запитання покупців до укладення угоди: які права доступні іноземцю, як оцінювати економіку об’єкта, які документи запросити, як вибрати район, оформити довготривале перебування та врахувати податки.",
+      "it": "Gli articoli rispondono alle domande degli acquirenti prima della compravendita: a quali diritti può accedere uno straniero, come valutare la convenienza economica di un immobile, quali documenti richiedere, come scegliere la zona, ottenere un soggiorno di lunga durata e tenere conto delle tasse.",
+      "tr": "Bu yazılar, alıcıların satın alma öncesinde sorduğu sorulara yanıt verir: bir yabancı hangi haklara sahip olabilir, mülkün ekonomisi nasıl değerlendirilir, hangi belgeler istenmelidir, bölge nasıl seçilir, uzun süreli kalış nasıl düzenlenir ve vergiler nasıl hesaba katılır.",
+      "nl": "Deze artikelen beantwoorden de vragen die kopers vóór de transactie hebben: welke rechten een buitenlander kan verkrijgen, hoe u de financiële kant van een woning beoordeelt, welke documenten u opvraagt, hoe u een gebied kiest, een langdurig verblijf regelt en rekening houdt met belastingen."
+    }
+  },
+  {
+    "page": "buy-villa-in-bali-as-foreigner",
+    "rels": {
+      "en": "guides/buy-villa-in-bali-as-foreigner",
+      "ru": "ru/guides/buy-villa-in-bali-as-foreigner",
+      "id": "id/guides/buy-villa-in-bali-as-foreigner",
+      "fr": "fr/guides/buy-villa-in-bali-as-foreigner",
+      "es": "es/guides/buy-villa-in-bali-as-foreigner",
+      "uk": "uk/guides/buy-villa-in-bali-as-foreigner",
+      "it": "it/guides/buy-villa-in-bali-as-foreigner",
+      "tr": "tr/guides/buy-villa-in-bali-as-foreigner",
+      "nl": "nl/guides/buy-villa-in-bali-as-foreigner"
+    },
+    "title": {
+      "en": "How to Buy a Villa in Bali as a Foreigner in 2026",
+      "ru": "Как иностранцу купить виллу на Бали в 2026 году",
+      "id": "Cara Warga Negara Asing Membeli Vila di Bali pada 2026",
+      "fr": "Acheter une villa à Bali quand on est étranger : le guide 2026",
+      "es": "Cómo comprar una villa en Bali siendo extranjero en 2026",
+      "uk": "Як іноземцю купити віллу на Балі у 2026 році",
+      "it": "Come comprare una villa a Bali da straniero nel 2026",
+      "tr": "Yabancı olarak Bali'de villa nasıl satın alınır: 2026 rehberi",
+      "nl": "Als buitenlander een villa kopen op Bali in 2026: zo werkt het"
+    },
+    "desc": {
+      "en": "Which property and land rights foreigners can hold in Indonesia, how Hak Pakai differs from leasehold, and what to check before paying a deposit.",
+      "ru": "Какие права на жильё и землю доступны иностранцу в Индонезии, чем отличаются Hak Pakai и аренда, какие документы проверить до депозита.",
+      "id": "Hak atas hunian dan tanah yang tersedia bagi WNA di Indonesia, beda Hak Pakai dan leasehold, serta dokumen yang wajib dicek sebelum deposit.",
+      "fr": "Les droits sur le logement et le terrain accessibles à un étranger en Indonésie, Hak Pakai et leasehold comparés, les documents à vérifier avant l’acompte.",
+      "es": "Derechos sobre vivienda y terreno al alcance de un extranjero en Indonesia, Hak Pakai frente a leasehold y qué documentos revisar antes del depósito.",
+      "uk": "Які права на житло та землю доступні іноземцю в Індонезії, чим Hak Pakai відрізняється від оренди та які документи перевірити до депозиту.",
+      "it": "Quali diritti su casa e terreno può avere uno straniero in Indonesia, differenze tra Hak Pakai e leasehold, quali documenti verificare prima del deposito.",
+      "tr": "Endonezya'da yabancıların sahip olabileceği konut ve arazi hakları, Hak Pakai ile leasehold arasındaki fark ve kaporadan önce kontrol edilecek belgeler.",
+      "nl": "Welke rechten op woning en grond een buitenlander in Indonesië kan krijgen, Hak Pakai versus leasehold en wat u controleert vóór de aanbetaling."
+    }
+  },
+  {
+    "page": "bali-villa-rental-yield",
+    "rels": {
+      "en": "guides/bali-villa-rental-yield",
+      "ru": "ru/guides/bali-villa-rental-yield",
+      "id": "id/guides/bali-villa-rental-yield",
+      "fr": "fr/guides/bali-villa-rental-yield",
+      "es": "es/guides/bali-villa-rental-yield",
+      "uk": "uk/guides/bali-villa-rental-yield",
+      "it": "it/guides/bali-villa-rental-yield",
+      "tr": "tr/guides/bali-villa-rental-yield",
+      "nl": "nl/guides/bali-villa-rental-yield"
+    },
+    "title": {
+      "en": "Bali Villa Rental Yield: How to Calculate Your Net Return",
+      "ru": "Доходность виллы на Бали: как посчитать чистый результат",
+      "id": "Imbal Hasil Vila di Bali: Cara Menghitung Hasil Bersih",
+      "fr": "Rentabilité d’une villa à Bali : comment calculer le rendement net",
+      "es": "Rentabilidad de una villa en Bali: cómo calcular el resultado neto",
+      "uk": "Дохідність вілли на Балі: як розрахувати чистий результат",
+      "it": "Rendimento di una villa a Bali: come calcolare il risultato netto",
+      "tr": "Bali'de villa kira getirisi: net sonuç nasıl hesaplanır",
+      "nl": "Rendement van een villa op Bali: zo berekent u het nettoresultaat"
+    },
+    "desc": {
+      "en": "Formulas for gross and net rental income, owner costs and three occupancy scenarios for a Bali villa, and why a yield forecast is not a guarantee.",
+      "ru": "Формулы валового и чистого дохода от аренды, расходы владельца и три сценария загрузки. Почему прогноз не равен гарантии.",
+      "id": "Rumus pendapatan sewa kotor dan bersih, biaya pemilik, dan tiga skenario okupansi vila di Bali. Mengapa proyeksi tidak sama dengan jaminan.",
+      "fr": "Formules du revenu locatif brut et net, charges du propriétaire et trois scénarios de taux d’occupation. Pourquoi une projection n’est pas une garantie.",
+      "es": "Fórmulas de ingreso bruto y neto del alquiler, gastos del propietario y tres escenarios de ocupación. Por qué una previsión no equivale a una garantía.",
+      "uk": "Формули валового й чистого доходу від оренди вілли на Балі, витрати власника та три сценарії завантаження. Чому прогноз не є гарантією.",
+      "it": "Le formule del reddito lordo e netto da affitto, le spese del proprietario e tre scenari di occupazione. Perché una previsione non è una garanzia.",
+      "tr": "Brüt ve net kira gelirinin formülleri, mal sahibinin giderleri ve üç doluluk senaryosu. Bir getiri tahmini neden garanti anlamına gelmez, anlatıyoruz.",
+      "nl": "Formules voor bruto- en netto huurinkomsten, de kosten van de eigenaar en drie bezettingsscenario’s. Waarom een prognose geen garantie is."
+    }
+  },
+  {
+    "page": "bali-villa-total-cost",
+    "rels": {
+      "en": "guides/bali-villa-total-cost",
+      "ru": "ru/guides/bali-villa-total-cost",
+      "id": "id/guides/bali-villa-total-cost",
+      "fr": "fr/guides/bali-villa-total-cost",
+      "es": "es/guides/bali-villa-total-cost",
+      "uk": "uk/guides/bali-villa-total-cost",
+      "it": "it/guides/bali-villa-total-cost",
+      "tr": "tr/guides/bali-villa-total-cost",
+      "nl": "nl/guides/bali-villa-total-cost"
+    },
+    "title": {
+      "en": "How Much Does a Villa in Bali Cost? Calculating the Full Purchase Price",
+      "ru": "Сколько стоит вилла на Бали: считаем полную стоимость покупки",
+      "id": "Berapa Harga Vila di Bali: Menghitung Total Biaya Pembelian",
+      "fr": "Prix d’une villa à Bali : comment calculer le coût total de l’achat",
+      "es": "Cuánto cuesta una villa en Bali: el coste total de la compra",
+      "uk": "Скільки коштує вілла на Балі: рахуємо повну вартість купівлі",
+      "it": "Quanto costa una villa a Bali: come calcolare il costo totale dell’acquisto",
+      "tr": "Bali'de bir villa kaça mal olur: toplam satın alma maliyetini hesaplıyoruz",
+      "nl": "Wat kost een villa op Bali? Zo berekent u de totale aankoopprijs"
+    },
+    "desc": {
+      "en": "What the price of a Bali villa includes and which costs to add on top: transaction fees, furniture, running costs, taxes and a reserve for repairs.",
+      "ru": "Что входит в цену виллы на Бали и какие расходы добавить: оформление, мебель, эксплуатация, налоги и резерв на ремонт.",
+      "id": "Apa saja yang termasuk dalam harga vila di Bali dan biaya yang perlu ditambahkan: pengurusan, furnitur, operasional, pajak, dan cadangan perbaikan.",
+      "fr": "Ce que comprend le prix d’une villa à Bali et les frais à prévoir en plus : formalités, mobilier, exploitation, impôts et réserve pour les réparations.",
+      "es": "Qué incluye el precio de una villa en Bali y qué gastos debe sumar: trámites, mobiliario, mantenimiento, impuestos y una reserva para reparaciones.",
+      "uk": "Що входить у ціну вілли на Балі та які витрати додати: оформлення, меблі, утримання, податки й резерв на ремонт. Як порівняти два об’єкти.",
+      "it": "Cosa comprende il prezzo di una villa a Bali e quali spese aggiungere: pratiche e atti, arredi, gestione, tasse e riserva per le riparazioni.",
+      "tr": "Bali'de villa fiyatına neler dahildir ve hangi giderler eklenmelidir: işlem masrafları, mobilya, işletme giderleri, vergiler ve onarım rezervi.",
+      "nl": "Wat zit er in de prijs van een villa op Bali en welke kosten komen erbij: afhandeling, meubels, exploitatie, belastingen en een reserve voor onderhoud."
+    }
+  },
+  {
+    "page": "buy-or-rent-villa-bali",
+    "rels": {
+      "en": "guides/buy-or-rent-villa-bali",
+      "ru": "ru/guides/buy-or-rent-villa-bali",
+      "id": "id/guides/buy-or-rent-villa-bali",
+      "fr": "fr/guides/buy-or-rent-villa-bali",
+      "es": "es/guides/buy-or-rent-villa-bali",
+      "uk": "uk/guides/buy-or-rent-villa-bali",
+      "it": "it/guides/buy-or-rent-villa-bali",
+      "tr": "tr/guides/buy-or-rent-villa-bali",
+      "nl": "nl/guides/buy-or-rent-villa-bali"
+    },
+    "title": {
+      "en": "Buying vs Renting a Villa in Bali: How to Compare Your Options",
+      "ru": "Купить или арендовать виллу на Бали: как сравнить варианты",
+      "id": "Beli atau Sewa Vila di Bali: Cara Membandingkan Pilihan",
+      "fr": "Acheter ou louer une villa à Bali : comment comparer les options",
+      "es": "Comprar o alquilar una villa en Bali: cómo comparar las opciones",
+      "uk": "Купити чи орендувати віллу на Балі: як порівняти варіанти",
+      "it": "Comprare o affittare una villa a Bali: come confrontare le opzioni",
+      "tr": "Bali'de villa almak mı, kiralamak mı: seçenekler nasıl karşılaştırılır",
+      "nl": "Een villa op Bali kopen of huren: zo vergelijkt u de opties"
+    },
+    "desc": {
+      "en": "When renting in Bali is more flexible than buying a villa, which costs to include in the comparison, and over what holding period buying may make sense.",
+      "ru": "Когда аренда гибче покупки, какие расходы включить в расчёт и на каком сроке владения покупка может иметь смысл.",
+      "id": "Kapan sewa lebih fleksibel daripada membeli, biaya apa yang perlu dihitung, dan pada jangka kepemilikan berapa lama membeli vila bisa masuk akal.",
+      "fr": "Quand la location est plus souple que l’achat, quels frais intégrer au calcul et à partir de quelle durée de détention l’achat peut se justifier.",
+      "es": "Cuándo alquilar es más flexible que comprar, qué gastos incluir en el cálculo y a partir de qué plazo de tenencia puede tener sentido comprar.",
+      "uk": "Коли оренда вілли на Балі гнучкіша за купівлю, які витрати врахувати в розрахунку і за якого строку володіння купівля може мати сенс.",
+      "it": "Quando l’affitto è più flessibile dell’acquisto, quali costi includere nel calcolo e dopo quanti anni di possesso comprare può avere senso.",
+      "tr": "Kiralama ne zaman satın almaktan daha esnektir, hesaba hangi giderler katılmalıdır ve satın alma hangi sahiplik süresinde anlamlı olabilir.",
+      "nl": "Wanneer huren flexibeler is dan kopen, welke kosten u in de berekening meeneemt en bij welke bezitsduur kopen zinvol kan zijn op Bali."
+    }
+  },
+  {
+    "page": "buy-off-plan-villa-bali",
+    "rels": {
+      "en": "guides/buy-off-plan-villa-bali",
+      "ru": "ru/guides/buy-off-plan-villa-bali",
+      "id": "id/guides/buy-off-plan-villa-bali",
+      "fr": "fr/guides/buy-off-plan-villa-bali",
+      "es": "es/guides/buy-off-plan-villa-bali",
+      "uk": "uk/guides/buy-off-plan-villa-bali",
+      "it": "it/guides/buy-off-plan-villa-bali",
+      "tr": "tr/guides/buy-off-plan-villa-bali",
+      "nl": "nl/guides/buy-off-plan-villa-bali"
+    },
+    "title": {
+      "en": "How to Safely Buy an Off-Plan Villa in Bali",
+      "ru": "Как безопасно купить виллу на Бали на этапе строительства",
+      "id": "Cara Aman Membeli Vila di Bali yang Masih Tahap Pembangunan",
+      "fr": "Acheter une villa sur plan à Bali en toute sécurité",
+      "es": "Cómo comprar con seguridad una villa en Bali sobre plano",
+      "uk": "Як безпечно купити віллу на Балі на етапі будівництва",
+      "it": "Come comprare in sicurezza una villa a Bali in fase di costruzione",
+      "tr": "Bali'de inşaat aşamasındaki bir villa güvenle nasıl satın alınır",
+      "nl": "Veilig een villa in aanbouw kopen op Bali: waar u op let"
+    },
+    "desc": {
+      "en": "Buying an off-plan villa in Bali: how to check the developer, land rights, building permits, payment schedule and contract before you pay a deposit.",
+      "ru": "Проверка застройщика, прав на участок, разрешений, графика платежей и договора при покупке виллы off-plan в Индонезии.",
+      "id": "Cara memeriksa pengembang, hak atas tanah, perizinan, jadwal pembayaran, dan perjanjian saat membeli vila off-plan di Bali, Indonesia.",
+      "fr": "Promoteur, droits sur le terrain, autorisations, échéancier et contrat : ce qu’il faut vérifier avant d’acheter une villa sur plan (off-plan) en Indonésie.",
+      "es": "Qué verificar al comprar una villa sobre plano en Indonesia: promotor, derechos sobre el terreno, licencias, calendario de pagos y contrato.",
+      "uk": "Перевірка забудовника, прав на ділянку, дозволів, графіка платежів і договору під час купівлі вілли off-plan на Балі, в Індонезії.",
+      "it": "Verifiche su costruttore, diritti sul terreno, permessi, piano dei pagamenti e contratto per acquistare una villa sulla carta (off-plan) in Indonesia.",
+      "tr": "Endonezya'da topraktan (off-plan) villa alırken geliştirici, arsa hakları, izinler, ödeme planı ve sözleşme nasıl kontrol edilir, adım adım anlatıyoruz.",
+      "nl": "Controle van de ontwikkelaar, de grondrechten, vergunningen, het betalingsschema en het contract bij de aankoop van een off-plan villa in Indonesië."
+    }
+  },
+  {
+    "page": "where-to-buy-villa-in-bali",
+    "rels": {
+      "en": "guides/where-to-buy-villa-in-bali",
+      "ru": "ru/guides/where-to-buy-villa-in-bali",
+      "id": "id/guides/where-to-buy-villa-in-bali",
+      "fr": "fr/guides/where-to-buy-villa-in-bali",
+      "es": "es/guides/where-to-buy-villa-in-bali",
+      "uk": "uk/guides/where-to-buy-villa-in-bali",
+      "it": "it/guides/where-to-buy-villa-in-bali",
+      "tr": "tr/guides/where-to-buy-villa-in-bali",
+      "nl": "nl/guides/where-to-buy-villa-in-bali"
+    },
+    "title": {
+      "en": "Where to Buy a Villa in Bali: How to Choose the Right Area for You",
+      "ru": "Где купить виллу на Бали: как выбрать район под свой сценарий",
+      "id": "Di Mana Membeli Vila di Bali: Memilih Kawasan Sesuai Kebutuhan",
+      "fr": "Où acheter une villa à Bali : choisir le quartier selon votre projet",
+      "es": "Dónde comprar una villa en Bali: cómo elegir la zona según sus planes",
+      "uk": "Де купити віллу на Балі: як вибрати район для своїх потреб",
+      "it": "Dove comprare una villa a Bali: scegliere la zona in base all’uso",
+      "tr": "Bali'de villa nereden alınır: kullanım amacınıza göre bölge nasıl seçilir",
+      "nl": "Waar koopt u een villa op Bali? Kies het gebied dat bij u past"
+    },
+    "desc": {
+      "en": "South, central and west Bali compared by lifestyle, infrastructure and practical limits, plus questions to ask when you visit an area in person.",
+      "ru": "Сравниваем юг, центр и запад Бали по образу жизни, инфраструктуре и практическим ограничениям. Вопросы для личного осмотра района.",
+      "id": "Perbandingan Bali selatan, tengah, dan barat dari sisi gaya hidup, infrastruktur, dan batasan praktis. Disertai daftar pertanyaan untuk survei kawasan.",
+      "fr": "Le sud, le centre et l’ouest de Bali comparés selon le mode de vie, les infrastructures et les contraintes pratiques. Les questions à vérifier sur place.",
+      "es": "Comparamos el sur, el centro y el oeste de Bali por estilo de vida, infraestructura y limitaciones prácticas. Preguntas para visitar la zona en persona.",
+      "uk": "Порівнюємо південь, центр і захід Балі за способом життя, інфраструктурою та практичними обмеженнями. Запитання для особистого огляду району.",
+      "it": "Sud, centro e ovest di Bali a confronto per stile di vita, servizi e limiti pratici. Le domande da porsi quando visita la zona di persona.",
+      "tr": "Bali'nin güneyini, merkezini ve batısını yaşam tarzı, altyapı ve pratik kısıtlamalar açısından karşılaştırıyoruz. Bölgeyi yerinde görürken sorulacaklar.",
+      "nl": "Het zuiden, midden en westen van Bali vergeleken op levensstijl, voorzieningen en praktische beperkingen. Plus vragen voor uw eigen bezichtiging."
+    }
+  },
+  {
+    "page": "indonesia-visas-property-owners",
+    "rels": {
+      "en": "guides/indonesia-visas-property-owners",
+      "ru": "ru/guides/indonesia-visas-property-owners",
+      "id": "id/guides/indonesia-visas-property-owners",
+      "fr": "fr/guides/indonesia-visas-property-owners",
+      "es": "es/guides/indonesia-visas-property-owners",
+      "uk": "uk/guides/indonesia-visas-property-owners",
+      "it": "it/guides/indonesia-visas-property-owners",
+      "tr": "tr/guides/indonesia-visas-property-owners",
+      "nl": "nl/guides/indonesia-visas-property-owners"
+    },
+    "title": {
+      "en": "Visas for Property Owners in Bali: What Buying a Villa Does and Does Not Give You",
+      "ru": "Визы для владельцев недвижимости на Бали: что даёт покупка",
+      "id": "Visa bagi Pemilik Properti di Bali: Apa yang Didapat dari Membeli",
+      "fr": "Visa et propriété à Bali : ce que l’achat d’une villa vous apporte",
+      "es": "Visados para propietarios de inmuebles en Bali: qué aporta la compra",
+      "uk": "Візи для власників нерухомості на Балі: що дає купівля",
+      "it": "Visti per chi possiede un immobile a Bali: cosa cambia con l’acquisto",
+      "tr": "Bali'de mülk sahipleri için vizeler: villa satın almak ne sağlar",
+      "nl": "Visum voor vastgoedeigenaren op Bali: wat een aankoop u oplevert"
+    },
+    "desc": {
+      "en": "Buying a villa does not by itself give you the right to live or work in Indonesia. How to choose a visa status and where to check current requirements.",
+      "ru": "Покупка виллы сама по себе не даёт права жить или работать в Индонезии. Разбираем, как подбирать визовый статус и где проверять требования.",
+      "id": "Membeli vila tidak dengan sendirinya memberi hak tinggal atau bekerja di Indonesia. Cara memilih status visa dan di mana mengecek persyaratannya.",
+      "fr": "Acheter une villa ne donne pas à lui seul le droit de vivre ou de travailler en Indonésie. Comment choisir son visa et où vérifier les exigences.",
+      "es": "Comprar una villa no da por sí solo derecho a vivir ni a trabajar en Indonesia. Cómo elegir la situación migratoria y dónde consultar los requisitos.",
+      "uk": "Купівля вілли сама по собі не дає права жити чи працювати в Індонезії. Розбираємо, як підібрати візовий статус і де перевіряти вимоги.",
+      "it": "Comprare una villa non dà di per sé il diritto di vivere o lavorare in Indonesia. Come scegliere il visto adatto e dove verificare i requisiti.",
+      "tr": "Villa satın almak tek başına Endonezya'da yaşama veya çalışma hakkı vermez. Vize statüsü nasıl seçilir, koşullar nereden kontrol edilir, anlatıyoruz.",
+      "nl": "Een villa kopen geeft op zichzelf geen recht om in Indonesië te wonen of te werken. Zo kiest u de juiste visumstatus en controleert u de eisen."
+    }
+  },
+  {
+    "page": "bali-villa-owner-taxes-costs",
+    "rels": {
+      "en": "guides/bali-villa-owner-taxes-costs",
+      "ru": "ru/guides/bali-villa-owner-taxes-costs",
+      "id": "id/guides/bali-villa-owner-taxes-costs",
+      "fr": "fr/guides/bali-villa-owner-taxes-costs",
+      "es": "es/guides/bali-villa-owner-taxes-costs",
+      "uk": "uk/guides/bali-villa-owner-taxes-costs",
+      "it": "it/guides/bali-villa-owner-taxes-costs",
+      "tr": "tr/guides/bali-villa-owner-taxes-costs",
+      "nl": "nl/guides/bali-villa-owner-taxes-costs"
+    },
+    "title": {
+      "en": "Taxes and Costs for Villa Owners in Bali",
+      "ru": "Налоги и расходы владельца виллы на Бали",
+      "id": "Pajak dan Biaya Pemilik Vila di Bali",
+      "fr": "Impôts et charges d’un propriétaire de villa à Bali",
+      "es": "Impuestos y gastos del propietario de una villa en Bali",
+      "uk": "Податки та витрати власника вілли на Балі",
+      "it": "Tasse e spese del proprietario di una villa a Bali",
+      "tr": "Bali'de villa sahibinin vergileri ve giderleri",
+      "nl": "Belastingen en kosten voor eigenaren van een villa op Bali"
+    },
+    "desc": {
+      "en": "The tax and operating questions a foreigner faces when buying, owning and renting out a villa in Bali, and what to clarify with an Indonesian specialist.",
+      "ru": "Какие налоговые и операционные вопросы возникают при покупке, владении и сдаче виллы иностранцем. Что уточнить у индонезийского специалиста.",
+      "id": "Persoalan pajak dan operasional yang muncul saat WNA membeli, memiliki, dan menyewakan vila di Bali. Hal yang perlu dikonfirmasi ke ahli di Indonesia.",
+      "fr": "Questions fiscales et pratiques quand un étranger achète, détient ou met en location une villa, et ce qu’il faut vérifier avec un expert indonésien.",
+      "es": "Qué cuestiones fiscales y operativas surgen cuando un extranjero compra, posee y alquila una villa en Bali, y qué consultar con un especialista indonesio.",
+      "uk": "Які податкові й операційні питання виникають під час купівлі, володіння та здавання вілли на Балі іноземцем. Що уточнити в індонезійського фахівця.",
+      "it": "Le questioni fiscali e operative per lo straniero che compra, possiede e affitta una villa a Bali. Cosa chiarire con uno specialista indonesiano.",
+      "tr": "Bir yabancının villa alırken, sahip olurken ve kiraya verirken karşılaştığı vergi ve işletme konuları. Endonezyalı bir uzmana nelerin sorulması gerekir.",
+      "nl": "Welke fiscale en operationele vragen spelen bij het kopen, bezitten en verhuren van een villa als buitenlander. Wat u navraagt bij een Indonesische expert."
+    }
+  }
+]

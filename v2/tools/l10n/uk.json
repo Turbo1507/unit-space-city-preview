@@ -445,7 +445,8 @@
   "unit.yield_lead": "Приклад розрахунку на&nbsp;основі ціни цієї вілли, тарифу за&nbsp;ніч і&nbsp;прогнозованої заповнюваності",
   "cxb.f1": "Формати вілл у&nbsp;U1 Space Village",
   "cxb.f2": "Формати вілл у&nbsp;U2 Nuanu Village",
-  "cxb.f3": "Формати вілл у&nbsp;U3 Nyanyi Village"
+  "cxb.f3": "Формати вілл у&nbsp;U3 Nyanyi Village",
+  "nav.guides": "Статті"
  },
  "units": {
   "u1-studio": {

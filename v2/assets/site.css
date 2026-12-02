@@ -111,7 +111,7 @@ main [id]{scroll-margin-top:calc(var(--hdr) + var(--s4))}
 .wordmark i{color:var(--blue);font-style:normal}
 .site-header:not(.is-solid) .wordmark i{color:#fff}
 .site-nav{display:flex;gap:var(--s3);font-size:var(--fs-cap);font-weight:500}
-.site-nav a{opacity:var(--dim);transition:opacity .2s}
+.site-nav a{opacity:var(--dim);transition:opacity .2s;white-space:nowrap}
 .site-nav a.is-active{opacity:1;color:var(--blue)}
 /* WhatsApp в шапке: круг в цвет текста шапки, на наведении синий */
 .hd-wa{display:flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;border-radius:50%;color:inherit;
