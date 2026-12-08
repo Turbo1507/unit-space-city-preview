@@ -16,6 +16,7 @@ window.USC_LOTS = [
   {"id":"U2.8","q":"u2","fmt":"1bd","slug":"u2-1bd","area":62,"price":114000,"lvl":1},
   {"id":"U2.3","q":"u2","fmt":"1bd","slug":"u2-1bd","area":56.5,"price":115000,"lvl":1},
   {"id":"U2.26","q":"u2","fmt":"1bd","slug":"u2-1bd","area":62,"price":130000,"lvl":1},
+  {"id":"U2.18","q":"u2","fmt":"1bd","slug":"u2-1bd","area":62,"price":150000,"lvl":1},
   {"id":"U2.28","q":"u2","fmt":"1bd","slug":"u2-1bd","area":60,"price":165000,"lvl":2},
   {"id":"U2.14","q":"u2","fmt":"2bd","slug":"u2-2bd","area":101,"price":170000,"lvl":1},
   {"id":"U2.46","q":"u2","fmt":"2bd","slug":"u2-2bd","area":89,"price":179000,"lvl":1},
